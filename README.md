@@ -2,14 +2,25 @@
 
 Resumen ejecutivo del dictamen de la **Ley de Presupuesto del Sector Público para el Año Fiscal 2027** del Perú (PL 00002/2026-2031-CR, Comisión Bicameral de Presupuesto, 20-nov-2026).
 
-🌐 **Web:** https://unimauro.github.io/ley-presupuesto-2027/
+🌐 **Web con reproductor:** https://unimauro.github.io/ley-presupuesto-2027/
 
-Incluye:
-- Página web adaptada a celulares con las cifras clave, el enfoque *top-down*, las partidas principales y lo que dice sobre Camisea y el FOCAM.
-- 🎧 Narración en audio (`assets/resumen-ley-presupuesto-2027.mp3`).
-- 📄 PDF de 3 páginas (`assets/resumen-ley-presupuesto-2027.pdf`).
+## Documentos
 
-> Las cifras se tomaron del documento escaneado (141 págs.) mediante OCR. Contrástalas con el original antes de citarlas.
+| | Archivo | Descripción |
+|---|---|---|
+| 📜 | [La ley (dictamen original)](ley/dictamen-ley-presupuesto-2027.pdf) | Texto sustitutorio, 141 págs., PDF escaneado (31 MB) |
+| 📄 | [Resumen ejecutivo](assets/resumen-ley-presupuesto-2027.pdf) | 3 páginas: cifras, personal, top-down, partidas, Camisea |
+| 🎧 | [Audio del resumen](https://unimauro.github.io/ley-presupuesto-2027/assets/resumen-ley-presupuesto-2027.mp3) | Narración en MP3, 2 min 30 s ([escúchalo en la web](https://unimauro.github.io/ley-presupuesto-2027/)) |
+| 📦 | [Release con todo](https://github.com/unimauro/ley-presupuesto-2027/releases/latest) | Los tres archivos listos para descargar |
+
+## Lo esencial
+
+- **S/ 266 506 millones** en total: 62 % Gobierno nacional, 22 % regiones, 16 % municipios.
+- **Sueldos congelados**, aguinaldos de S/ 300 y escolaridad de S/ 400. Los aumentos de la negociación colectiva los fija el MEF por decreto supremo.
+- **Presupuesto *top-down*** (OCDE) para formular el presupuesto 2028.
+- **Camisea:** uso del FOCAM por universidades (art. 82) y por regiones y municipios (21.ª DCF), y S/ 21,65 M a Petroperú para el gas en el sur (art. 13).
+
+> Las cifras se tomaron del documento escaneado mediante OCR. Contrástalas con el original antes de citarlas.
 
 ---
 
