@@ -58,6 +58,19 @@ th{color:var(--gris);font-weight:600;font-size:.8rem;text-transform:uppercase;le
 footer{margin-top:30px;background:var(--navy);color:#E9EEF5;padding:26px 0;text-align:center;font-size:.92rem}
 footer a{color:#fff}
 footer .love{font-size:1.05rem;margin:0 0 6px}
+.apoyo-box{background:rgba(255,255,255,.07);border-radius:14px;padding:16px;margin:0 0 20px}
+.foot-h{font-size:1.1rem;margin:0 0 4px;color:#fff;display:block}
+.foot-sub{margin:0 0 12px;opacity:.85}
+.apoyo{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.b-pay{border:0;cursor:pointer;font:inherit;font-weight:700;padding:10px 16px;border-radius:999px;text-decoration:none;color:#fff;font-size:.92rem}
+.b-yape{background:#742284}
+.b-cafe{background:#FFDD00;color:#1C2430!important}
+.b-paypal{background:#0070BA}
+.b-wa{background:#25D366;color:#0B2E17!important}
+.yape{margin-top:14px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.yape[hidden]{display:none}
+.yape img{border-radius:12px;background:#fff;width:180px;height:auto}
+.yape p{margin:0}
 </style>
 </head>
 <body>
@@ -195,9 +208,27 @@ footer .love{font-size:1.05rem;margin:0 0 6px}
 
 <footer>
   <div class="wrap">
+    <div class="apoyo-box">
+      <h2 class="foot-h">💛 Apoya este trabajo</h2>
+      <p class="foot-sub">Es independiente y gratuito. Si te sirvió, puedes invitarme un café.</p>
+      <div class="apoyo">
+        <button class="b-pay b-yape" id="yape-btn" type="button" aria-expanded="false" aria-controls="yape-box">Yápeame</button>
+        <a class="b-pay b-cafe" href="https://buymeacoffee.com/unimauro" target="_blank" rel="noopener">Invítame un café</a>
+        <a class="b-pay b-paypal" href="https://paypal.me/unimauro" target="_blank" rel="noopener">PayPal</a>
+        <a class="b-pay b-wa" href="https://wa.me/51940584307" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div class="yape" id="yape-box" hidden>
+        <img src="assets/yape.png" alt="Código QR de Yape de Carlos Cárdenas Fernández" loading="lazy" width="180" height="180">
+        <p><b>Yape: Carlos Cárdenas Fernández</b><br>940 584 307 · Escanea el código desde la app de Yape.</p>
+      </div>
+    </div>
     <p class="love">💛 Elaborado por <strong>Unimauro</strong> porque creemos en el Amor de los Seres Humanos.</p>
-    <p style="margin:0"><a href="mailto:carlos@cardenas.pe">carlos@cardenas.pe</a> · <a href="https://unimauro.github.io/">unimauro.github.io</a></p>
+    <p style="margin:0"><a href="mailto:carlos@cardenas.pe">carlos@cardenas.pe</a> · <a href="https://unimauro.github.io/">unimauro.github.io</a> · <a href="https://github.com/unimauro/ley-presupuesto-2027">código y archivos en GitHub</a></p>
   </div>
 </footer>
+<script>
+(function(){var b=document.getElementById('yape-btn'),x=document.getElementById('yape-box');
+b.addEventListener('click',function(){var o=x.hasAttribute('hidden');if(o){x.removeAttribute('hidden')}else{x.setAttribute('hidden','')}b.setAttribute('aria-expanded',String(o))});})();
+</script>
 </body>
 </html>
