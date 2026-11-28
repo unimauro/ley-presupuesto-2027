@@ -11,7 +11,9 @@ Resumen ejecutivo del dictamen de la **Ley de Presupuesto del Sector Público pa
 | 📜 | [La ley (dictamen original)](ley/dictamen-ley-presupuesto-2027.pdf) | Texto sustitutorio, 141 págs., PDF escaneado (31 MB) |
 | 📄 | [Resumen ejecutivo](assets/resumen-ley-presupuesto-2027.pdf) | 3 páginas: cifras, personal, top-down, partidas, Camisea |
 | 🎧 | [Audio del resumen](https://unimauro.github.io/ley-presupuesto-2027/assets/resumen-ley-presupuesto-2027.mp3) | Narración en MP3, 2 min 30 s ([escúchalo en la web](https://unimauro.github.io/ley-presupuesto-2027/)) |
-| 📦 | [Release con todo](https://github.com/unimauro/ley-presupuesto-2027/releases/latest) | Los tres archivos listos para descargar |
+| 🔭 | [Análisis y perspectivas 2028–2030](https://unimauro.github.io/ley-presupuesto-2027/analisis.html) | Tendencia 2012–2027, per cápita, % del PBI y 3 escenarios ([PDF de 7 págs.](assets/analisis-perspectivas-2027.pdf)) |
+| 💬 | [Pregúntale a la Ley](https://unimauro.github.io/ley-presupuesto-2027/) | Bot que responde citando artículo y página del dictamen |
+| 📦 | [Release con todo](https://github.com/unimauro/ley-presupuesto-2027/releases/latest) | Ley, resumen, audio y análisis listos para descargar |
 
 ## Lo esencial
 
