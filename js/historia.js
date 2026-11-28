@@ -562,8 +562,12 @@
     if (ta.length) {
       var ae = $('aviso-edu'); ae.hidden = false;
       ae.innerHTML = ta.slice(0, 2).map(function (t) {
-        return '🎓 <strong>' + esc(t.tema) + '</strong> no es 0: tiene ' + esc(fmtM(t.monto)) + ' en autorizaciones' + (t.n ? ' (' + esc(t.n) + ')' : '') + ', que no se suman aquí.';
-      }).join('<br>');
+        var edu = /educ/i.test(t.tema);
+        return (edu ? '🎓 ' : 'ℹ️ ') + '¿Y <strong>' + esc(t.tema) + '</strong>? <strong>Sí está en el presupuesto 2027.</strong> ' +
+          (edu ? 'Su dinero (Minedu, regiones, UGEL y universidades) viene en los anexos por pliego, como el 96' + NB + '% del total, y no en el texto de la ley. ' : 'Su dinero viene en los anexos por pliego, no en el texto de la ley. ') +
+          'Este gráfico solo muestra las partidas que la ley escribe con monto. Para ' + esc(t.tema.toLowerCase()) + ' la ley da permisos para mover hasta ' + esc(fmtM(t.monto)) +
+          (t.n ? ' (' + esc(t.n) + ' partidas)' : '') + ' de dinero ya asignado' + (edu ? ', por ejemplo para pagar docentes, mantener colegios o premiar metas' : '') + '. Por eso no aparece aquí.';
+      }).join('<br><br>');
     }
 
     var rk = $('ranking'), lect = $('ranking-lectura');
