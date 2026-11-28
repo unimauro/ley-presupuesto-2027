@@ -606,3 +606,8 @@ svg{max-width:100%}
   .trazo{stroke-dashoffset:0}.parcial,.punto-27,.etq-27,.arco{opacity:1;transform:none}.mes-dots i{transform:none}
   .nav-panel{transition:none}
 }
+
+.etq-27{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.guia-27{stroke:var(--rojo);stroke-width:1.5;stroke-dasharray:3 3;opacity:0;transition:opacity .5s ease 1.6s}
+.dibuja .guia-27{opacity:1}
+@media (prefers-reduced-motion: reduce){.guia-27{opacity:1}}

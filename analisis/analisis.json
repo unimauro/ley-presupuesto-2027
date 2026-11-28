@@ -1,0 +1,1302 @@
+{
+ "riesgos": [
+  {
+   "id": "R1",
+   "corto": "Planilla",
+   "titulo": "Planilla que se fija fuera de la ley",
+   "prob": 3,
+   "impacto": 3,
+   "base": "Arts. 22-31",
+   "texto": "Los aumentos de la negociación colectiva 2026-2027 rigen desde el 1-ene-2027, pero sus montos se fijan después por decreto supremo del MEF. Se suman a S/ 49,8 mil millones de costo 2027 de leyes de personal 2021-2026 (MMM) y a la Ley 32581 de pensiones docentes (≈ S/ 8 mil millones al año, según el CF)."
+  },
+  {
+   "id": "R2",
+   "corto": "Reglas fiscales",
+   "titulo": "Reglas fiscales más flexibles",
+   "prob": 2,
+   "impacto": 3,
+   "base": "PL 0791-2026-2031-CD",
+   "texto": "El MEF propuso subir el tope de déficit 2027 de 1,4 % a 2,4 % del PBI y suspender la regla de gasto no financiero en 2026-2027. El CF calcula un espacio extra de gasto corriente de más de S/ 28 mil millones y una deuda de 29,1 % del PBI en 2035, a 0,9 puntos del límite."
+  },
+  {
+   "id": "R3",
+   "corto": "Canon y metales",
+   "titulo": "Canon y metales: ingresos volátiles",
+   "prob": 2,
+   "impacto": 2,
+   "base": "Recursos determinados; 12.ª y 21.ª DCF",
+   "texto": "Los recursos determinados (canon, regalías y otros) suben 25,6 % y explican buena parte del +17,5 % de los municipios. Si los precios de los metales caen, ese dinero se reduce en los años siguientes."
+  },
+  {
+   "id": "R4",
+   "corto": "Baja ejecución",
+   "titulo": "Plata que llega y no se ejecuta",
+   "prob": 3,
+   "impacto": 2,
+   "base": "Gobiernos locales",
+   "texto": "Los municipios ejecutaron en promedio 72 % de su PIM (2012-2025) y su inversión sube 29,5 % en 2027. Más dinero con la misma capacidad suele terminar en saldos sin gastar u obras inconclusas."
+  },
+  {
+   "id": "R5",
+   "corto": "Decretos y errores",
+   "titulo": "Gasto decidido por decreto y errores del texto",
+   "prob": 2,
+   "impacto": 1,
+   "base": "Art. 87; 65.ª, 82.ª, 85.ª y 90.ª DCF",
+   "texto": "Varias partidas se autorizan con cargo a la Reserva de Contingencia sin monto en la ley (art. 87, universidades nuevas). La 85.ª DCF dice S/ 444 655 642 en cifras y S/ 450 millones en letras; la 82.ª autoriza gasto 'durante 2026'; y faltan los anexos."
+  }
+ ],
+ "oportunidades": [
+  {
+   "id": "O1",
+   "titulo": "Presupuesto top-down desde 2028",
+   "base": "Arts. 46-50",
+   "texto": "Primero un techo multianual de gasto (LGAM), luego prioridades (Consejo de Ministros, hasta el 31-mar-2027) y revisiones de gasto (art. 50). Bien aplicado, frena la inercia."
+  },
+  {
+   "id": "O2",
+   "titulo": "Ingresos mineros récord para ahorrar",
+   "base": "CF, Informe 05-2026-CF",
+   "texto": "La recaudación minera sumó S/ 37 mil millones entre enero y setiembre de 2026, la mayor en 25 años (CF). Es el momento de reconstruir ahorros fiscales, no de crear gasto permanente."
+  },
+  {
+   "id": "O3",
+   "titulo": "Presupuestos más realistas",
+   "base": "Consulta Amigable",
+   "texto": "En 2025 la ejecución fue la más alta de la serie (93,1 %) y el PIM superó al PIA solo 8,2 %, la brecha más baja desde 2012."
+  },
+  {
+   "id": "O4",
+   "titulo": "Más inversión y mantenimiento locales",
+   "base": "12.ª y 21.ª DCF",
+   "texto": "La inversión municipal sube 29,5 %. La ley permite usar canon para mantenimiento (hasta 20 %) e IOARR, que se ejecutan más rápido que los proyectos grandes."
+  },
+  {
+   "id": "O5",
+   "titulo": "Menos dependencia de deuda",
+   "base": "Art. 1 (fuentes)",
+   "texto": "El financiamiento con endeudamiento (ROOC) baja 23,4 % y el servicio de la deuda 4,6 %. La deuda pública ronda 29 % del PBI según el MMM."
+  }
+ ],
+ "indicadores": [
+  {
+   "nombre": "Avance de ejecución (devengado/PIM) por nivel",
+   "fuente": "MEF, Consulta Amigable",
+   "frecuencia": "Diaria (mirar cierre de mes)",
+   "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/",
+   "alerta": "Municipios por debajo de 20 % a junio o de 70 % a diciembre."
+  },
+  {
+   "nombre": "PIM vs PIA (cuánto crece el presupuesto en el año)",
+   "fuente": "MEF, Consulta Amigable + decretos supremos en El Peruano",
+   "frecuencia": "Mensual",
+   "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/",
+   "alerta": "PIM por encima de 18,6 % sobre el PIA (promedio 2012-2025)."
+  },
+  {
+   "nombre": "Decretos de aumentos y uso de la Reserva de Contingencia",
+   "fuente": "El Peruano (normas legales)",
+   "frecuencia": "Semanal",
+   "url": "https://diariooficial.elperuano.pe/Normas",
+   "alerta": "DS de negociación colectiva (arts. 22-31) y transferencias del art. 87 y DCF."
+  },
+  {
+   "nombre": "Resultado fiscal y deuda",
+   "fuente": "BCRP (Nota Semanal) y Consejo Fiscal",
+   "frecuencia": "Mensual",
+   "url": "https://cf.gob.pe/p/informes/",
+   "alerta": "Déficit anualizado por encima del tope vigente (1,4 % o el que apruebe el Congreso)."
+  },
+  {
+   "nombre": "Recaudación y precios de metales (canon)",
+   "fuente": "SUNAT / BCRP; MEF (transferencias de canon)",
+   "frecuencia": "Mensual",
+   "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/",
+   "alerta": "Cobre por debajo de 560 ¢US$/lb (supuesto del MMM para 2028-2030)."
+  }
+ ],
+ "meta": {
+  "titulo": "Análisis y perspectivas de crecimiento del presupuesto público del Perú (2012-2030)",
+  "generado": "2026-11-27",
+  "unidades": "Soles corrientes salvo *_real_2025 (soles de 2025). Porcentajes como fracción.",
+  "convenciones": {
+   "observado": "Dato cerrado del MEF/BCRP/INEI",
+   "dictamen": "Cifra del dictamen aprobado el 20-nov-2026 (aún no publicado en El Peruano)",
+   "proyeccion": "Proyección oficial (MMM/BCRP) o supuesto propio declarado"
+  },
+  "advertencias": [
+   "2026 es parcial: PIM y devengado al 22-nov-2026.",
+   "2027 solo tiene PIA (dictamen).",
+   "PBI 2026-2030 = proyección del MMM 2027-2030 (agosto de 2026). El BCRP (setiembre de 2026) proyecta menor crecimiento real (3,2 % en 2026 y 3,0 % en 2027), así que el % del PBI de 2026-2027 podría ser algo mayor.",
+   "Población distinta de 2017 y 2025 = interpolación/extrapolación geométrica entre los censos (1,12 % anual); no es la proyección oficial del INEI, que no se obtuvo año por año.",
+   "Valores reales 2027-2030 suponen inflación de 2 % (meta BCRP); la inflación de Lima en octubre de 2026 fue 5,3 %.",
+   "El salto de RDR 2027 (+90 %) no está verificado y no se usa como hallazgo.",
+   "Escenarios 2028-2030: ejercicios con supuestos explícitos, no pronósticos."
+  ],
+  "fuentes": {
+   "mef_ca": {
+    "nombre": "MEF, Consulta Amigable (PIA, PIM y devengado 2012-2026; vía data/historico.json)",
+    "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/"
+   },
+   "dictamen": {
+    "nombre": "Dictamen de la Ley de Presupuesto 2027, PL 00002/2026-2031-CR (20-nov-2026)",
+    "url": "https://img.lpderecho.pe/wp-content/uploads/2026/11/PL-00002-2026-2031-CR-LP-Derecho.pdf"
+   },
+   "bcrp_pbi": {
+    "nombre": "BCRPData, PBI nominal anual (PM04946AA), 2012-2025",
+    "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/PM04946AA/html"
+   },
+   "bcrp_ipc": {
+    "nombre": "BCRPData, IPC Lima (PN01271PM), promedio anual, base 2025 = 100",
+    "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01271PM/html"
+   },
+   "mmm": {
+    "nombre": "MEF, Marco Macroeconómico Multianual 2027-2030 (aprobado en Consejo de Ministros el 27-ago-2026), cuadros 1 y 7, recuadro 5",
+    "url": "https://www.mef.gob.pe/es/marco-macroeconomico",
+    "nota": "El portal del MEF bloqueó la descarga automática (Incapsula). Las cifras se tomaron del PDF oficial completo (295 p.) en la copia de https://www.contexto.org/_files/ugd/a23982_4af613ed65a94e859f00beabe3fbf5bf.pdf"
+   },
+   "cf05": {
+    "nombre": "Consejo Fiscal, Informe N.° 05-2026-CF: opinión sobre la cláusula de excepción a las reglas macrofiscales (PL 0791-2026-2031-CD), 5-nov-2026",
+    "url": "https://cf.gob.pe/documentos/informes/05-2026-opinion-clausula-excepcion/"
+   },
+   "cf04": {
+    "nombre": "Consejo Fiscal, Informe N.° 04-2026-CF: opinión sobre el proyecto de MMM 2027-2030",
+    "url": "https://cf.gob.pe/documentos/informes/informe-n-04-2026-cf-opinion-del-consejo-fiscal-sobre-el-proyecto-de-marco-macroeconomico-multianual-2027-2030/"
+   },
+   "bcrp_ri": {
+    "nombre": "BCRP, Reporte de Inflación de setiembre de 2026 (crecimiento 2026: 3,2 %; 2027: 3,0 %), según nota de Andina del 18-set-2026",
+    "url": "https://andina.pe/agencia/noticia-bcr-proyecta-economia-peruana-creceria-32-este-ano-y-3-el-2027-1092332.aspx",
+    "nota": "bcrp.gob.pe bloqueó la descarga automática del reporte; no se obtuvo su proyección de inflación."
+   },
+   "inei_censo": {
+    "nombre": "INEI, Censos Nacionales 2025: población total 34 157 732 (29-may-2026)",
+    "url": "https://www.gob.pe/institucion/inei/noticias/1399446-inei-poblacion-del-peru-totalizo-34-millones-157-mil-732-habitantes-al-2025"
+   },
+   "inei_2017": {
+    "nombre": "INEI, Censos Nacionales 2017: población total 31 237 385 (la nota del censo 2025 indica +2,92 millones y 1,11 % anual entre 2017 y 2025)",
+    "url": "https://www.gob.pe/institucion/inei/noticias/1399446-inei-poblacion-del-peru-totalizo-34-millones-157-mil-732-habitantes-al-2025"
+   }
+  }
+ },
+ "hallazgos": [
+  {
+   "titulo": "Crece en soles, casi nada en términos reales",
+   "texto": "El PIA 2027 (S/ 266,5 mil millones) sube 3,5 % frente al PIA 2026. Descontada la inflación queda entre +1,4 % (si la inflación 2027 es 2 %) y 0 % (si es 3,5 %). En soles de 2025 es casi igual al PIA 2025: dos años sin crecimiento real.",
+   "tipo": "dato del dictamen + estimación"
+  },
+  {
+   "titulo": "Pesa menos frente a la economía",
+   "texto": "Con el PBI nominal proyectado por el MMM, el PIA equivale a 18,7 % del PBI en 2027, frente a 20,7 % en 2025 (observado); el mínimo 2012-2025 fue 18,8 % en 2012. El PBI nominal sube rápido por los precios de los metales.",
+   "tipo": "dictamen / proyección MMM"
+  },
+  {
+   "titulo": "Más planilla, menos obra",
+   "texto": "El gasto corriente sube 6,7 % y llega a 66,9 % del PIA (61,6 % en 2024); la inversión baja 1,2 %. El MEF estima que las leyes de personal aprobadas en 2021-2026 cuestan S/ 49,8 mil millones en 2027.",
+   "tipo": "dictamen + MMM"
+  },
+  {
+   "titulo": "El presupuesto aprobado no es el final",
+   "texto": "Entre 2012 y 2025 el PIM terminó, en promedio, 18,6 % por encima del PIA; en 2026 ya va 16,9 % arriba. Los municipios, que reciben +17,5 % en 2027, ejecutaron en promedio solo el 72 % de su PIM.",
+   "tipo": "observado"
+  },
+  {
+   "titulo": "2028-2030: entre S/ 283 y S/ 327 mil millones",
+   "texto": "Según el escenario, el PIA 2030 iría de S/ 283 mil millones (sin crecimiento real) a S/ 327 mil millones (tendencia histórica), con S/ 309 mil millones en el escenario base del MMM. En el base y el conservador el PIA pierde peso en el PBI; en el expansivo sube a 19,2 %, aún debajo del 20,7 % de 2025.",
+   "tipo": "proyección (supuestos declarados)"
+  }
+ ],
+ "serie": [
+  {
+   "anio": 2012,
+   "estado": "cerrado",
+   "pia": 95534635146,
+   "pim": 122380231023,
+   "dev": 102996289707,
+   "ejecucion": 0.8416,
+   "brecha_pia_pim": 0.281,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.8933,
+    "gob_regionales": 0.8771,
+    "gob_locales": 0.7047
+   },
+   "pia_nivel": {
+    "gob_nacional": 64972875130,
+    "gob_regionales": 14789300997,
+    "gob_locales": 15772459019
+   },
+   "ipc": 65.476,
+   "pia_real_2025": 145907867228,
+   "pbi_nominal": 509102569277,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.1877,
+   "pim_pct_pbi": 0.2404,
+   "poblacion": 29540354,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 3234,
+   "pia_per_capita_real_2025": 4939,
+   "pim_per_capita": 4143,
+   "var_nominal": null,
+   "var_real": null
+  },
+  {
+   "anio": 2013,
+   "estado": "cerrado",
+   "pia": 108418909559,
+   "pim": 133676693187,
+   "dev": 115635066086,
+   "ejecucion": 0.865,
+   "brecha_pia_pim": 0.233,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9179,
+    "gob_regionales": 0.9011,
+    "gob_locales": 0.723
+   },
+   "pia_nivel": {
+    "gob_nacional": 72635027279,
+    "gob_regionales": 17633667360,
+    "gob_locales": 18150214920
+   },
+   "ipc": 67.313,
+   "pia_real_2025": 161066821504,
+   "pbi_nominal": 548754180776,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.1976,
+   "pim_pct_pbi": 0.2436,
+   "poblacion": 29872220,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 3629,
+   "pia_per_capita_real_2025": 5392,
+   "pim_per_capita": 4475,
+   "var_nominal": 0.1349,
+   "var_real": 0.1039
+  },
+  {
+   "anio": 2014,
+   "estado": "cerrado",
+   "pia": 118934253913,
+   "pim": 144805725965,
+   "dev": 128666821601,
+   "ejecucion": 0.8885,
+   "brecha_pia_pim": 0.2175,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9287,
+    "gob_regionales": 0.9038,
+    "gob_locales": 0.7687
+   },
+   "pia_nivel": {
+    "gob_nacional": 83195553964,
+    "gob_regionales": 18795075027,
+    "gob_locales": 16943624922
+   },
+   "ipc": 69.498,
+   "pia_real_2025": 171133347597,
+   "pbi_nominal": 579695624788,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.2052,
+   "pim_pct_pbi": 0.2498,
+   "poblacion": 30207813,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 3937,
+   "pia_per_capita_real_2025": 5665,
+   "pim_per_capita": 4794,
+   "var_nominal": 0.097,
+   "var_real": 0.0625
+  },
+  {
+   "anio": 2015,
+   "estado": "cerrado",
+   "pia": 130621290973,
+   "pim": 152888949577,
+   "dev": 135153774951,
+   "ejecucion": 0.884,
+   "brecha_pia_pim": 0.1705,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9233,
+    "gob_regionales": 0.908,
+    "gob_locales": 0.7299
+   },
+   "pia_nivel": {
+    "gob_nacional": 95372737023,
+    "gob_regionales": 19437560867,
+    "gob_locales": 15810993083
+   },
+   "ipc": 71.963,
+   "pia_real_2025": 181511736549,
+   "pbi_nominal": 619289114152,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.2109,
+   "pim_pct_pbi": 0.2469,
+   "poblacion": 30547177,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 4276,
+   "pia_per_capita_real_2025": 5942,
+   "pim_per_capita": 5005,
+   "var_nominal": 0.0983,
+   "var_real": 0.0606
+  },
+  {
+   "anio": 2016,
+   "estado": "cerrado",
+   "pia": 138490511244,
+   "pim": 158282217927,
+   "dev": 136631542526,
+   "ejecucion": 0.8632,
+   "brecha_pia_pim": 0.1429,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.8958,
+    "gob_regionales": 0.8949,
+    "gob_locales": 0.7323
+   },
+   "pia_nivel": {
+    "gob_nacional": 104303961188,
+    "gob_regionales": 19327967950,
+    "gob_locales": 14858582106
+   },
+   "ipc": 74.549,
+   "pia_real_2025": 185771118652,
+   "pbi_nominal": 671563786340,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.2062,
+   "pim_pct_pbi": 0.2357,
+   "poblacion": 30890353,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 4483,
+   "pia_per_capita_real_2025": 6014,
+   "pim_per_capita": 5124,
+   "var_nominal": 0.0602,
+   "var_real": 0.0235
+  },
+  {
+   "anio": 2017,
+   "estado": "cerrado",
+   "pia": 142471518545,
+   "pim": 176300549759,
+   "dev": 149978079027,
+   "ejecucion": 0.8507,
+   "brecha_pia_pim": 0.2374,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.8989,
+    "gob_regionales": 0.8626,
+    "gob_locales": 0.6909
+   },
+   "pia_nivel": {
+    "gob_nacional": 105113439451,
+    "gob_regionales": 22218924639,
+    "gob_locales": 15139154455
+   },
+   "ipc": 76.639,
+   "pia_real_2025": 185899500966,
+   "pbi_nominal": 715869267014,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.199,
+   "pim_pct_pbi": 0.2463,
+   "poblacion": 31237385,
+   "poblacion_tipo": "censo",
+   "pia_per_capita": 4561,
+   "pia_per_capita_real_2025": 5951,
+   "pim_per_capita": 5644,
+   "var_nominal": 0.0287,
+   "var_real": 0.0007
+  },
+  {
+   "anio": 2018,
+   "estado": "cerrado",
+   "pia": 157158747651,
+   "pim": 187500601626,
+   "dev": 159414727025,
+   "ejecucion": 0.8502,
+   "brecha_pia_pim": 0.1931,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9003,
+    "gob_regionales": 0.837,
+    "gob_locales": 0.7157
+   },
+   "pia_nivel": {
+    "gob_nacional": 115381884467,
+    "gob_regionales": 25751070978,
+    "gob_locales": 16025792206
+   },
+   "ipc": 77.648,
+   "pia_real_2025": 202398964109,
+   "pbi_nominal": 755468770842,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.208,
+   "pim_pct_pbi": 0.2482,
+   "poblacion": 31588315,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 4975,
+   "pia_per_capita_real_2025": 6407,
+   "pim_per_capita": 5936,
+   "var_nominal": 0.1031,
+   "var_real": 0.0888
+  },
+  {
+   "anio": 2019,
+   "estado": "cerrado",
+   "pia": 168074407244,
+   "pim": 188571789836,
+   "dev": 161079112329,
+   "ejecucion": 0.8542,
+   "brecha_pia_pim": 0.122,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9058,
+    "gob_regionales": 0.8523,
+    "gob_locales": 0.6922
+   },
+   "pia_nivel": {
+    "gob_nacional": 118227641778,
+    "gob_regionales": 29915914285,
+    "gob_locales": 19930851181
+   },
+   "ipc": 79.307,
+   "pia_real_2025": 211928842654,
+   "pbi_nominal": 788909683572,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.213,
+   "pim_pct_pbi": 0.239,
+   "poblacion": 31943188,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 5262,
+   "pia_per_capita_real_2025": 6635,
+   "pim_per_capita": 5903,
+   "var_nominal": 0.0695,
+   "var_real": 0.0471
+  },
+  {
+   "anio": 2020,
+   "estado": "cerrado",
+   "pia": 177367859707,
+   "pim": 217254208912,
+   "dev": 182460517166,
+   "ejecucion": 0.8398,
+   "brecha_pia_pim": 0.2249,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.8904,
+    "gob_regionales": 0.8905,
+    "gob_locales": 0.6332
+   },
+   "pia_nivel": {
+    "gob_nacional": 124582104147,
+    "gob_regionales": 31906686108,
+    "gob_locales": 20879069452
+   },
+   "ipc": 80.756,
+   "pia_real_2025": 219634280681,
+   "pbi_nominal": 733982417943,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.2417,
+   "pim_pct_pbi": 0.296,
+   "poblacion": 32302048,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 5491,
+   "pia_per_capita_real_2025": 6799,
+   "pim_per_capita": 6726,
+   "var_nominal": 0.0553,
+   "var_real": 0.0364
+  },
+  {
+   "anio": 2021,
+   "estado": "cerrado",
+   "pia": 183029770158,
+   "pim": 227932217391,
+   "dev": 198820867117,
+   "ejecucion": 0.8723,
+   "brecha_pia_pim": 0.2453,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9136,
+    "gob_regionales": 0.9018,
+    "gob_locales": 0.7162
+   },
+   "pia_nivel": {
+    "gob_nacional": 127420957133,
+    "gob_regionales": 33960119207,
+    "gob_locales": 21648693818
+   },
+   "ipc": 83.969,
+   "pia_real_2025": 217973025948,
+   "pbi_nominal": 892246582934,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.2051,
+   "pim_pct_pbi": 0.2555,
+   "poblacion": 32664939,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 5603,
+   "pia_per_capita_real_2025": 6673,
+   "pim_per_capita": 6978,
+   "var_nominal": 0.0319,
+   "var_real": -0.0076
+  },
+  {
+   "anio": 2022,
+   "estado": "cerrado",
+   "pia": 197002269014,
+   "pim": 238070181438,
+   "dev": 209327333528,
+   "ejecucion": 0.8793,
+   "brecha_pia_pim": 0.2085,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9455,
+    "gob_regionales": 0.8759,
+    "gob_locales": 0.7136
+   },
+   "pia_nivel": {
+    "gob_nacional": 139099209295,
+    "gob_regionales": 36330465112,
+    "gob_locales": 21572594607
+   },
+   "ipc": 90.584,
+   "pia_real_2025": 217480205129,
+   "pbi_nominal": 952397815839,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.2068,
+   "pim_pct_pbi": 0.25,
+   "poblacion": 33031907,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 5964,
+   "pia_per_capita_real_2025": 6584,
+   "pim_per_capita": 7207,
+   "var_nominal": 0.0763,
+   "var_real": -0.0023
+  },
+  {
+   "anio": 2023,
+   "estado": "cerrado",
+   "pia": 214790274052,
+   "pim": 249947413952,
+   "dev": 222941331760,
+   "ejecucion": 0.892,
+   "brecha_pia_pim": 0.1637,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9378,
+    "gob_regionales": 0.9211,
+    "gob_locales": 0.7258
+   },
+   "pia_nivel": {
+    "gob_nacional": 141122476787,
+    "gob_regionales": 43870800509,
+    "gob_locales": 29796996756
+   },
+   "ipc": 96.258,
+   "pia_real_2025": 223140179572,
+   "pbi_nominal": 1018134389958,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.211,
+   "pim_pct_pbi": 0.2455,
+   "poblacion": 33402997,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 6430,
+   "pia_per_capita_real_2025": 6680,
+   "pim_per_capita": 7483,
+   "var_nominal": 0.0903,
+   "var_real": 0.026
+  },
+  {
+   "anio": 2024,
+   "estado": "cerrado",
+   "pia": 240806216645,
+   "pim": 262058019205,
+   "dev": 238893055447,
+   "ejecucion": 0.9116,
+   "brecha_pia_pim": 0.0883,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9494,
+    "gob_regionales": 0.9494,
+    "gob_locales": 0.7582
+   },
+   "pia_nivel": {
+    "gob_nacional": 153317942760,
+    "gob_regionales": 52746239240,
+    "gob_locales": 34742034645
+   },
+   "ipc": 98.521,
+   "pia_real_2025": 244421206286,
+   "pbi_nominal": 1109216297411,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.2171,
+   "pim_pct_pbi": 0.2363,
+   "poblacion": 33778257,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 7129,
+   "pia_per_capita_real_2025": 7236,
+   "pim_per_capita": 7758,
+   "var_nominal": 0.1211,
+   "var_real": 0.0954
+  },
+  {
+   "anio": 2025,
+   "estado": "cerrado",
+   "pia": 251801045185,
+   "pim": 272450859407,
+   "dev": 253673375766,
+   "ejecucion": 0.9311,
+   "brecha_pia_pim": 0.082,
+   "ejecucion_nivel": {
+    "gob_nacional": 0.9592,
+    "gob_regionales": 0.9678,
+    "gob_locales": 0.8064
+   },
+   "pia_nivel": {
+    "gob_nacional": 162019333580,
+    "gob_regionales": 54458481248,
+    "gob_locales": 35323230357
+   },
+   "ipc": 100.0,
+   "pia_real_2025": 251801045185,
+   "pbi_nominal": 1213904898684,
+   "pbi_fuente": "BCRP (observado)",
+   "pia_pct_pbi": 0.2074,
+   "pim_pct_pbi": 0.2244,
+   "poblacion": 34157732,
+   "poblacion_tipo": "censo",
+   "pia_per_capita": 7372,
+   "pia_per_capita_real_2025": 7372,
+   "pim_per_capita": 7976,
+   "var_nominal": 0.0457,
+   "var_real": 0.0302
+  },
+  {
+   "anio": 2026,
+   "estado": "en_curso",
+   "pia": 257561619143,
+   "pim": 301110122796,
+   "dev": 235047267013,
+   "ejecucion": null,
+   "brecha_pia_pim": 0.1691,
+   "ejecucion_nivel": {
+    "gob_nacional": null,
+    "gob_regionales": null,
+    "gob_locales": null
+   },
+   "pia_nivel": {
+    "gob_nacional": 162305205072,
+    "gob_regionales": 59460754465,
+    "gob_locales": 35795659606
+   },
+   "ipc": 103.73,
+   "pia_real_2025": 248300028095,
+   "pbi_nominal": 1347000000000.0,
+   "pbi_fuente": "MMM 2027-2030 (proyección)",
+   "pia_pct_pbi": 0.1912,
+   "pim_pct_pbi": null,
+   "poblacion": 34541470,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 7457,
+   "pia_per_capita_real_2025": 7188,
+   "pim_per_capita": 8717,
+   "var_nominal": 0.0229,
+   "var_real": -0.0139
+  },
+  {
+   "anio": 2027,
+   "estado": "dictamen",
+   "pia": 266506316735,
+   "pim": null,
+   "dev": null,
+   "ejecucion": null,
+   "brecha_pia_pim": null,
+   "ejecucion_nivel": {
+    "gob_nacional": null,
+    "gob_regionales": null,
+    "gob_locales": null
+   },
+   "pia_nivel": {
+    "gob_nacional": 165604542258,
+    "gob_regionales": 58832594934,
+    "gob_locales": 42069179543
+   },
+   "ipc": 105.805,
+   "pia_real_2025": 251884425816,
+   "pbi_nominal": 1428000000000.0,
+   "pbi_fuente": "MMM 2027-2030 (proyección)",
+   "pia_pct_pbi": 0.1866,
+   "pim_pct_pbi": null,
+   "poblacion": 34929520,
+   "poblacion_tipo": "estimada",
+   "pia_per_capita": 7630,
+   "pia_per_capita_real_2025": 7211,
+   "pim_per_capita": null,
+   "var_nominal": 0.0347,
+   "var_real": 0.0144
+  }
+ ],
+ "crecimiento": {
+  "total_2012_2027": {
+   "desde": 2012,
+   "hasta": 2027,
+   "nominal_pct": 1.7896,
+   "real_pct": 0.7263,
+   "nominal_anual_pct": 0.0708,
+   "real_anual_pct": 0.0371,
+   "inflacion_acumulada_pct": 0.6159
+  },
+  "total_2012_2026": {
+   "desde": 2012,
+   "hasta": 2026,
+   "nominal_pct": 1.696,
+   "real_pct": 0.7018,
+   "nominal_anual_pct": 0.0734,
+   "real_anual_pct": 0.0387,
+   "inflacion_acumulada_pct": 0.5842
+  },
+  "por_nivel_2012_2027": {
+   "gob_nacional": {
+    "desde": 2012,
+    "hasta": 2027,
+    "nominal_pct": 1.5488,
+    "real_pct": 0.5773,
+    "nominal_anual_pct": 0.0644,
+    "real_anual_pct": 0.0308,
+    "inflacion_acumulada_pct": 0.6159
+   },
+   "gob_regionales": {
+    "desde": 2012,
+    "hasta": 2027,
+    "nominal_pct": 2.9781,
+    "real_pct": 1.4618,
+    "nominal_anual_pct": 0.0964,
+    "real_anual_pct": 0.0619,
+    "inflacion_acumulada_pct": 0.6159
+   },
+   "gob_locales": {
+    "desde": 2012,
+    "hasta": 2027,
+    "nominal_pct": 1.6673,
+    "real_pct": 0.6506,
+    "nominal_anual_pct": 0.0676,
+    "real_anual_pct": 0.034,
+    "inflacion_acumulada_pct": 0.6159
+   }
+  },
+  "metodo": "Real = PIA deflactado con el IPC de Lima promedio anual (BCRP PN01271PM, base 2025 = 100). 2026 usa el promedio ene-oct 2026. 2027 no tiene IPC: se supone 2 % de inflación (meta del BCRP) sobre 2026, por lo que el crecimiento real hasta 2027 es una estimación. El tramo 2012-2026 sí usa solo datos observados."
+ },
+ "ejecucion": {
+  "anios": "2012-2025 (cerrados)",
+  "ejecucion_promedio": {
+   "total": 0.8731,
+   "gob_nacional": 0.9186,
+   "gob_regionales": 0.896,
+   "gob_locales": 0.7222
+  },
+  "brecha_pia_pim_promedio": {
+   "total": 0.1864,
+   "gob_nacional": 0.0063,
+   "gob_regionales": 0.3733,
+   "gob_locales": 0.9596
+  },
+  "ejecucion_min": {
+   "anio": 2020,
+   "valor": 0.8398
+  },
+  "ejecucion_max": {
+   "anio": 2025,
+   "valor": 0.9311
+  },
+  "brecha_min": {
+   "anio": 2025,
+   "valor": 0.082
+  },
+  "brecha_max": {
+   "anio": 2012,
+   "valor": 0.281
+  },
+  "ejecucion_2026_parcial": {
+   "dev": 235047267013,
+   "pim": 301110122796,
+   "avance": 0.7806,
+   "corte": "22-nov-2026"
+  },
+  "nota": "Ejecución = devengado / PIM. Brecha = PIM / PIA − 1. El PIM de cada nivel incluye transferencias entre niveles: el Gobierno Nacional suele cerrar con PIM menor a su PIA porque transfiere a regiones y municipios."
+ },
+ "real_2027_sensibilidad": {
+  "inflacion_2pct": 0.0144,
+  "inflacion_3_5pct": -0.0003,
+  "nota": "Inflación 2027 aún no observada. La de Lima en octubre de 2026 fue 5,3 % interanual (CF, Informe 05-2026-CF), por encima del rango meta; con 2 % (meta) el PIA 2027 sube 1,4 % real, con 3,5 % queda plano."
+ },
+ "poblacion": {
+  "censo_2017": 31237385,
+  "censo_2025": 34157732,
+  "tasa_anual": 0.01123,
+  "metodo": "Crecimiento geométrico constante entre censos, extendido a 2012-2016 y 2026-2030."
+ },
+ "composicion": {
+  "anios": [
+   2024,
+   2025,
+   2026,
+   2027
+  ],
+  "total": {
+   "2024": {
+    "corriente": 148223908018,
+    "capital": 64217857436,
+    "deuda": 28364451191,
+    "pct_corriente": 0.6155,
+    "pct_capital": 0.2667,
+    "pct_deuda": 0.1178
+   },
+   "2025": {
+    "corriente": 159177936188,
+    "capital": 65060336837,
+    "deuda": 27562772160,
+    "pct_corriente": 0.6322,
+    "pct_capital": 0.2584,
+    "pct_deuda": 0.1095
+   },
+   "2026": {
+    "corriente": 167054939680,
+    "capital": 57778573442,
+    "deuda": 32728106021,
+    "pct_corriente": 0.6486,
+    "pct_capital": 0.2243,
+    "pct_deuda": 0.1271
+   },
+   "2027": {
+    "corriente": 178222910301,
+    "capital": 57061931096,
+    "deuda": 31221475338,
+    "pct_corriente": 0.6687,
+    "pct_capital": 0.2141,
+    "pct_deuda": 0.1172
+   }
+  },
+  "nivel": {},
+  "variacion_2027_vs_2026": {
+   "total": {
+    "corriente": {
+     "pia_2026": 167054939680,
+     "pia_2027": 178222910301,
+     "delta": 11167970621,
+     "pct": 0.0669
+    },
+    "capital": {
+     "pia_2026": 57778573442,
+     "pia_2027": 57061931096,
+     "delta": -716642346,
+     "pct": -0.0124
+    },
+    "deuda": {
+     "pia_2026": 32728106021,
+     "pia_2027": 31221475338,
+     "delta": -1506630683,
+     "pct": -0.046
+    }
+   },
+   "gob_nacional": {
+    "corriente": {
+     "pia_2026": 103004886688,
+     "pia_2027": 110995034367,
+     "delta": 7990147679,
+     "pct": 0.0776
+    },
+    "capital": {
+     "pia_2026": 27817177563,
+     "pia_2027": 25229150887,
+     "delta": -2588026676,
+     "pct": -0.093
+    },
+    "deuda": {
+     "pia_2026": 31483140821,
+     "pia_2027": 29380357004,
+     "delta": -2102783817,
+     "pct": -0.0668
+    }
+   },
+   "gob_regionales": {
+    "corriente": {
+     "pia_2026": 44113830526,
+     "pia_2027": 45937203718,
+     "delta": 1823373192,
+     "pct": 0.0413
+    },
+    "capital": {
+     "pia_2026": 15080130603,
+     "pia_2027": 12561140111,
+     "delta": -2518990492,
+     "pct": -0.167
+    },
+    "deuda": {
+     "pia_2026": 266793336,
+     "pia_2027": 334251105,
+     "delta": 67457769,
+     "pct": 0.2528
+    }
+   },
+   "gob_locales": {
+    "corriente": {
+     "pia_2026": 19936222466,
+     "pia_2027": 21290672216,
+     "delta": 1354449750,
+     "pct": 0.0679
+    },
+    "capital": {
+     "pia_2026": 14881265276,
+     "pia_2027": 19271640098,
+     "delta": 4390374822,
+     "pct": 0.295
+    },
+    "deuda": {
+     "pia_2026": 978171864,
+     "pia_2027": 1506867229,
+     "delta": 528695365,
+     "pct": 0.5405
+    }
+   }
+  },
+  "por_nivel_var": {
+   "gob_nacional": {
+    "pia_2026": 162305205072,
+    "pia_2027": 165604542258,
+    "delta": 3299337186,
+    "pct": 0.0203
+   },
+   "gob_regionales": {
+    "pia_2026": 59460754465,
+    "pia_2027": 58832594934,
+    "delta": -628159531,
+    "pct": -0.0106
+   },
+   "gob_locales": {
+    "pia_2026": 35795659606,
+    "pia_2027": 42069179543,
+    "delta": 6273519937,
+    "pct": 0.1753
+   }
+  },
+  "personal_5_21": {
+   "2024": 79923491228,
+   "2025": 83655277143,
+   "2026": 93956938130
+  },
+  "reserva_contingencia": {
+   "2024": 2201962210,
+   "2025": 6876048927,
+   "2026": 4060597553
+  },
+  "fuente": {
+   "pia": {
+    "2024": {
+     "ro": 156895367281,
+     "rdr": 8057612839,
+     "rooc": 29384083810,
+     "dyt": 1292166852,
+     "rd": 45176985863
+    },
+    "2025": {
+     "ro": 166874905062,
+     "rdr": 7991228073,
+     "rooc": 31391114247,
+     "dyt": 495192093,
+     "rd": 45048605710
+    },
+    "2026": {
+     "ro": 171239540211,
+     "rdr": 9042023112,
+     "rooc": 31902777237,
+     "dyt": 521392059,
+     "rd": 44855886524
+    },
+    "2027": {
+     "ro": 167836767242,
+     "rdr": 17207987484,
+     "rooc": 24435877342,
+     "dyt": 678117850,
+     "rd": 56347566817
+    }
+   },
+   "pct": {
+    "2024": {
+     "ro": 0.6515,
+     "rdr": 0.0335,
+     "rooc": 0.122,
+     "dyt": 0.0054,
+     "rd": 0.1876
+    },
+    "2025": {
+     "ro": 0.6627,
+     "rdr": 0.0317,
+     "rooc": 0.1247,
+     "dyt": 0.002,
+     "rd": 0.1789
+    },
+    "2026": {
+     "ro": 0.6648,
+     "rdr": 0.0351,
+     "rooc": 0.1239,
+     "dyt": 0.002,
+     "rd": 0.1742
+    },
+    "2027": {
+     "ro": 0.6298,
+     "rdr": 0.0646,
+     "rooc": 0.0917,
+     "dyt": 0.0025,
+     "rd": 0.2114
+    }
+   },
+   "variacion_2027_vs_2026": {
+    "ro": {
+     "pia_2026": 171239540211,
+     "pia_2027": 167836767242,
+     "delta": -3402772969,
+     "pct": -0.0199
+    },
+    "rdr": {
+     "pia_2026": 9042023112,
+     "pia_2027": 17207987484,
+     "delta": 8165964372,
+     "pct": 0.9031
+    },
+    "rooc": {
+     "pia_2026": 31902777237,
+     "pia_2027": 24435877342,
+     "delta": -7466899895,
+     "pct": -0.2341
+    },
+    "dyt": {
+     "pia_2026": 521392059,
+     "pia_2027": 678117850,
+     "delta": 156725791,
+     "pct": 0.3006
+    },
+    "rd": {
+     "pia_2026": 44855886524,
+     "pia_2027": 56347566817,
+     "delta": 11491680293,
+     "pct": 0.2562
+    }
+   },
+   "advertencia_rdr": "El salto de RDR (+90 %) no está verificado (posible reclasificación); no se usa como hallazgo."
+  }
+ },
+ "mmm": {
+  "pbi_nominal_mil_m": {
+   "2025": 1214,
+   "2026": 1347,
+   "2027": 1428,
+   "2028": 1516,
+   "2029": 1608,
+   "2030": 1705
+  },
+  "pbi_real_var": {
+   "2026": 3.4,
+   "2027": 3.4,
+   "2028": 4.0,
+   "2029": 4.0,
+   "2030": 4.0
+  },
+  "gnf_gg_mm": {
+   "2025": 241743,
+   "2026": 261653,
+   "2027": 272364,
+   "2028": 279821,
+   "2029": 296834,
+   "2030": 315732
+  },
+  "gnf_gg_pct_pbi": {
+   "2025": 19.9,
+   "2026": 19.4,
+   "2027": 19.1,
+   "2028": 18.5,
+   "2029": 18.5,
+   "2030": 18.5
+  },
+  "ingresos_gg_pct_pbi": {
+   "2025": 19.0,
+   "2026": 19.4,
+   "2027": 19.4,
+   "2028": 19.1,
+   "2029": 19.1,
+   "2030": 19.1
+  },
+  "deficit_pct_pbi": {
+   "2025": 2.2,
+   "2026": 1.8,
+   "2027": 1.4,
+   "2028": 1.0,
+   "2029": 1.0,
+   "2030": 1.0
+  },
+  "deuda_pct_pbi": {
+   "2025": 30.1,
+   "2026": 29.3,
+   "2027": 29.3,
+   "2028": 28.9,
+   "2029": 28.3,
+   "2030": 27.7
+  },
+  "cobre_cusd_lb": {
+   "2025": 451,
+   "2026": 590,
+   "2027": 570,
+   "2028": 560,
+   "2029": 560,
+   "2030": 560
+  },
+  "oro_usd_oz": {
+   "2025": 3442,
+   "2026": 4580,
+   "2027": 4400,
+   "2028": 4300,
+   "2029": 4200,
+   "2030": 4100
+  },
+  "costo_medidas_rrhh_2021_2026_mm": {
+   "2022": 3539,
+   "2023": 10248,
+   "2024": 15097,
+   "2025": 21384,
+   "2026": 29767,
+   "2027": 49842
+  },
+  "costo_total_medidas_rrhh_2027_mil_m": 64,
+  "leyes_impacto_fiscal_2021_2026": 214
+ },
+ "cf05": {
+  "pl": "PL 0791-2026-2031-CD (cláusula de excepción por El Niño)",
+  "deficit_propuesto": {
+   "2027": 2.4,
+   "2028": 2.2,
+   "2029": 1.8,
+   "2030": 1.4,
+   "2031": 1.0
+  },
+  "suspende_regla_gnf": [
+   2026,
+   2027
+  ],
+  "limite_gasto_corriente_real": {
+   "2026": 10.5,
+   "2027": 6.5
+  },
+  "espacio_gasto_corriente_extra_mil_m": {
+   "2026": 17,
+   "2027": 11,
+   "total": 28
+  },
+  "deuda_2035_pct_pbi": 29.1,
+  "limite_deuda_2035": 30.0,
+  "inflacion_lima_oct_2026": 5.3,
+  "recaudacion_minera_ene_set_2026_mil_m": 37,
+  "costo_ley_32581_pensiones_docentes_mil_m_anual": 8,
+  "anios_incumplimiento_reglas": 4,
+  "estado": "Proyecto de ley con opinión del CF del 5-nov-2026; no se verificó si el Congreso lo aprobó."
+ },
+ "bcrp_ri": {
+  "pbi_real_var": {
+   "2026": 3.2,
+   "2027": 3.0
+  },
+  "efecto_nino_pbi": {
+   "2026": -0.9,
+   "2027": -1.1
+  }
+ },
+ "escenarios": {
+  "conservador": {
+   "nombre": "Conservador",
+   "supuestos": [
+    "El PIA crece solo con la inflación meta (2 % anual): cero crecimiento real.",
+    "Precios de metales a la baja en 2027 (el MMM ya supone cobre de 590 a 560 ¢US$/lb; el Banco Mundial, citado por el CF, prevé caídas mayores) y menos canon.",
+    "Se cumple la consolidación al 1,0 % del PBI de déficit y la rigidez salarial se paga recortando inversión."
+   ],
+   "puntos": [
+    {
+     "anio": 2028,
+     "pia": 271836443070,
+     "tasa": 0.02,
+     "pct_pbi_mmm": 0.1793,
+     "per_capita": 7696,
+     "real_2025": 251884425816
+    },
+    {
+     "anio": 2029,
+     "pia": 277273171931,
+     "tasa": 0.02,
+     "pct_pbi_mmm": 0.1724,
+     "per_capita": 7763,
+     "real_2025": 251884425816
+    },
+    {
+     "anio": 2030,
+     "pia": 282818635370,
+     "tasa": 0.02,
+     "pct_pbi_mmm": 0.1659,
+     "per_capita": 7830,
+     "real_2025": 251884425816
+    }
+   ]
+  },
+  "base": {
+   "nombre": "Base (MMM)",
+   "supuestos": [
+    "El PIA crece al mismo ritmo que el gasto no financiero del gobierno general proyectado en el MMM 2027-2030 (+2,7 % en 2028, +6,1 % en 2029, +6,4 % en 2030).",
+    "PBI real +4,0 % anual 2028-2030 y déficit de 1,0 % del PBI desde 2028 (MMM de agosto de 2026).",
+    "Primer presupuesto top-down (LGAM, arts. 46-50) aplicado en 2028 como techo efectivo."
+   ],
+   "puntos": [
+    {
+     "anio": 2028,
+     "pia": 273802940385,
+     "tasa": 0.0274,
+     "pct_pbi_mmm": 0.1806,
+     "per_capita": 7752,
+     "real_2025": 253706587855
+    },
+    {
+     "anio": 2029,
+     "pia": 290450044873,
+     "tasa": 0.0608,
+     "pct_pbi_mmm": 0.1806,
+     "per_capita": 8132,
+     "real_2025": 263854747546
+    },
+    {
+     "anio": 2030,
+     "pia": 308941609006,
+     "tasa": 0.0637,
+     "pct_pbi_mmm": 0.1812,
+     "per_capita": 8553,
+     "real_2025": 275150114113
+    }
+   ]
+  },
+  "expansivo": {
+   "nombre": "Expansivo",
+   "supuestos": [
+    "El PIA sigue su tendencia 2012-2027: +7,1 % nominal anual.",
+    "Se aprueba la senda flexible de la PL 0791 (déficit 2,2 % en 2028, 1,8 % en 2029, 1,4 % en 2030) y las leyes con costo permanente (negociación colectiva, pensiones docentes) entran al presupuesto.",
+    "Precios de metales altos sostienen canon y recursos determinados."
+   ],
+   "puntos": [
+    {
+     "anio": 2028,
+     "pia": 285374963960,
+     "tasa": 0.0708,
+     "pct_pbi_mmm": 0.1882,
+     "per_capita": 8079,
+     "real_2025": 264429258004
+    },
+    {
+     "anio": 2029,
+     "pia": 305579511408,
+     "tasa": 0.0708,
+     "pct_pbi_mmm": 0.19,
+     "per_capita": 8555,
+     "real_2025": 277598872030
+    },
+    {
+     "anio": 2030,
+     "pia": 327214540816,
+     "tasa": 0.0708,
+     "pct_pbi_mmm": 0.1919,
+     "per_capita": 9059,
+     "real_2025": 291424384480
+    }
+   ]
+  }
+ },
+ "pim_rango": {
+  "brecha_min_2025": 0.082,
+  "brecha_prom_2012_2025": 0.1864
+ }
+}

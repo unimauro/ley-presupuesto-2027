@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZXCZ7VC"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Presupuesto 2027: análisis y perspectivas</title>
+<meta name="description" content="Análisis del presupuesto público del Perú 2012-2030: crecimiento nominal y real, per cápita, % del PBI, composición 2027 vs 2026, escenarios 2028-2030, riesgos y oportunidades de la Ley de Presupuesto 2027.">
+<meta property="og:title" content="Presupuesto público del Perú: análisis y perspectivas 2027-2030">
+<meta property="og:description" content="S/ 266 506 millones en 2027: crece 3,5 % en soles, casi nada en términos reales. Tendencia 2012-2027 y tres escenarios para 2028-2030.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://unimauro.github.io/ley-presupuesto-2027/analisis.html">
+<meta property="og:image" content="https://unimauro.github.io/ley-presupuesto-2027/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://unimauro.github.io/ley-presupuesto-2027/og.png">
+<link rel="canonical" href="https://unimauro.github.io/ley-presupuesto-2027/analisis.html">
+<meta name="theme-color" content="#C8102E">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="chat/chat.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rojo:#C8102E;--rojo-s:#FBE9EC;--navy:#1F3A5F;--azul:#5B7DB1;--azul-s:#E7EEF8;
+  --oro:#D9A400;--oro-txt:#7A5A00;--oro-s:#FFF4D6;--verde:#2E7D5B;
+  --crema:#FBF6EE;--card:#fff;--tinta:#1C2430;--gris:#5A6472;--linea:#E8DFD0;
+  --serif:"Fraunces",Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --radio:16px;--sombra:0 8px 24px rgba(31,58,95,.08),0 2px 6px rgba(31,58,95,.05);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--tinta);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden}
+a{color:var(--navy);text-underline-offset:3px}
+a:hover{color:var(--rojo)}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px;border-radius:6px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.franja{height:8px;background:repeating-linear-gradient(90deg,var(--rojo) 0 18px,var(--oro) 18px 24px,var(--navy) 24px 38px,var(--oro) 38px 44px)}
+.volver{display:inline-block;margin:16px 0 0;font-weight:600;text-decoration:none;font-size:.95rem}
+h1,h2,h3{font-family:var(--serif);color:var(--navy);letter-spacing:-.01em;line-height:1.15}
+h1{font-size:clamp(1.7rem,6.5vw,2.8rem);margin:14px 0 10px;font-weight:800}
+h2{font-size:clamp(1.35rem,4.8vw,2rem);margin:0 0 6px;font-weight:800}
+h3{font-size:1.1rem;margin:0 0 4px}
+.kicker{font-size:.76rem;letter-spacing:.09em;text-transform:uppercase;color:var(--rojo);font-weight:700;margin:0}
+.bajada{color:var(--gris);margin:0 0 16px;max-width:680px}
+.cifra{font-family:var(--serif);font-weight:800;color:var(--rojo);font-size:clamp(2.6rem,12vw,4.6rem);line-height:1;margin:10px 0 4px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.cifra small{font-size:.42em;color:var(--navy);margin-right:.15em;vertical-align:.5em}
+.cifra-pie{margin:0 0 14px;font-weight:600;color:var(--navy)}
+section.bloque{padding:34px 0 8px;border-top:1px solid var(--linea)}
+.tarjeta{background:var(--card);border-radius:var(--radio);box-shadow:var(--sombra);padding:16px;margin:12px 0}
+.frases{margin:10px 0 0;padding-left:1.1em}
+.frases li{margin:0 0 6px}
+.etq{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 8px;vertical-align:middle;margin-left:6px}
+.etq.obs{background:var(--azul-s);color:var(--navy)}
+.etq.dic{background:var(--rojo-s);color:var(--rojo)}
+.etq.pro{background:var(--oro-s);color:var(--oro-txt)}
+details{background:var(--card);border-radius:12px;border:1px solid var(--linea);padding:10px 14px;margin:12px 0}
+details summary{cursor:pointer;font-weight:700;color:var(--navy)}
+details p,details li{font-size:.94rem}
+.tabla{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
+.tabla th,.tabla td{padding:6px 6px;border-bottom:1px solid var(--linea);text-align:right}
+.tabla th:first-child,.tabla td:first-child{text-align:left}
+.tabla-scroll{overflow-x:auto}
+/* resumen */
+.hallazgos{display:grid;gap:10px;grid-template-columns:1fr;margin:16px 0 0;padding:0;list-style:none;counter-reset:h}
+.hallazgos li{background:var(--card);border-radius:14px;box-shadow:var(--sombra);padding:14px 14px 14px 52px;position:relative;counter-increment:h}
+.hallazgos li::before{content:counter(h);position:absolute;left:14px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--rojo);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9rem}
+.hallazgos b{display:block;color:var(--navy);font-family:var(--serif);font-size:1.05rem;margin-bottom:2px}
+.hallazgos span{font-size:.94rem;color:var(--tinta)}
+/* gráficos */
+figure{margin:0}
+.svg{width:100%;height:auto;display:block;overflow:visible}
+.svg text{font-family:var(--sans);font-size:11px;fill:var(--gris)}
+.svg .eje{stroke:var(--linea);stroke-width:1}
+.svg .lbl{font-weight:700;font-size:12px}
+.leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0 0;padding:0;list-style:none;font-size:.82rem;color:var(--gris)}
+.leyenda i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.leyenda i.punteado{background:repeating-linear-gradient(90deg,currentColor 0 4px,transparent 4px 7px)!important;height:3px}
+figcaption{font-size:.8rem;color:var(--gris);margin-top:6px}
+.grid2{display:grid;gap:12px;grid-template-columns:1fr}
+/* animación */
+.anim .l{transition:stroke-dashoffset 1.6s ease-out}
+.anim .b{transform-box:fill-box;transform-origin:0 100%;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.anim .bh{transform-box:fill-box;transform-origin:0 0;transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.anim .f{opacity:0;transition:opacity 1s ease .5s}
+.anim.on .b,.anim.on .bh{transform:none}
+.anim.on .f{opacity:1}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .anim .l,.anim .b,.anim .bh,.anim .f{transition:none!important;transform:none!important;opacity:1!important;stroke-dashoffset:0!important}
+}
+/* escenarios */
+.escenarios{display:grid;gap:10px;grid-template-columns:1fr}
+.esc{background:var(--card);border-radius:14px;box-shadow:var(--sombra);padding:14px;border-top:5px solid var(--gris)}
+.esc.conservador{border-color:var(--azul)}.esc.base{border-color:var(--navy)}.esc.expansivo{border-color:var(--oro)}
+.esc .n{font-family:var(--serif);font-weight:800;font-size:1.7rem;color:var(--navy);margin:2px 0}
+.esc ul{margin:6px 0 0;padding-left:1.1em;font-size:.88rem}
+/* riesgos */
+.ro{display:grid;gap:12px;grid-template-columns:1fr}
+.lista-ro{list-style:none;margin:0;padding:0}
+.lista-ro li{background:var(--card);border-radius:12px;box-shadow:var(--sombra);padding:12px 14px;margin:0 0 8px;border-left:5px solid var(--rojo)}
+.lista-ro.op li{border-left-color:var(--verde)}
+.lista-ro b{color:var(--navy)}
+.lista-ro small{display:block;color:var(--oro-txt);font-weight:700;font-size:.75rem;letter-spacing:.03em;text-transform:uppercase}
+.lista-ro p{margin:4px 0 0;font-size:.92rem}
+/* indicadores */
+.indic{display:grid;gap:10px;grid-template-columns:1fr;list-style:none;margin:0;padding:0}
+.indic li{background:var(--card);border-radius:12px;box-shadow:var(--sombra);padding:12px 14px}
+.indic b{color:var(--navy);display:block}
+.indic .meta{font-size:.82rem;color:var(--gris)}
+.indic .al{font-size:.88rem;margin-top:4px}
+/* pie */
+footer{margin-top:40px;background:var(--navy);color:#fff;padding:28px 0 36px}
+footer a{color:#fff}
+.apoyo h2{color:#fff;font-size:1.3rem}
+.apoyo p{color:#dfe7f2;margin:0 0 12px}
+.botones{display:flex;flex-wrap:wrap;gap:8px}
+.b-pay{display:inline-block;border:0;border-radius:999px;padding:10px 16px;font-weight:700;text-decoration:none;cursor:pointer;font-size:.95rem}
+.b-yape{background:#742284;color:#fff}.b-cafe{background:var(--oro);color:#1C2430}.b-paypal{background:#fff;color:#003087}.b-wa{background:#25D366;color:#0b2e17}
+.yape{background:#fff;color:var(--tinta);border-radius:14px;padding:14px;margin:12px 0 0;max-width:340px;text-align:center}
+.yape img{max-width:180px;height:auto}
+.yape p{color:var(--tinta)!important;font-size:.9rem}
+.love{margin:22px 0 4px;font-size:1rem}
+.contacto{font-size:.9rem;color:#dfe7f2}
+.pdf{display:inline-block;margin:6px 0 0;background:var(--rojo);color:#fff;text-decoration:none;border-radius:999px;padding:10px 16px;font-weight:700}
+.pdf:hover{color:#fff;background:#9E0C24}
+.menu{position:sticky;top:0;z-index:50;background:rgba(251,246,238,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea)}
+.menu ul{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;list-style:none;margin:0 auto;padding:8px 16px;max-width:980px}
+.menu a,.menu button{display:inline-block;font:inherit;font-size:.9rem;font-weight:600;color:var(--navy);text-decoration:none;padding:6px 10px;border-radius:999px;border:0;background:none;cursor:pointer}
+.menu a:hover,.menu button:hover{background:var(--azul-s);color:var(--navy)}
+.menu a[aria-current="page"]{background:var(--navy);color:#fff}
+.menu .m-chat{background:var(--rojo);color:#fff}
+.menu .m-chat:hover{background:#9E0C24;color:#fff}
+@media (max-width:430px){.menu ul{gap:2px;padding:8px 10px;flex-wrap:nowrap;justify-content:space-between}.menu a,.menu button{font-size:.82rem;padding:6px 8px;white-space:nowrap}.menu .emo{display:none}}
+.cargando{color:var(--gris);font-style:italic}
+@media (min-width:720px){
+  .hallazgos{grid-template-columns:1fr 1fr}
+  .hallazgos li:last-child{grid-column:1/-1}
+  .grid2{grid-template-columns:1fr 1fr}
+  .escenarios{grid-template-columns:repeat(3,1fr)}
+  .ro{grid-template-columns:1fr 1fr}
+  .indic{grid-template-columns:1fr 1fr}
+  .tarjeta{padding:20px}
+}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MZXCZ7VC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="franja" aria-hidden="true"></div>
+<nav class="menu" aria-label="Menú principal">
+  <ul>
+    <li><a href="./">Historia</a></li>
+    <li><a href="analisis.html" aria-current="page">Perspectivas</a></li>
+    <li><button type="button" class="m-chat" id="m-chat"><span class="emo" aria-hidden="true">💬 </span>Pregúntale</button></li>
+    <li><a href="./#documentos">Documentos</a></li>
+  </ul>
+</nav>
+<main class="wrap">
+  <a class="volver" href="./">← Volver a la historia del presupuesto</a>
+
+  <header>
+    <p class="kicker" style="margin-top:14px">Análisis · Ley de Presupuesto 2027 (dictamen del 20-nov-2026)</p>
+    <h1>¿Cuánto crece el presupuesto público del Perú y hacia dónde va?</h1>
+    <p class="bajada">Tendencia 2012-2027, presupuesto por persona y como parte de la economía, composición 2027 frente a 2026 y tres escenarios para 2028-2030. Cada cifra indica si es <span class="etq obs">observada</span>, <span class="etq dic">del dictamen</span> o <span class="etq pro">proyección</span>.</p>
+    <p class="cifra" id="hero-cifra"><small>S/</small>266,5 mil M</p>
+    <p class="cifra-pie">Presupuesto inicial (PIA) 2027 · +3,5 % en soles, entre +1,4 % y 0 % en términos reales</p>
+    <a class="pdf" href="assets/analisis-perspectivas-2027.pdf">Descargar el análisis en PDF</a>
+  </header>
+
+  <section class="bloque" id="resumen" aria-labelledby="t-resumen">
+    <p class="kicker">1 · Resumen ejecutivo</p>
+    <h2 id="t-resumen">Cinco cosas que hay que saber</h2>
+    <ol class="hallazgos" id="hallazgos"><li class="cargando">Cargando datos…</li></ol>
+  </section>
+
+  <section class="bloque" id="tendencia" aria-labelledby="t-tend">
+    <p class="kicker">2 · Tendencia 2012 → 2030</p>
+    <h2 id="t-tend">Casi se triplicó en soles; descontada la inflación, +70 %</h2>
+    <p class="cifra" id="c-tend">7,1 %</p>
+    <p class="cifra-pie">crecimiento nominal promedio por año, 2012-2027 (3,7 % real)</p>
+    <div class="tarjeta"><figure class="anim" id="g-tend"></figure></div>
+    <ul class="frases">
+      <li>El presupuesto aprobado (PIA) es solo el punto de partida: el modificado (PIM) terminó en promedio <b>18,6 %</b> más alto entre 2012 y 2025.</li>
+      <li>Dos quiebres: en <b>2020</b> el PIM saltó por la pandemia; en <b>2023-2024</b> el PIA creció 9,0 % y 12,1 % (la mayor alza desde 2013) y luego se frenó.</li>
+      <li>Desde 2026 el PIA <b>no crece en términos reales</b>: en soles de 2025, el de 2027 es igual al de 2025.</li>
+    </ul>
+    <div class="tarjeta"><h3>Ejecución: cuánto del PIM se gasta</h3><figure class="anim" id="g-ejec"></figure></div>
+    <details><summary>Ver la serie completa (PIA, PIM, devengado, real)</summary><div class="tabla-scroll" id="t-serie"></div>
+      <p>Fuente: MEF, Consulta Amigable (PIA, PIM y devengado); BCRP, IPC Lima promedio anual (base 2025). 2026: PIM y devengado al 22-nov-2026. 2027: dictamen; el valor real usa inflación supuesta de 2 % (meta BCRP).</p></details>
+  </section>
+
+  <section class="bloque" id="percapita" aria-labelledby="t-pc">
+    <p class="kicker">3 · Por persona y frente a la economía</p>
+    <h2 id="t-pc">S/ 7 630 por peruano, pero menos peso en el PBI</h2>
+    <div class="grid2">
+      <div>
+        <p class="cifra" id="c-pc"><small>S/</small>7 630</p>
+        <p class="cifra-pie">PIA 2027 por habitante (S/ 7 211 en soles de 2025)</p>
+        <div class="tarjeta"><figure class="anim" id="g-pc"></figure></div>
+      </div>
+      <div>
+        <p class="cifra" id="c-pbi">18,7 %</p>
+        <p class="cifra-pie">PIA 2027 como % del PBI proyectado (20,7 % en 2025)</p>
+        <div class="tarjeta"><figure class="anim" id="g-pbi"></figure></div>
+      </div>
+    </div>
+    <ul class="frases">
+      <li>Por persona, el PIA se multiplicó por 2,4 desde 2012; en términos reales, por 1,46. En 2026-2027 el valor real por persona <b>baja</b> frente a 2025.</li>
+      <li>Como % del PBI, 2027 sería el nivel más bajo desde 2012, porque el PBI nominal crece rápido con los precios de los metales (proyección del MMM).</li>
+    </ul>
+    <details><summary>Cómo se calculó</summary>
+      <p>Población: censos del INEI de 2017 (31 237 385) y 2025 (34 157 732); los demás años se estiman con crecimiento constante de 1,12 % anual (el INEI reporta 1,11 %). No es la proyección oficial año por año del INEI, que no se pudo obtener.</p>
+      <p>PBI: BCRP observado hasta 2025; 2026-2030 proyección del Marco Macroeconómico Multianual 2027-2030 (S/ 1 347, 1 428, 1 516, 1 608 y 1 705 mil millones). El BCRP (setiembre de 2026) proyecta menos crecimiento real (3,2 % en 2026 y 3,0 % en 2027 frente a 3,4 % del MMM): con un PBI menor, el % sería un poco más alto.</p>
+    </details>
+  </section>
+
+  <section class="bloque" id="composicion" aria-labelledby="t-comp">
+    <p class="kicker">4 · Composición 2027 frente a 2026</p>
+    <h2 id="t-comp">Sube el gasto corriente, baja la inversión</h2>
+    <p class="cifra">66,9 %</p>
+    <p class="cifra-pie">del PIA 2027 es gasto corriente (61,6 % en 2024) <span class="etq dic">dictamen</span></p>
+    <div class="tarjeta"><h3>Corriente, capital y deuda (% del PIA)</h3><figure class="anim" id="g-comp"></figure></div>
+    <div class="grid2">
+      <div class="tarjeta"><h3>Variación 2027 vs 2026</h3><figure class="anim" id="g-var"></figure></div>
+      <div class="tarjeta"><h3>¿Con qué se financia? (% del PIA)</h3><figure class="anim" id="g-fuente"></figure></div>
+    </div>
+    <ul class="frases">
+      <li>Gasto corriente <b>+6,7 %</b>, inversión <b>−1,2 %</b>, deuda <b>−4,6 %</b>: más planilla y servicios, menos obra.</li>
+      <li>Los municipios reciben <b>+17,5 %</b> (su inversión, +29,5 %); las regiones, −1,1 %.</li>
+      <li>Recursos ordinarios (impuestos) bajan de 66,5 % a 63,0 % del total; los recursos determinados (canon, regalías y otros) suben a 21,1 % y el endeudamiento baja 23,4 %.</li>
+    </ul>
+    <details><summary>Notas sobre la composición</summary>
+      <p>Corriente = genéricas 5-xx; capital = 6-xx; deuda = 7-28 (MEF, Consulta Amigable; 2027 del dictamen). La Reserva de Contingencia está dentro de corriente o capital.</p>
+      <p>La partida de personal (5-21) pasó de S/ 79,9 mil millones (2024) a S/ 94,0 mil millones (2026), +17,6 % en dos años. El dictamen no trae el detalle por genérica de 2027.</p>
+      <p>Los recursos directamente recaudados aparecen casi duplicados en 2027 (+90 %); puede ser una reclasificación y <b>no está verificado</b>, por eso no se usa como hallazgo.</p>
+    </details>
+  </section>
+
+  <section class="bloque" id="escenarios" aria-labelledby="t-esc">
+    <p class="kicker">5 · Perspectivas 2028-2030</p>
+    <h2 id="t-esc">Un rango, no un número: de S/ 283 a S/ 327 mil millones en 2030</h2>
+    <p class="bajada">Tres escenarios con supuestos explícitos. No son pronósticos: muestran cuánto puede moverse el presupuesto según cómo evolucionen ingresos, reglas fiscales y presiones de gasto.</p>
+    <div class="tarjeta"><figure class="anim" id="g-rango"></figure></div>
+    <div class="escenarios" id="escenarios-cards"></div>
+    <details><summary>Qué mueve el rango</summary>
+      <ul>
+        <li><b>Ingresos tributarios y metales.</b> El MMM supone ingresos del gobierno general de 19,1 % del PBI en 2028-2030 y cobre de 560 ¢US$/lb (590 en 2026). La recaudación minera de 2026 es récord (CF); si los precios caen, bajan el impuesto a la renta y el canon.</li>
+        <li><b>Reglas fiscales.</b> Las vigentes fijan déficit de 1,4 % del PBI en 2027 y 1,0 % desde 2028. La PL 0791-2026-2031-CD propone 2,4 % (2027), 2,2 % (2028), 1,8 % (2029) y 1,4 % (2030), y suspender la regla de gasto no financiero en 2026-2027 (CF, Informe 05-2026-CF). No se verificó si el Congreso la aprobó.</li>
+        <li><b>Presión salarial.</b> Las leyes de personal 2021-2026 cuestan S/ 49,8 mil millones en 2027 (MMM, recuadro 5) y los aumentos por negociación colectiva (arts. 22-31) se fijan por decreto.</li>
+        <li><b>Gobiernos subnacionales.</b> Reciben más inversión pero ejecutan menos (municipios: 72 % promedio).</li>
+        <li><b>Deuda.</b> El MMM la ubica entre 28 % y 29 % del PBI; los intereses suben de S/ 21,3 a 28,5 mil millones entre 2026 y 2030.</li>
+        <li><b>Top-down desde 2028 (arts. 46-50).</b> El techo multianual (LGAM) debería alinear el PIA 2028 con el escenario base.</li>
+      </ul>
+      <p>El PIM de cada año terminaría más alto: entre 8,2 % (brecha de 2025) y 18,6 % (promedio 2012-2025) sobre el PIA.</p>
+    </details>
+  </section>
+
+  <section class="bloque" id="riesgos" aria-labelledby="t-rie">
+    <p class="kicker">6 · Riesgos y oportunidades</p>
+    <h2 id="t-rie">Lo que puede salir mal y lo que se puede aprovechar</h2>
+    <div class="tarjeta"><h3>Matriz de riesgos</h3><figure class="anim" id="g-matriz"></figure>
+      <figcaption>Probabilidad e impacto son una valoración del autor (1 = bajo, 3 = alto), no una medición.</figcaption></div>
+    <div class="ro">
+      <div><h3>5 riesgos</h3><ul class="lista-ro" id="lista-riesgos"></ul></div>
+      <div><h3>5 oportunidades</h3><ul class="lista-ro op" id="lista-op"></ul></div>
+    </div>
+  </section>
+
+  <section class="bloque" id="mirar" aria-labelledby="t-mir">
+    <p class="kicker">7 · Qué mirar en 2027</p>
+    <h2 id="t-mir">Cinco indicadores para seguir el presupuesto</h2>
+    <ul class="indic" id="indicadores"></ul>
+  </section>
+
+  <section class="bloque" id="metodo" aria-labelledby="t-met">
+    <p class="kicker">8 · Metodología y fuentes</p>
+    <h2 id="t-met">Cómo se hizo</h2>
+    <details open><summary>Advertencias</summary><ul id="advertencias"></ul></details>
+    <details><summary>Fuentes</summary><ol id="fuentes"></ol></details>
+    <p style="font-size:.9rem">Datos y cálculo: <a href="analisis/analisis.json">analisis/analisis.json</a> · script <a href="analisis/build_analisis.py">build_analisis.py</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="apoyo">
+      <h2>💛 Apoya este trabajo</h2>
+      <p>Es independiente y gratuito. Si te sirvió, puedes invitarme un café.</p>
+      <div class="botones">
+        <button class="b-pay b-yape" id="yape-btn" type="button" aria-expanded="false" aria-controls="yape-box">Yápeame</button>
+        <a class="b-pay b-cafe" href="https://buymeacoffee.com/unimauro" target="_blank" rel="noopener">Invítame un café</a>
+        <a class="b-pay b-paypal" href="https://paypal.me/unimauro" target="_blank" rel="noopener">PayPal</a>
+        <a class="b-pay b-wa" href="https://wa.me/51940584307" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div class="yape" id="yape-box" hidden>
+        <img src="assets/yape.png" alt="Código QR de Yape de Carlos Cárdenas Fernández" loading="lazy" width="180" height="176">
+        <p><b>Yape: Carlos Cárdenas Fernández</b><br>940 584 307 · Escanea el código desde la app de Yape.</p>
+      </div>
+    </div>
+    <p class="love">💛 Elaborado por <strong>Unimauro</strong> porque creemos en el Amor de los Seres Humanos.</p>
+    <p class="contacto"><a href="mailto:carlos@cardenas.pe">carlos@cardenas.pe</a> · <a href="https://unimauro.github.io/">unimauro.github.io</a> · <a href="./">← Volver a la historia del presupuesto</a></p>
+  </div>
+</footer>
+<noscript><p class="wrap">Para ver los gráficos activa JavaScript. Puedes descargar el <a href="assets/analisis-perspectivas-2027.pdf">análisis en PDF</a>.</p></noscript>
+<script src="analisis/analisis.js"></script>
+<script>document.getElementById("m-chat").addEventListener("click",function(){window.dispatchEvent(new Event("abrir-chat"));});</script>
+<script src="chat/chat.js" defer></script>
+</body>
+</html>

@@ -82,7 +82,8 @@
       var area = 'M' + X(a0) + ' ' + Y(0) + ' ' + serie.map(function (s) { return 'L' + X(s.anio).toFixed(1) + ' ' + Y(s.total.pia).toFixed(1); }).join(' ') + ' L' + X(a1) + ' ' + Y(0) + ' Z';
       var ult = serie[serie.length - 1];
       var marca = '<circle cx="' + X(ult.anio).toFixed(1) + '" cy="' + Y(ult.total.pia).toFixed(1) + '" r="7" class="punto-27"/>' +
-        '<text x="' + (X(ult.anio) - 6).toFixed(1) + '" y="' + (Y(ult.total.pia) + 24).toFixed(1) + '" text-anchor="end" class="etq-27">' + ult.anio + ': ' + esc(milM(ult.total.pia)) + '</text>';
+        '<line x1="' + X(ult.anio).toFixed(1) + '" x2="' + X(ult.anio).toFixed(1) + '" y1="' + (Y(ult.total.pia) + 8).toFixed(1) + '" y2="' + (mt + ih - 30) + '" class="guia-27"/>' +
+        '<text x="' + (X(ult.anio) - 4).toFixed(1) + '" y="' + (mt + ih - 16) + '" text-anchor="end" class="etq-27">' + ult.anio + ': ' + esc(milM(ult.total.pia)) + '</text>';
       var zonas = serie.map(function (s, i) {
         var x0 = i ? (X(serie[i - 1].anio) + X(s.anio)) / 2 : ml, x1 = i < serie.length - 1 ? (X(s.anio) + X(serie[i + 1].anio)) / 2 : W - mr;
         var tt = s.anio + (s.parcial ? ' (parcial, al corte)' : '') + '\nPIA: ' + fmt(s.total.pia) + (s.total.pim != null ? '\nPIM: ' + fmt(s.total.pim) : '') + (s.total.dev != null ? '\nGastado: ' + fmt(s.total.dev) : '') +
