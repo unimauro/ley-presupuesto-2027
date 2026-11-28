@@ -1,0 +1,1232 @@
+{
+ "2026": {
+  "total": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 171239540211.0,
+     "pim": 175275136838.0,
+     "dev": 148445972421.84
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 9042023112.0,
+     "pim": 13077524379.0,
+     "dev": 9279286312.62
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 31902777237.0,
+     "pim": 44060980440.0,
+     "dev": 34026126282.1
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 521392059.0,
+     "pim": 6584379705.0,
+     "dev": 4224915204.85
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 44855886524.0,
+     "pim": 62685239816.0,
+     "dev": 43162621630.56
+    }
+   },
+   "generica": {
+    "5-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 2473435862.0,
+     "pim": 509273123.0,
+     "dev": 0.0
+    },
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 93956938130.0,
+     "pim": 94232801078.0,
+     "dev": 82662026086.01
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 16471150275.0,
+     "pim": 16575817803.0,
+     "dev": 14137160553.83
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 38688038216.0,
+     "pim": 51046062244.0,
+     "dev": 37299504759.1
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 5137909899.0,
+     "pim": 6454485885.0,
+     "dev": 5635792277.57
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 10327467298.0,
+     "pim": 16304853627.0,
+     "dev": 14156047336.37
+    },
+    "6-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 1587161691.0,
+     "pim": 73976728.0,
+     "dev": 0.0
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 5475320421.0,
+     "pim": 2835483119.0,
+     "dev": 2471449602.53
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 151845990.0,
+     "pim": 258692328.0,
+     "dev": 250495031.96
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 50084197912.0,
+     "pim": 80926428827.0,
+     "dev": 54270757423.24
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 480047428.0,
+     "pim": 477695965.0,
+     "dev": 445282051.5
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 32728106021.0,
+     "pim": 31987690451.0,
+     "dev": 27810406729.86
+    }
+   }
+  },
+  "gob_nacional": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 119713213201.0,
+     "pim": 119565735712.0,
+     "dev": 101082024580.27
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 3816335025.0,
+     "pim": 5986154397.0,
+     "dev": 4380554472.24
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 30959976383.0,
+     "pim": 36028171993.0,
+     "dev": 28218701540.53
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 482001846.0,
+     "pim": 2934324000.0,
+     "dev": 1886575837.88
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 7333678617.0,
+     "pim": 8305194664.0,
+     "dev": 6261700603.49
+    }
+   },
+   "generica": {
+    "5-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 2473435862.0,
+     "pim": 509273123.0,
+     "dev": 0.0
+    },
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 48892196961.0,
+     "pim": 46960397195.0,
+     "dev": 40989587814.82
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 13461156163.0,
+     "pim": 13537566599.0,
+     "dev": 11560760869.47
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 23621454811.0,
+     "pim": 30111028407.0,
+     "dev": 22030465706.83
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 4582586346.0,
+     "pim": 5473565529.0,
+     "dev": 4891104960.28
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 9974056545.0,
+     "pim": 15884542923.0,
+     "dev": 13833776140.71
+    },
+    "6-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 1587161691.0,
+     "pim": 73976728.0,
+     "dev": 0.0
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 5146918002.0,
+     "pim": 1946236840.0,
+     "dev": 1656935996.57
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 146680256.0,
+     "pim": 246884847.0,
+     "dev": 243726491.63
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 20456612023.0,
+     "pim": 27465652682.0,
+     "dev": 19619930840.31
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 479805591.0,
+     "pim": 477454128.0,
+     "dev": 445282051.5
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 31483140821.0,
+     "pim": 30133001765.0,
+     "dev": 26557986162.29
+    }
+   }
+  },
+  "gob_regionales": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 46125402011.0,
+     "pim": 47881986029.0,
+     "dev": 42161322997.24
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 859915381.0,
+     "pim": 1089129986.0,
+     "dev": 673729804.28
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 414785141.0,
+     "pim": 2954483740.0,
+     "dev": 2436955852.15
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 27219695.0,
+     "pim": 1735241929.0,
+     "dev": 1280580683.77
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 12033432237.0,
+     "pim": 14401139228.0,
+     "dev": 10405010052.02
+    }
+   },
+   "generica": {
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 37620839160.0,
+     "pim": 39192340323.0,
+     "dev": 35071534932.79
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 1776156222.0,
+     "pim": 1757710914.0,
+     "dev": 1567878652.32
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 4637396832.0,
+     "pim": 7244060741.0,
+     "dev": 5177859658.94
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 7079598.0,
+     "pim": 114614404.0,
+     "dev": 58123184.35
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 72358714.0,
+     "pim": 63446053.0,
+     "dev": 28484912.53
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 253043379.0,
+     "pim": 767521845.0,
+     "dev": 708941290.89
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 5155734.0,
+     "pim": 5335734.0,
+     "dev": 305475.72
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 14821692153.0,
+     "pim": 18090824828.0,
+     "dev": 13824936520.93
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 239337.0,
+     "pim": 239337.0,
+     "dev": 0.0
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 266793336.0,
+     "pim": 825886733.0,
+     "dev": 519534760.99
+    }
+   }
+  },
+  "gob_locales": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 5400924999.0,
+     "pim": 7827415097.0,
+     "dev": 5202624844.33
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 4365772706.0,
+     "pim": 6002239996.0,
+     "dev": 4225002036.1
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 528015713.0,
+     "pim": 5078324707.0,
+     "dev": 3370468889.42
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 12170518.0,
+     "pim": 1914813776.0,
+     "dev": 1057758683.2
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 25488775670.0,
+     "pim": 39978905924.0,
+     "dev": 26495910975.05
+    }
+   },
+   "generica": {
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 7443902009.0,
+     "pim": 8080063560.0,
+     "dev": 6600903338.4
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 1233837890.0,
+     "pim": 1280540290.0,
+     "dev": 1008521032.04
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 10429186573.0,
+     "pim": 13690973096.0,
+     "dev": 10091179393.33
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 548243955.0,
+     "pim": 866305952.0,
+     "dev": 686564132.94
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 281052039.0,
+     "pim": 356864651.0,
+     "dev": 293786283.13
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 75359040.0,
+     "pim": 121724434.0,
+     "dev": 105572315.07
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 10000.0,
+     "pim": 6471747.0,
+     "dev": 6463064.61
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 14805893736.0,
+     "pim": 35369951317.0,
+     "dev": 20825890062.0
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 2500.0,
+     "pim": 2500.0,
+     "dev": 0.0
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 978171864.0,
+     "pim": 1028801953.0,
+     "dev": 732885806.58
+    }
+   }
+  }
+ },
+ "2024": {
+  "total": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 156895367281.0,
+     "pim": 159978694727.0,
+     "dev": 152367922196.98
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 8057612839.0,
+     "pim": 9812225105.0,
+     "dev": 8243598386.86
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 29384083810.0,
+     "pim": 30634361865.0,
+     "dev": 27894331362.23
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 1292166852.0,
+     "pim": 7432255177.0,
+     "dev": 5506249550.72
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 45176985863.0,
+     "pim": 54200482331.0,
+     "dev": 44880953950.49
+    }
+   },
+   "generica": {
+    "5-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 1185615262.0,
+     "pim": 1304346748.0,
+     "dev": 0.0
+    },
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 79923491228.0,
+     "pim": 80574913134.0,
+     "dev": 79162470972.5
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 14896366767.0,
+     "pim": 15475882807.0,
+     "dev": 14628460715.15
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 37320695980.0,
+     "pim": 42412691125.0,
+     "dev": 39038575769.51
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 6417485791.0,
+     "pim": 5160338106.0,
+     "dev": 5030276702.65
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 8480252990.0,
+     "pim": 12150372333.0,
+     "dev": 11953268226.76
+    },
+    "6-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 1016346948.0,
+     "pim": 30953010.0,
+     "dev": 0.0
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 7405887802.0,
+     "pim": 3992929346.0,
+     "dev": 3937825910.32
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 89537935.0,
+     "pim": 388631940.0,
+     "dev": 383188561.44
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 55351465296.0,
+     "pim": 71576403461.0,
+     "dev": 57910330225.66
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 354619455.0,
+     "pim": 366184685.0,
+     "dev": 353856563.92
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 28364451191.0,
+     "pim": 28624372510.0,
+     "dev": 26494801799.37
+    }
+   }
+  },
+  "gob_nacional": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 111884154373.0,
+     "pim": 107487145820.0,
+     "dev": 104144182111.31
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 3226025026.0,
+     "pim": 3873354302.0,
+     "dev": 3440508218.49
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 29254966473.0,
+     "pim": 28430747753.0,
+     "dev": 26170763389.29
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 921042166.0,
+     "pim": 2837590070.0,
+     "dev": 2419855792.11
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 8031754722.0,
+     "pim": 8036134509.0,
+     "dev": 6866469771.51
+    }
+   },
+   "generica": {
+    "5-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 1185615262.0,
+     "pim": 1304346748.0,
+     "dev": 0.0
+    },
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 41072663348.0,
+     "pim": 39734206195.0,
+     "dev": 39123979115.01
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 12119942232.0,
+     "pim": 12290884858.0,
+     "dev": 11516260727.58
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 21915883548.0,
+     "pim": 23597310015.0,
+     "dev": 22511526057.96
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 6029425801.0,
+     "pim": 4460525704.0,
+     "dev": 4451109798.14
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 8330136985.0,
+     "pim": 11925581860.0,
+     "dev": 11765908973.43
+    },
+    "6-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 1016346948.0,
+     "pim": 30953010.0,
+     "dev": 0.0
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 7296520118.0,
+     "pim": 2385920507.0,
+     "dev": 2376144394.44
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 82427946.0,
+     "pim": 381324361.0,
+     "dev": 377981854.12
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 26346971434.0,
+     "pim": 26700600393.0,
+     "dev": 25118858696.51
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 349181702.0,
+     "pim": 361619387.0,
+     "dev": 353421563.92
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 27572827436.0,
+     "pim": 27491699416.0,
+     "dev": 25446588101.6
+    }
+   }
+  },
+  "gob_regionales": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 39975682831.0,
+     "pim": 42742788808.0,
+     "dev": 41858731452.89
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 568519896.0,
+     "pim": 824344474.0,
+     "dev": 656748073.94
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 129117337.0,
+     "pim": 486422578.0,
+     "dev": 424529674.2
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 153988471.0,
+     "pim": 1615810887.0,
+     "dev": 1404239758.38
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 11918930705.0,
+     "pim": 13919861720.0,
+     "dev": 12231229570.68
+    }
+   },
+   "generica": {
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 32420872858.0,
+     "pim": 34051928623.0,
+     "dev": 33807112917.83
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 1698794814.0,
+     "pim": 2040638627.0,
+     "dev": 2024476655.86
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 4072529969.0,
+     "pim": 6318003967.0,
+     "dev": 5751204190.14
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 1707928.0,
+     "pim": 13181559.0,
+     "dev": 12854795.0
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 27829697.0,
+     "pim": 87944331.0,
+     "dev": 80169027.62
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 0.0,
+     "pim": 919630044.0,
+     "dev": 902166523.18
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 7069381.0,
+     "pim": 7061381.0,
+     "dev": 5025473.92
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 14218921858.0,
+     "pim": 15848251538.0,
+     "dev": 13724539239.02
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 5435253.0,
+     "pim": 4562798.0,
+     "dev": 435000.0
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 293077482.0,
+     "pim": 298025599.0,
+     "dev": 267494707.52
+    }
+   }
+  },
+  "gob_locales": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 5035530077.0,
+     "pim": 9748760099.0,
+     "dev": 6365008632.78
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 4263067917.0,
+     "pim": 5114526329.0,
+     "dev": 4146342094.43
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 0.0,
+     "pim": 1717191534.0,
+     "dev": 1299038298.74
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 217136215.0,
+     "pim": 2978854220.0,
+     "dev": 1682154000.23
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 25226300436.0,
+     "pim": 32244486102.0,
+     "dev": 25783254608.3
+    }
+   },
+   "generica": {
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 6429955022.0,
+     "pim": 6788778316.0,
+     "dev": 6231378939.66
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 1077629721.0,
+     "pim": 1144359322.0,
+     "dev": 1087723331.71
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 11332282463.0,
+     "pim": 12497377143.0,
+     "dev": 10775845521.41
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 386352062.0,
+     "pim": 686630843.0,
+     "dev": 566312109.51
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 122286308.0,
+     "pim": 136846142.0,
+     "dev": 107190225.71
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 109367684.0,
+     "pim": 687378795.0,
+     "dev": 659514992.7
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 40608.0,
+     "pim": 246198.0,
+     "dev": 181233.4
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 14785572004.0,
+     "pim": 29027551530.0,
+     "dev": 19066932290.13
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 2500.0,
+     "pim": 2500.0,
+     "dev": 0.0
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 498546273.0,
+     "pim": 834647495.0,
+     "dev": 780718990.25
+    }
+   }
+  }
+ },
+ "2025": {
+  "total": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 166874905062.0,
+     "pim": 166409045591.0,
+     "dev": 159631734148.02
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 7991228073.0,
+     "pim": 10866151857.0,
+     "dev": 9379052700.71
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 31391114247.0,
+     "pim": 34478676396.0,
+     "dev": 33295130393.49
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 495192093.0,
+     "pim": 6765743841.0,
+     "dev": 5227002913.24
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 45048605710.0,
+     "pim": 53931241722.0,
+     "dev": 46140361993.38
+    }
+   },
+   "generica": {
+    "5-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 4148409709.0,
+     "pim": 479985774.0,
+     "dev": 0.0
+    },
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 83655277143.0,
+     "pim": 86606528642.0,
+     "dev": 85259013136.14
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 15544576011.0,
+     "pim": 15740560724.0,
+     "dev": 15564406704.21
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 38785509480.0,
+     "pim": 44445197067.0,
+     "dev": 40901372310.67
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 6822618699.0,
+     "pim": 4807940269.0,
+     "dev": 4720394317.38
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 10221545146.0,
+     "pim": 13550876305.0,
+     "dev": 13323311709.68
+    },
+    "6-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 2727639218.0,
+     "pim": 582495910.0,
+     "dev": 0.0
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 4026935021.0,
+     "pim": 3611955200.0,
+     "dev": 3508398377.31
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 135872940.0,
+     "pim": 482860884.0,
+     "dev": 471061437.97
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 57708614343.0,
+     "pim": 73607214958.0,
+     "dev": 61622223482.39
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 461275315.0,
+     "pim": 446073842.0,
+     "dev": 436590084.71
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 27562772160.0,
+     "pim": 28089169832.0,
+     "dev": 27866510588.38
+    }
+   }
+  },
+  "gob_nacional": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 119197083283.0,
+     "pim": 111000595351.0,
+     "dev": 106879924199.94
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 3384074916.0,
+     "pim": 4597226266.0,
+     "dev": 4128374867.74
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 31278598930.0,
+     "pim": 30547459966.0,
+     "dev": 30226136907.82
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 407583823.0,
+     "pim": 2906847453.0,
+     "dev": 2404702121.77
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 7751992628.0,
+     "pim": 8278718228.0,
+     "dev": 7275914602.44
+    }
+   },
+   "generica": {
+    "5-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 4148409709.0,
+     "pim": 479985774.0,
+     "dev": 0.0
+    },
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 44169529469.0,
+     "pim": 43138629126.0,
+     "dev": 42499443724.9
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 12506525764.0,
+     "pim": 12426319457.0,
+     "dev": 12309617296.25
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 24875449269.0,
+     "pim": 25551311724.0,
+     "dev": 23978417872.46
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 6312169813.0,
+     "pim": 4109928501.0,
+     "dev": 4069998729.6
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 9962937740.0,
+     "pim": 13246444778.0,
+     "dev": 13072942267.39
+    },
+    "6-20": {
+     "nombre": "RESERVA DE CONTINGENCIA",
+     "pia": 2727639218.0,
+     "pim": 582495910.0,
+     "dev": 0.0
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 3939216753.0,
+     "pim": 2713118273.0,
+     "dev": 2640861175.65
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 135814940.0,
+     "pim": 473176124.0,
+     "dev": 466819823.86
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 26008848473.0,
+     "pim": 27297520673.0,
+     "dev": 24646079052.15
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 455772815.0,
+     "pim": 440571342.0,
+     "dev": 436090084.71
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 26777019617.0,
+     "pim": 26871345582.0,
+     "dev": 26794782672.74
+    }
+   }
+  },
+  "gob_regionales": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 40789723686.0,
+     "pim": 45018037925.0,
+     "dev": 44526132168.49
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 689864809.0,
+     "pim": 927077726.0,
+     "dev": 773107519.27
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 12515317.0,
+     "pim": 900773614.0,
+     "dev": 808173170.02
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 48730595.0,
+     "pim": 1386882831.0,
+     "dev": 1225857285.08
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 12917646841.0,
+     "pim": 13273891927.0,
+     "dev": 12191686051.72
+    }
+   },
+   "generica": {
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 32782459971.0,
+     "pim": 36057522857.0,
+     "dev": 35788210239.16
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 1752668485.0,
+     "pim": 2009314291.0,
+     "dev": 1999008044.38
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 4025050019.0,
+     "pim": 6464791755.0,
+     "dev": 5887843073.51
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 4832980.0,
+     "pim": 35111294.0,
+     "dev": 34813617.22
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 56198431.0,
+     "pim": 64463442.0,
+     "dev": 47754601.04
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 0.0,
+     "pim": 772813674.0,
+     "dev": 771382309.55
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 0.0,
+     "pim": 5995930.0,
+     "dev": 573228.65
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 15475427352.0,
+     "pim": 15631074055.0,
+     "dev": 14622291755.11
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 5500000.0,
+     "pim": 5500000.0,
+     "dev": 500000.0
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 356344010.0,
+     "pim": 460076725.0,
+     "dev": 372579325.96
+    }
+   }
+  },
+  "gob_locales": {
+   "fuente": {
+    "1": {
+     "nombre": "RECURSOS ORDINARIOS",
+     "pia": 6888098093.0,
+     "pim": 10390412315.0,
+     "dev": 8225677779.59
+    },
+    "2": {
+     "nombre": "RECURSOS DIRECTAMENTE RECAUDADOS",
+     "pia": 3917288348.0,
+     "pim": 5341847865.0,
+     "dev": 4477570313.7
+    },
+    "3": {
+     "nombre": "RECURSOS POR OPERACIONES OFICIALES DE CREDITO",
+     "pia": 100000000.0,
+     "pim": 3030442816.0,
+     "dev": 2260820315.65
+    },
+    "4": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 38877675.0,
+     "pim": 2472013557.0,
+     "dev": 1596443506.39
+    },
+    "5": {
+     "nombre": "RECURSOS DETERMINADOS",
+     "pia": 24378966241.0,
+     "pim": 32378631567.0,
+     "dev": 26672761339.22
+    }
+   },
+   "generica": {
+    "5-21": {
+     "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+     "pia": 6703287703.0,
+     "pim": 7410376659.0,
+     "dev": 6971359172.08
+    },
+    "5-22": {
+     "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+     "pia": 1285381762.0,
+     "pim": 1304926976.0,
+     "dev": 1255781363.58
+    },
+    "5-23": {
+     "nombre": "BIENES Y SERVICIOS",
+     "pia": 9885010192.0,
+     "pim": 12429093588.0,
+     "dev": 11035111364.7
+    },
+    "5-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 505615906.0,
+     "pim": 662900474.0,
+     "dev": 615581970.56
+    },
+    "5-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 202408975.0,
+     "pim": 239968085.0,
+     "dev": 202614841.25
+    },
+    "6-24": {
+     "nombre": "DONACIONES Y TRANSFERENCIAS",
+     "pia": 87718268.0,
+     "pim": 126023253.0,
+     "dev": 96154892.11
+    },
+    "6-25": {
+     "nombre": "OTROS GASTOS",
+     "pia": 58000.0,
+     "pim": 3688830.0,
+     "dev": 3668385.46
+    },
+    "6-26": {
+     "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+     "pia": 16224338518.0,
+     "pim": 30678620230.0,
+     "dev": 22353852675.13
+    },
+    "6-27": {
+     "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+     "pia": 2500.0,
+     "pim": 2500.0,
+     "dev": 0.0
+    },
+    "7-28": {
+     "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+     "pia": 429408533.0,
+     "pim": 757747525.0,
+     "dev": 699148589.68
+    }
+   }
+  }
+ }
+}

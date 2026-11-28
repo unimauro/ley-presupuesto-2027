@@ -1,0 +1,2299 @@
+{
+ "meta": {
+  "titulo": "Ley de Presupuesto del Sector Público para el Año Fiscal 2027 (texto sustitutorio)",
+  "fuente": "Dictamen de aprobación recaído en la Proposición Legislativa 00002/2026-2031-CR, Comisión Bicameral de Presupuesto y de la Cuenta General de la República",
+  "fecha_dictamen": "2026-11-20",
+  "lugar": "Lima",
+  "paginas": 141,
+  "estructura": "88 artículos en 11 capítulos, 91 disposiciones complementarias finales (DCF) y 3 disposiciones complementarias transitorias (DCT)",
+  "nota_ocr": "El original es un PDF escaneado; el texto se obtuvo por OCR (Tesseract, español). Cada monto de 'asignaciones' se verificó contra su versión en letras; solo hay una discrepancia, que está en 'alertas'. Las páginas son las del PDF (1 a 141).",
+  "advertencia": "El dictamen no trae exposición de motivos ni comparación con 2026; aquí no hay cifras de 2026 ni variaciones. Es un texto aprobado en comisión, no la ley publicada en El Peruano: puede cambiar en el Pleno.",
+  "elaborado": "2026-11-27",
+  "firma": "Elaborado por Unimauro porque creemos en el Amor de los Seres Humanos"
+ },
+ "totales": {
+  "total": 266506316735,
+  "por_nivel": [
+   {
+    "nivel": "Gobierno nacional",
+    "total": 165604542258,
+    "corriente": 110995034367,
+    "capital": 25229150887,
+    "deuda": 29380357004,
+    "pagina": 1
+   },
+   {
+    "nivel": "Gobiernos regionales",
+    "total": 58832594934,
+    "corriente": 45937203718,
+    "capital": 12561140111,
+    "deuda": 334251105,
+    "pagina": 1
+   },
+   {
+    "nivel": "Gobiernos locales",
+    "total": 42069179543,
+    "corriente": 21290672216,
+    "capital": 19271640098,
+    "deuda": 1506867229,
+    "pagina": 1
+   }
+  ],
+  "por_fuente": [
+   {
+    "fuente": "Recursos ordinarios",
+    "monto": 167836767242
+   },
+   {
+    "fuente": "Recursos directamente recaudados",
+    "monto": 17207987484
+   },
+   {
+    "fuente": "Recursos por operaciones oficiales de crédito",
+    "monto": 24435877342
+   },
+   {
+    "fuente": "Donaciones y transferencias",
+    "monto": 678117850
+   },
+   {
+    "fuente": "Recursos determinados",
+    "monto": 56347566817
+   }
+  ],
+  "pagina_fuentes": 3
+ },
+ "asignaciones": [
+  {
+   "id": "a13_minem_gr",
+   "titulo_corto": "Energía y minas: apoyo a gobiernos regionales",
+   "monto": 9000000,
+   "base": "Art. 13, lit. k.i",
+   "tema": "Energía y minas",
+   "tipo": "autorizacion",
+   "pagina": 20,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a13_electrif_rural",
+   "titulo_corto": "Electrificación rural (empresas FONAFE y ADINELSA)",
+   "monto": 131534233,
+   "base": "Art. 13, lit. k.ii",
+   "tema": "Energía y minas",
+   "tipo": "autorizacion",
+   "pagina": 20,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a13_petroperu_gas",
+   "titulo_corto": "Petroperú: gas natural por ductos Concesión Sur Oeste",
+   "monto": 21653000,
+   "base": "Art. 13, lit. k.iii",
+   "tema": "Energía y minas",
+   "tipo": "autorizacion",
+   "pagina": 20,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a13_amsac",
+   "titulo_corto": "AMSAC: remediación ambiental minera",
+   "monto": 32112554,
+   "base": "Art. 13, lit. k.iv",
+   "tema": "Energía y minas",
+   "tipo": "autorizacion",
+   "pagina": 20,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a13_minedu_formacion",
+   "titulo_corto": "Minedu: formación y evaluación docente (INEI, universidades)",
+   "monto": 169419978,
+   "base": "Art. 13",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 22,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a13_cenfotur_caltur",
+   "titulo_corto": "CENFOTUR: buenas prácticas en turismo (CALTUR)",
+   "monto": 1000000,
+   "base": "Art. 13",
+   "tema": "Otros",
+   "tipo": "autorizacion",
+   "pagina": 25,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a13_cenfotur_pfc",
+   "titulo_corto": "CENFOTUR: competencias laborales en turismo",
+   "monto": 1000000,
+   "base": "Art. 13",
+   "tema": "Otros",
+   "tipo": "autorizacion",
+   "pagina": 25,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a13_fedetur",
+   "titulo_corto": "FEDETUR: garantías para mypes de turismo",
+   "monto": 50000000,
+   "base": "Art. 13",
+   "tema": "Otros",
+   "tipo": "autorizacion",
+   "pagina": 25,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a13_turismo_comunitario",
+   "titulo_corto": "Universidades y CENFOTUR: turismo comunitario",
+   "monto": 2000000,
+   "base": "Art. 13",
+   "tema": "Otros",
+   "tipo": "autorizacion",
+   "pagina": 25,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a13_minjus_reparaciones",
+   "titulo_corto": "Reparaciones colectivas (PIR) en municipios",
+   "monto": 14716645,
+   "base": "Art. 13",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 26,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_1",
+   "titulo_corto": "Violencia contra la mujer: entidades nacionales",
+   "monto": 559236724,
+   "base": "Art. 35.1",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 43,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_1_mimp",
+   "titulo_corto": "Violencia contra la mujer: Ministerio de la Mujer",
+   "monto": 248907411,
+   "base": "Art. 35.1.a",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 43,
+   "padre": "a35_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_1_mp",
+   "titulo_corto": "Violencia contra la mujer: Ministerio Público",
+   "monto": 139194683,
+   "base": "Art. 35.1.b",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 43,
+   "padre": "a35_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_1_pj",
+   "titulo_corto": "Violencia contra la mujer: Poder Judicial",
+   "monto": 129410784,
+   "base": "Art. 35.1.c",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 43,
+   "padre": "a35_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_1_minsa",
+   "titulo_corto": "Violencia contra la mujer: Minsa",
+   "monto": 18744791,
+   "base": "Art. 35.1.d",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 43,
+   "padre": "a35_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_1_minjus",
+   "titulo_corto": "Violencia contra la mujer: Minjusdh",
+   "monto": 20428358,
+   "base": "Art. 35.1.e",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 43,
+   "padre": "a35_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_1_mininter",
+   "titulo_corto": "Violencia contra la mujer: Mininter",
+   "monto": 2489876,
+   "base": "Art. 35.1.f",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 43,
+   "padre": "a35_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_1_minedu",
+   "titulo_corto": "Violencia contra la mujer: Minedu",
+   "monto": 60821,
+   "base": "Art. 35.1.g",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 43,
+   "padre": "a35_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_2",
+   "titulo_corto": "Violencia contra la mujer: regiones y municipios",
+   "monto": 19760243,
+   "base": "Art. 35.2",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 43,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_2_gr",
+   "titulo_corto": "Violencia contra la mujer: gobiernos regionales",
+   "monto": 11665145,
+   "base": "Art. 35.2.a",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 44,
+   "padre": "a35_2",
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_2_gl",
+   "titulo_corto": "Violencia contra la mujer: gobiernos locales",
+   "monto": 8095098,
+   "base": "Art. 35.2.b",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 44,
+   "padre": "a35_2",
+   "verificado_letras": true
+  },
+  {
+   "id": "a35_3_snej",
+   "titulo_corto": "Justicia especializada en violencia (SNEJ), dentro del 35.1",
+   "monto": 291523701,
+   "base": "Art. 35.3",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 44,
+   "padre": "a35_1",
+   "verificado_letras": true,
+   "nota": "Sale de los recursos del 35.1 (MP, PJ, Minjusdh y Mininter); su desglose repite montos del 35.1 y no se lista aparte."
+  },
+  {
+   "id": "a36_1",
+   "titulo_corto": "Desarrollo infantil temprano (primera infancia)",
+   "monto": 3657822277,
+   "base": "Art. 36.1",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 44,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a36_1_minsa",
+   "titulo_corto": "Primera infancia: Minsa",
+   "monto": 467318441,
+   "base": "Art. 36.1.a",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 45,
+   "padre": "a36_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a36_1_midis",
+   "titulo_corto": "Primera infancia: MIDIS",
+   "monto": 1020012530,
+   "base": "Art. 36.1.b",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 45,
+   "padre": "a36_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a36_1_sis",
+   "titulo_corto": "Primera infancia: SIS",
+   "monto": 49970778,
+   "base": "Art. 36.1.c",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 45,
+   "padre": "a36_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a36_1_ins",
+   "titulo_corto": "Primera infancia: Instituto Nacional de Salud",
+   "monto": 11824107,
+   "base": "Art. 36.1.d",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 45,
+   "padre": "a36_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a36_1_minedu",
+   "titulo_corto": "Primera infancia: Minedu",
+   "monto": 35259065,
+   "base": "Art. 36.1.e",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 45,
+   "padre": "a36_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a36_1_gr",
+   "titulo_corto": "Primera infancia: gobiernos regionales",
+   "monto": 1938905225,
+   "base": "Art. 36.1.f",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 45,
+   "padre": "a36_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a36_1_gl",
+   "titulo_corto": "Primera infancia: gobiernos locales",
+   "monto": 134532131,
+   "base": "Art. 36.1.g",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 45,
+   "padre": "a36_1",
+   "verificado_letras": true
+  },
+  {
+   "id": "a36_2_cuna_alimentos",
+   "titulo_corto": "Alimentos para niños de 12 a 36 meses (cuidado diurno)",
+   "monto": 26543889,
+   "base": "Art. 36.2",
+   "tema": "Niñez y social",
+   "tipo": "autorizacion",
+   "pagina": 45,
+   "padre": "a36_1_midis",
+   "verificado_letras": true,
+   "nota": "Sale de lo asignado al MIDIS en el literal b) del 36.1."
+  },
+  {
+   "id": "a38_pi",
+   "titulo_corto": "Incentivos a la gestión municipal (PI)",
+   "monto": 516000000,
+   "base": "Art. 38",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "asignado",
+   "pagina": 47,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Premia el cumplimiento de metas del año 2026."
+  },
+  {
+   "id": "a39_incentivo_inversion",
+   "titulo_corto": "Incentivo a ejecutar inversiones en regiones y municipios",
+   "monto": 200000000,
+   "base": "Art. 39",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "asignado",
+   "pagina": 47,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Premia la capacidad de ejecución del año fiscal 2026."
+  },
+  {
+   "id": "a40_reniec",
+   "titulo_corto": "Incentivo al RENIEC por metas",
+   "monto": 7000000,
+   "base": "Art. 40",
+   "tema": "Otros",
+   "tipo": "autorizacion",
+   "pagina": 48,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Con cargo a la Reserva de Contingencia (art. 53 del D. Leg. 1440)."
+  },
+  {
+   "id": "a41_fed",
+   "titulo_corto": "Fondo de Estímulo al Desempeño (FED)",
+   "monto": 75000000,
+   "base": "Art. 41.1",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 48,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a41_fed_operativo",
+   "titulo_corto": "FED: gastos operativos del MIDIS",
+   "monto": 5989261,
+   "base": "Art. 41.2",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 48,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a42_calidad_agua",
+   "titulo_corto": "Vigilancia de la calidad del agua para consumo",
+   "monto": 31243652,
+   "base": "Art. 42",
+   "tema": "Agua y saneamiento",
+   "tipo": "asignado",
+   "pagina": 49,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a43_encal",
+   "titulo_corto": "INEI: encuesta de calidad del gasto (ENCAL)",
+   "monto": 33516953,
+   "base": "Art. 43",
+   "tema": "Otros",
+   "tipo": "asignado",
+   "pagina": 50,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a44_pnsr",
+   "titulo_corto": "Saneamiento rural en 23 gobiernos regionales",
+   "monto": 12947991,
+   "base": "Art. 44",
+   "tema": "Agua y saneamiento",
+   "tipo": "asignado",
+   "pagina": 50,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a45_seguridad_ciudadana",
+   "titulo_corto": "Seguridad ciudadana: transferencia condicionada (PP 0030)",
+   "monto": 50000000,
+   "base": "Art. 45",
+   "tema": "Seguridad y defensa",
+   "tipo": "autorizacion",
+   "pagina": 51,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Con cargo a la Reserva de Contingencia (art. 53 del D. Leg. 1440)."
+  },
+  {
+   "id": "a51_metas_salud",
+   "titulo_corto": "Bono por metas cumplidas en salud (INEN y regiones)",
+   "monto": 123192276,
+   "base": "Art. 51",
+   "tema": "Salud",
+   "tipo": "autorizacion",
+   "pagina": 53,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Con cargo al presupuesto del Minsa; premia metas del año fiscal 2026."
+  },
+  {
+   "id": "a54_rrhh_salud",
+   "titulo_corto": "Sostener nombramientos y ascensos en salud",
+   "monto": 129307967,
+   "base": "Art. 54",
+   "tema": "Salud",
+   "tipo": "asignado",
+   "pagina": 56,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a55_anemia",
+   "titulo_corto": "Alimentación y lucha contra la anemia",
+   "monto": 60000000,
+   "base": "Art. 55",
+   "tema": "Salud",
+   "tipo": "asignado",
+   "pagina": 56,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a55_anemia_gl",
+   "titulo_corto": "Anemia: visitas a hogares (municipios)",
+   "monto": 56208019,
+   "base": "Art. 55.a",
+   "tema": "Salud",
+   "tipo": "asignado",
+   "pagina": 57,
+   "padre": "a55_anemia",
+   "verificado_letras": true
+  },
+  {
+   "id": "a55_anemia_gr",
+   "titulo_corto": "Anemia: sesiones demostrativas (regiones)",
+   "monto": 1379212,
+   "base": "Art. 55.b",
+   "tema": "Salud",
+   "tipo": "asignado",
+   "pagina": 57,
+   "padre": "a55_anemia",
+   "verificado_letras": true
+  },
+  {
+   "id": "a55_anemia_minsa",
+   "titulo_corto": "Anemia: seguimiento nominal (Minsa)",
+   "monto": 2412769,
+   "base": "Art. 55.c",
+   "tema": "Salud",
+   "tipo": "asignado",
+   "pagina": 57,
+   "padre": "a55_anemia",
+   "verificado_letras": true
+  },
+  {
+   "id": "a62_ana_rdr",
+   "titulo_corto": "ANA: maquinaria y equipos (recursos propios)",
+   "monto": 15400000,
+   "base": "Art. 62",
+   "tema": "Desastres y reconstrucción",
+   "tipo": "asignado",
+   "pagina": 64,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a62_ana_ro",
+   "titulo_corto": "ANA: maquinaria y equipos (recursos ordinarios)",
+   "monto": 3000000,
+   "base": "Art. 62",
+   "tema": "Desastres y reconstrucción",
+   "tipo": "asignado",
+   "pagina": 64,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a63_fondes",
+   "titulo_corto": "FONDES: prevención y reconstrucción ante desastres",
+   "monto": 354109722,
+   "base": "Art. 63",
+   "tema": "Desastres y reconstrucción",
+   "tipo": "asignado",
+   "pagina": 65,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a68_1_pca",
+   "titulo_corto": "Comedores y ollas comunes (Complementación Alimentaria)",
+   "monto": 522101225,
+   "base": "Art. 68.1",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 69,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a68_1_pca_a",
+   "titulo_corto": "Comedores, ollas comunes y albergues (municipios)",
+   "monto": 323436382,
+   "base": "Art. 68.1.a",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 70,
+   "padre": "a68_1_pca",
+   "verificado_letras": true
+  },
+  {
+   "id": "a68_1_pca_b",
+   "titulo_corto": "Subsidios a comedores y ollas comunes",
+   "monto": 194740830,
+   "base": "Art. 68.1.b",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 70,
+   "padre": "a68_1_pca",
+   "verificado_letras": true
+  },
+  {
+   "id": "a68_1_pca_c",
+   "titulo_corto": "Monitoreo de subsidios a comedores (MIDIS)",
+   "monto": 3924013,
+   "base": "Art. 68.1.c",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 70,
+   "padre": "a68_1_pca",
+   "verificado_letras": true
+  },
+  {
+   "id": "a68_2_pantbc",
+   "titulo_corto": "Alimentos para pacientes con tuberculosis (PANTBC)",
+   "monto": 131546119,
+   "base": "Art. 68.2",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 70,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a68_2_pantbc_a",
+   "titulo_corto": "TBC: canastas de alimentos (municipios)",
+   "monto": 84997088,
+   "base": "Art. 68.2.a",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 70,
+   "padre": "a68_2_pantbc",
+   "verificado_letras": true
+  },
+  {
+   "id": "a68_2_pantbc_b",
+   "titulo_corto": "TBC: tarjetas alimentarias (MIDIS)",
+   "monto": 44525160,
+   "base": "Art. 68.2.b",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 70,
+   "padre": "a68_2_pantbc",
+   "verificado_letras": true
+  },
+  {
+   "id": "a68_2_pantbc_c",
+   "titulo_corto": "TBC: gastos operativos de tarjetas (Lima y Callao)",
+   "monto": 2023871,
+   "base": "Art. 68.2.c",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 71,
+   "padre": "a68_2_pantbc",
+   "verificado_letras": true
+  },
+  {
+   "id": "a69_orfandad",
+   "titulo_corto": "Asistencia a niñas, niños y adolescentes huérfanos",
+   "monto": 237768000,
+   "base": "Art. 69",
+   "tema": "Niñez y social",
+   "tipo": "asignado",
+   "pagina": 72,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a71_mindef_impuestos",
+   "titulo_corto": "Mindef: IGV e IR de compras (documentos cancelatorios)",
+   "monto": 61000000,
+   "base": "Art. 71",
+   "tema": "Seguridad y defensa",
+   "tipo": "autorizacion",
+   "pagina": 75,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Con cargo a la Reserva de Contingencia; se transfiere por decreto supremo."
+  },
+  {
+   "id": "a72_mininter_altas",
+   "titulo_corto": "Policías del primer año de servicio (Mininter)",
+   "monto": 146476151,
+   "base": "Art. 72.2",
+   "tema": "Seguridad y defensa",
+   "tipo": "asignado",
+   "pagina": 75,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a72_mindef_altas",
+   "titulo_corto": "Militares del primer año de servicio (Mindef)",
+   "monto": 87632422,
+   "base": "Art. 72.2",
+   "tema": "Seguridad y defensa",
+   "tipo": "asignado",
+   "pagina": 75,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a73_ffaa_apoyo",
+   "titulo_corto": "FF. AA.: apoyo a otras entidades",
+   "monto": 20085749,
+   "base": "Art. 73",
+   "tema": "Seguridad y defensa",
+   "tipo": "asignado",
+   "pagina": 76,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a76_mantenimiento_colegios",
+   "titulo_corto": "Mantenimiento de colegios públicos (y Rutas Solidarias)",
+   "monto": 295000000,
+   "base": "Art. 76.1.a",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 78,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Con cargo al presupuesto del Minedu, vía subvenciones."
+  },
+  {
+   "id": "a76_bicicletas",
+   "titulo_corto": "Rutas Solidarias: bicicletas y equipo del ciclista",
+   "monto": 2000000,
+   "base": "Art. 76.1.a",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 78,
+   "padre": "a76_mantenimiento_colegios",
+   "verificado_letras": true
+  },
+  {
+   "id": "a76_monitoreo",
+   "titulo_corto": "Mantenimiento de colegios: seguimiento y asistencia",
+   "monto": 1602800,
+   "base": "Art. 76.1.a",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 78,
+   "padre": "a76_mantenimiento_colegios",
+   "verificado_letras": true
+  },
+  {
+   "id": "a76_accesibilidad",
+   "titulo_corto": "Colegios accesibles para estudiantes con discapacidad",
+   "monto": 5000000,
+   "base": "Art. 76.1.b",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 78,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a76_accesibilidad_monitoreo",
+   "titulo_corto": "Colegios accesibles: seguimiento y asistencia",
+   "monto": 208210,
+   "base": "Art. 76.1.b",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 78,
+   "padre": "a76_accesibilidad",
+   "verificado_letras": true
+  },
+  {
+   "id": "a77_educacion_rural",
+   "titulo_corto": "Subvenciones para servicio educativo rural",
+   "monto": 6019893,
+   "base": "Art. 77",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 79,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a79_docente_investigador",
+   "titulo_corto": "Bonificación a docentes investigadores universitarios",
+   "monto": 26521910,
+   "base": "Art. 79",
+   "tema": "Ciencia y tecnología",
+   "tipo": "autorizacion",
+   "pagina": 80,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Con cargo al presupuesto del Minedu."
+  },
+  {
+   "id": "a80_innovacion_educativa",
+   "titulo_corto": "Concurso de Proyectos de Innovación Educativa 2027",
+   "monto": 10000000,
+   "base": "Art. 80.a",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 81,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a80_innovacion_cetpro",
+   "titulo_corto": "Concurso de innovación en CETPRO 2027",
+   "monto": 5000000,
+   "base": "Art. 80.b",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 81,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a81_premio_arguedas",
+   "titulo_corto": "Premio Nacional de Narrativa José María Arguedas",
+   "monto": 30000,
+   "base": "Art. 81",
+   "tema": "Deporte y cultura",
+   "tipo": "autorizacion",
+   "pagina": 81,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "a84_minedu_regiones",
+   "titulo_corto": "Minedu: pagos a docentes en regiones, Mindef y Mininter",
+   "monto": 508867054,
+   "base": "Art. 84",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 84,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Con cargo al presupuesto del Minedu."
+  },
+  {
+   "id": "a86_compromisos_educacion",
+   "titulo_corto": "Compromisos de desempeño en educación",
+   "monto": 100700000,
+   "base": "Art. 86",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 86,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf11_sunass",
+   "titulo_corto": "SUNASS: política y Plan Nacional de Saneamiento",
+   "monto": 56530771,
+   "base": "11.ª DCF",
+   "tema": "Agua y saneamiento",
+   "tipo": "asignado",
+   "pagina": 93,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf15_artesania",
+   "titulo_corto": "Subvenciones a artesanos",
+   "monto": 6300000,
+   "base": "15.ª DCF",
+   "tema": "Otros",
+   "tipo": "autorizacion",
+   "pagina": 94,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf16_incubacion_turismo",
+   "titulo_corto": "Emprendimientos tecnológicos en turismo (red universitaria)",
+   "monto": 1300000,
+   "base": "16.ª DCF",
+   "tema": "Ciencia y tecnología",
+   "tipo": "autorizacion",
+   "pagina": 95,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf23_cisternas_urbanas",
+   "titulo_corto": "Agua gratis en camiones cisterna (zonas urbanas pobres)",
+   "monto": 115236203,
+   "base": "23.ª DCF",
+   "tema": "Agua y saneamiento",
+   "tipo": "asignado",
+   "pagina": 98,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf23_eps",
+   "titulo_corto": "Cisternas: transferencias a empresas de agua (EPS)",
+   "monto": 113389173,
+   "base": "23.ª DCF, num. 3",
+   "tema": "Agua y saneamiento",
+   "tipo": "asignado",
+   "pagina": 99,
+   "padre": "dcf23_cisternas_urbanas",
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf23_monitoreo",
+   "titulo_corto": "Cisternas: seguimiento del MVCS",
+   "monto": 1847030,
+   "base": "23.ª DCF, num. 3",
+   "tema": "Agua y saneamiento",
+   "tipo": "asignado",
+   "pagina": 99,
+   "padre": "dcf23_cisternas_urbanas",
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf24_puno_cisternas",
+   "titulo_corto": "Agua en cisternas para 4 distritos de Puno contaminados",
+   "monto": 4607896,
+   "base": "24.ª DCF",
+   "tema": "Agua y saneamiento",
+   "tipo": "asignado",
+   "pagina": 99,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf25_plantas_agua",
+   "titulo_corto": "Plantas temporales de agua y captación de lluvia en selva",
+   "monto": 4674040,
+   "base": "25.ª DCF",
+   "tema": "Agua y saneamiento",
+   "tipo": "asignado",
+   "pagina": 99,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf28_rellenos_amazonas",
+   "titulo_corto": "Rellenos sanitarios de Amazonas (4 municipios)",
+   "monto": 2215529,
+   "base": "28.ª DCF",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 101,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf28_luya",
+   "titulo_corto": "Relleno sanitario: Luya-Lámud",
+   "monto": 553710,
+   "base": "28.ª DCF, lit. a",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 101,
+   "padre": "dcf28_rellenos_amazonas",
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf28_magdalena",
+   "titulo_corto": "Relleno sanitario: Magdalena",
+   "monto": 559282,
+   "base": "28.ª DCF, lit. b",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 101,
+   "padre": "dcf28_rellenos_amazonas",
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf28_leimebamba",
+   "titulo_corto": "Relleno sanitario: Leimebamba",
+   "monto": 501356,
+   "base": "28.ª DCF, lit. c",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 101,
+   "padre": "dcf28_rellenos_amazonas",
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf28_san_carlos",
+   "titulo_corto": "Relleno sanitario: San Carlos",
+   "monto": 601181,
+   "base": "28.ª DCF, lit. d",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 101,
+   "padre": "dcf28_rellenos_amazonas",
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf31_mujer_rural",
+   "titulo_corto": "Emprendimiento de la Mujer Rural e Indígena (MIDAGRI)",
+   "monto": 10120000,
+   "base": "31.ª DCF",
+   "tema": "Otros",
+   "tipo": "autorizacion",
+   "pagina": 103,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf38_olmos",
+   "titulo_corto": "Olmos Tinajones: operación y sedimentos del trasvase",
+   "monto": 144008015,
+   "base": "38.ª DCF",
+   "tema": "Agua y saneamiento",
+   "tipo": "asignado",
+   "pagina": 106,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Fuente: Recursos Determinados, rubro FONCOR (Gobierno Regional de Lambayeque)."
+  },
+  {
+   "id": "dcf44_sis",
+   "titulo_corto": "SIS: aseguramiento universal en salud",
+   "monto": 2539016663,
+   "base": "44.ª DCF",
+   "tema": "Salud",
+   "tipo": "asignado",
+   "pagina": 108,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf45_cies",
+   "titulo_corto": "CIES: evaluaciones de impacto de políticas",
+   "monto": 1000000,
+   "base": "45.ª DCF",
+   "tema": "Ciencia y tecnología",
+   "tipo": "autorizacion",
+   "pagina": 109,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf58_black_hawk",
+   "titulo_corto": "Mantenimiento de 9 helicópteros Black Hawk donados",
+   "monto": 22000000,
+   "base": "58.ª DCF",
+   "tema": "Seguridad y defensa",
+   "tipo": "autorizacion",
+   "pagina": 117,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf61_cura_mori",
+   "titulo_corto": "Electrificación en Cura Mori (Piura)",
+   "monto": 12565607,
+   "base": "61.ª DCF",
+   "tema": "Energía y minas",
+   "tipo": "autorizacion",
+   "pagina": 118,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf65_docentes_superior",
+   "titulo_corto": "Mejoras salariales: docentes de institutos y universidades",
+   "monto": 322025238,
+   "base": "65.ª DCF",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 121,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "Con cargo a la Reserva de Contingencia (art. 53 del D. Leg. 1440)."
+  },
+  {
+   "id": "dcf82_fesc_2026",
+   "titulo_corto": "Fondo Especial para la Seguridad Ciudadana (año 2026)",
+   "monto": 270000000,
+   "base": "82.ª DCF",
+   "tema": "Seguridad y defensa",
+   "tipo": "autorizacion",
+   "pagina": 129,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "El texto autoriza la operación 'durante el año fiscal 2026' y entra en vigor al día siguiente de publicada la ley: no es gasto de 2027. Ver alertas."
+  },
+  {
+   "id": "dcf83_rutas_fluviales",
+   "titulo_corto": "Rutas Fluviales: traslado escolar en Río Santiago",
+   "monto": 220000,
+   "base": "83.ª DCF",
+   "tema": "Educación",
+   "tipo": "autorizacion",
+   "pagina": 130,
+   "padre": null,
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf85_fesc_2027",
+   "titulo_corto": "Fondo de Seguridad Ciudadana: Comando Unificado y penales",
+   "monto": 444655642,
+   "base": "85.ª DCF",
+   "tema": "Seguridad y defensa",
+   "tipo": "autorizacion",
+   "pagina": 131,
+   "padre": null,
+   "verificado_letras": false,
+   "nota": "Monto en cifras (S/ 444 655 642) = suma de a) + b). La versión en letras dice 450 millones: ver alertas."
+  },
+  {
+   "id": "dcf85_comando_unificado",
+   "titulo_corto": "Comando Unificado PNP-FF. AA. contra el crimen organizado",
+   "monto": 220000000,
+   "base": "85.ª DCF, lit. a",
+   "tema": "Seguridad y defensa",
+   "tipo": "autorizacion",
+   "pagina": 131,
+   "padre": "dcf85_fesc_2027",
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf85_penales",
+   "titulo_corto": "Construcción y equipamiento de penales",
+   "monto": 224655642,
+   "base": "85.ª DCF, lit. b",
+   "tema": "Seguridad y defensa",
+   "tipo": "autorizacion",
+   "pagina": 131,
+   "padre": "dcf85_fesc_2027",
+   "verificado_letras": true
+  },
+  {
+   "id": "dcf89_huamanga_vias",
+   "titulo_corto": "Vías locales en San Juan Bautista (Huamanga)",
+   "monto": 3261834,
+   "base": "89.ª DCF, lit. a",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 134,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2613161"
+  },
+  {
+   "id": "dcf89_yauli_ribera",
+   "titulo_corto": "Defensa ribereña del río Chipihuaycco (Yauli, Huancavelica)",
+   "monto": 6157778,
+   "base": "89.ª DCF, lit. b",
+   "tema": "Desastres y reconstrucción",
+   "tipo": "autorizacion",
+   "pagina": 134,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2453382"
+  },
+  {
+   "id": "dcf89_culden_carretera",
+   "titulo_corto": "Carretera Culden - Dos Ríos (Santa Cruz, Cajamarca)",
+   "monto": 15723136,
+   "base": "89.ª DCF, lit. c",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 134,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2436803"
+  },
+  {
+   "id": "dcf89_layo_riego",
+   "titulo_corto": "Riego canal B en Layo (Canas, Cusco)",
+   "monto": 4566602,
+   "base": "89.ª DCF, lit. d",
+   "tema": "Agua y saneamiento",
+   "tipo": "autorizacion",
+   "pagina": 134,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2557605"
+  },
+  {
+   "id": "dcf89_omia_agua",
+   "titulo_corto": "Agua potable y saneamiento en Omia (Amazonas)",
+   "monto": 9378413,
+   "base": "89.ª DCF, lit. e",
+   "tema": "Agua y saneamiento",
+   "tipo": "autorizacion",
+   "pagina": 134,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2476127"
+  },
+  {
+   "id": "dcf89_moquegua_vias",
+   "titulo_corto": "Pistas y veredas FONAVI (Moquegua)",
+   "monto": 10112475,
+   "base": "89.ª DCF, lit. f",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 134,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2559726"
+  },
+  {
+   "id": "dcf89_palpa_agua",
+   "titulo_corto": "Agua potable Vizcas-Carlos Tijero (Palpa, Ica)",
+   "monto": 14699521,
+   "base": "89.ª DCF, lit. g",
+   "tema": "Agua y saneamiento",
+   "tipo": "autorizacion",
+   "pagina": 134,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2225978"
+  },
+  {
+   "id": "dcf89_chavin_riego",
+   "titulo_corto": "Riego en Chacrabaja (Chavín, Chincha)",
+   "monto": 1453903,
+   "base": "89.ª DCF, lit. h",
+   "tema": "Agua y saneamiento",
+   "tipo": "autorizacion",
+   "pagina": 134,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2557683"
+  },
+  {
+   "id": "dcf89_surita_riego",
+   "titulo_corto": "Riego en sector Surita (Camaná, Arequipa)",
+   "monto": 7356987,
+   "base": "89.ª DCF, lit. i",
+   "tema": "Agua y saneamiento",
+   "tipo": "autorizacion",
+   "pagina": 134,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2286634"
+  },
+  {
+   "id": "dcf89_aija_riego",
+   "titulo_corto": "Riego en La Merced (Aija, Áncash)",
+   "monto": 6339205,
+   "base": "89.ª DCF, lit. j",
+   "tema": "Agua y saneamiento",
+   "tipo": "autorizacion",
+   "pagina": 135,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2686341"
+  },
+  {
+   "id": "dcf89_ocros_puente",
+   "titulo_corto": "Puente Lacchas (Ocros, Áncash)",
+   "monto": 513289,
+   "base": "89.ª DCF, lit. k",
+   "tema": "Gobiernos regionales y locales",
+   "tipo": "autorizacion",
+   "pagina": 135,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2527958"
+  },
+  {
+   "id": "dcf89_carhuaz_canal",
+   "titulo_corto": "Canal de riego Pioc (Yungar, Carhuaz)",
+   "monto": 1602942,
+   "base": "89.ª DCF, lit. l",
+   "tema": "Agua y saneamiento",
+   "tipo": "autorizacion",
+   "pagina": 135,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2295607"
+  },
+  {
+   "id": "dcf89_cnm_jueces",
+   "titulo_corto": "Selección y control de jueces y fiscales (ex CNM)",
+   "monto": 14491674,
+   "base": "89.ª DCF, lit. m",
+   "tema": "Otros",
+   "tipo": "autorizacion",
+   "pagina": 135,
+   "padre": null,
+   "verificado_letras": true,
+   "nota": "CUI 2171549"
+  }
+ ],
+ "asignaciones_notas": [
+  "tipo 'asignado': la ley dice que el dinero YA está en el presupuesto 2027 ('se han asignado recursos'). Es parte del total de S/ 266 506 316 735, no se suma encima.",
+  "tipo 'autorizacion': la ley faculta a transferir, modificar o subvencionar 'hasta por' ese monto, casi siempre con cargo al presupuesto que la entidad ya tiene o a la Reserva de Contingencia. No es plata adicional y puede superponerse con otras partidas y con el total: no sumar con las asignaciones.",
+  "Los montos son topes ('hasta por la suma de'), no gasto ejecutado.",
+  "Los registros con 'padre' son desgloses de otro registro; para totales use solo los que tienen padre = null.",
+  "El 35.3 (SNEJ) es una parte del 35.1; su desglose repite montos del 35.1 (MP, PJ, Minjusdh, Mininter) y no se repite aquí.",
+  "En el art. 76 los montos de bicicletas y de seguimiento son 'los que consideran hasta' dentro del total; no suman exactamente.",
+  "Las 13 inversiones de la 89.ª DCF suman S/ 95 657 759 (suma calculada; la ley no da un total).",
+  "Se excluyen montos que no son partidas: aguinaldos (S/ 300), escolaridad (S/ 400), Pensión 65 adicional (S/ 450 por usuario), tope de telefonía (S/ 120 por equipo) y umbrales de contratación (art. 14). Están en 'otros_montos'."
+ ],
+ "chequeos_desglose": [
+  {
+   "id": "a35_1",
+   "total": 559236724,
+   "suma_desglose": 559236724,
+   "cuadra": true
+  },
+  {
+   "id": "a35_2",
+   "total": 19760243,
+   "suma_desglose": 19760243,
+   "cuadra": true
+  },
+  {
+   "id": "a36_1",
+   "total": 3657822277,
+   "suma_desglose": 3657822277,
+   "cuadra": true
+  },
+  {
+   "id": "a55_anemia",
+   "total": 60000000,
+   "suma_desglose": 60000000,
+   "cuadra": true
+  },
+  {
+   "id": "a68_1_pca",
+   "total": 522101225,
+   "suma_desglose": 522101225,
+   "cuadra": true
+  },
+  {
+   "id": "a68_2_pantbc",
+   "total": 131546119,
+   "suma_desglose": 131546119,
+   "cuadra": true
+  },
+  {
+   "id": "dcf23_cisternas_urbanas",
+   "total": 115236203,
+   "suma_desglose": 115236203,
+   "cuadra": true
+  },
+  {
+   "id": "dcf28_rellenos_amazonas",
+   "total": 2215529,
+   "suma_desglose": 2215529,
+   "cuadra": true
+  },
+  {
+   "id": "dcf85_fesc_2027",
+   "total": 444655642,
+   "suma_desglose": 444655642,
+   "cuadra": true
+  },
+  {
+   "id": "a35_3_snej",
+   "total": 291523701,
+   "suma_desglose": 291523701,
+   "cuadra": true
+  }
+ ],
+ "por_tema": {
+  "advertencia": "Suma SOLO de registros tipo 'asignado' sin padre. No es el presupuesto por función: la ley solo detalla con monto una pequeña parte del total (el resto está en los anexos, que no vienen en el dictamen). Las autorizaciones se dan aparte como referencia y no deben sumarse.",
+  "total_asignado_detallado": 9683018044,
+  "pct_del_total": 3.63,
+  "total_autorizaciones_referencial": 2818827318,
+  "temas": [
+   {
+    "tema": "Niñez y social",
+    "monto_asignado": 5209223849,
+    "n_asignado": 8,
+    "monto_autorizaciones_referencial": 0,
+    "n_autorizaciones": 0
+   },
+   {
+    "tema": "Salud",
+    "monto_asignado": 2728324630,
+    "n_asignado": 3,
+    "monto_autorizaciones_referencial": 123192276,
+    "n_autorizaciones": 1
+   },
+   {
+    "tema": "Gobiernos regionales y locales",
+    "monto_asignado": 716000000,
+    "n_asignado": 2,
+    "monto_autorizaciones_referencial": 46542908,
+    "n_autorizaciones": 6
+   },
+   {
+    "tema": "Desastres y reconstrucción",
+    "monto_asignado": 372509722,
+    "n_asignado": 3,
+    "monto_autorizaciones_referencial": 6157778,
+    "n_autorizaciones": 1
+   },
+   {
+    "tema": "Agua y saneamiento",
+    "monto_asignado": 369248568,
+    "n_asignado": 7,
+    "monto_autorizaciones_referencial": 45397573,
+    "n_autorizaciones": 7
+   },
+   {
+    "tema": "Seguridad y defensa",
+    "monto_asignado": 254194322,
+    "n_asignado": 3,
+    "monto_autorizaciones_referencial": 847655642,
+    "n_autorizaciones": 5
+   },
+   {
+    "tema": "Otros",
+    "monto_asignado": 33516953,
+    "n_asignado": 1,
+    "monto_autorizaciones_referencial": 91911674,
+    "n_autorizaciones": 8
+   },
+   {
+    "tema": "Educación",
+    "monto_asignado": 0,
+    "n_asignado": 0,
+    "monto_autorizaciones_referencial": 1422252163,
+    "n_autorizaciones": 10
+   },
+   {
+    "tema": "Energía y minas",
+    "monto_asignado": 0,
+    "n_asignado": 0,
+    "monto_autorizaciones_referencial": 206865394,
+    "n_autorizaciones": 5
+   },
+   {
+    "tema": "Ciencia y tecnología",
+    "monto_asignado": 0,
+    "n_asignado": 0,
+    "monto_autorizaciones_referencial": 28821910,
+    "n_autorizaciones": 3
+   },
+   {
+    "tema": "Deporte y cultura",
+    "monto_asignado": 0,
+    "n_asignado": 0,
+    "monto_autorizaciones_referencial": 30000,
+    "n_autorizaciones": 1
+   }
+  ]
+ },
+ "otros_montos": [
+  {
+   "concepto": "Aguinaldo por Fiestas Patrias (julio)",
+   "monto": 300,
+   "unidad": "soles por persona",
+   "base": "Art. 7.1.a",
+   "pagina": 5
+  },
+  {
+   "concepto": "Aguinaldo por Navidad (diciembre)",
+   "monto": 300,
+   "unidad": "soles por persona",
+   "base": "Art. 7.1.a",
+   "pagina": 5
+  },
+  {
+   "concepto": "Bonificación por escolaridad (enero; junio para docentes contratados)",
+   "monto": 400,
+   "unidad": "soles por persona",
+   "base": "Art. 7.1.b",
+   "pagina": 5
+  },
+  {
+   "concepto": "Pensión 65: subvención adicional",
+   "monto": 450,
+   "unidad": "soles por usuario, entregada bimestralmente con la subvención regular",
+   "base": "Art. 67",
+   "pagina": 69
+  },
+  {
+   "concepto": "Tope de gasto en telefonía móvil",
+   "monto": 120,
+   "unidad": "soles al mes por equipo",
+   "base": "Art. 10",
+   "pagina": 14
+  },
+  {
+   "concepto": "Licitación pública de obras desde",
+   "monto": 5000000,
+   "unidad": "soles",
+   "base": "Art. 14.a",
+   "pagina": 27
+  },
+  {
+   "concepto": "Supervisión de obra obligatoria desde",
+   "monto": 4300000,
+   "unidad": "soles",
+   "base": "Art. 14.a",
+   "pagina": 28
+  },
+  {
+   "concepto": "Licitación / concurso público de bienes y servicios desde",
+   "monto": 468000,
+   "unidad": "soles",
+   "base": "Art. 14.b-c",
+   "pagina": 28
+  }
+ ],
+ "personal": {
+  "aguinaldos": {
+   "fiestas_patrias": 300,
+   "navidad": 300,
+   "meses": [
+    "julio",
+    "diciembre"
+   ],
+   "base": "Art. 7.1.a",
+   "pagina": 5,
+   "alcance": "Nombrados y contratados de los regímenes 276, 29944 y 30512, docentes universitarios, personal de salud (D. Leg. 1153), obreros, FF. AA. y PNP, y pensionistas del Estado."
+  },
+  "escolaridad": {
+   "monto": 400,
+   "mes": "enero",
+   "base": "Art. 7.1.b",
+   "pagina": 5,
+   "nota": "Profesores y auxiliares de educación contratados (Ley 29944) la cobran en junio."
+  },
+  "regla_general": "Se prohíbe reajustar o crear remuneraciones, bonos, dietas o incentivos de cualquier tipo (art. 6, p. 4), salvo lo que la propia ley exceptúa.",
+  "prohibicion_contratar": {
+   "regla": "Se prohíbe incorporar personal por servicios personales y nombrar, salvo estos supuestos.",
+   "base": "Art. 8.1",
+   "paginas": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "excepciones": [
+    {
+     "letra": "a",
+     "texto": "Funcionarios, empleados de confianza y directivos de libre designación"
+    },
+    {
+     "letra": "b",
+     "texto": "Nombramiento de jueces, fiscales, miembros de la JNJ, profesores (Ley 29944), egresados de escuelas de FF. AA., PNP y Academia Diplomática"
+    },
+    {
+     "letra": "c",
+     "texto": "Reemplazo por cese (desde julio 2025), suplencia, ascenso o promoción, por concurso"
+    },
+    {
+     "letra": "d",
+     "texto": "Nombramiento de docentes universitarios en plaza presupuestada"
+    },
+    {
+     "letra": "e",
+     "texto": "Asignación de gerentes públicos (SERVIR)"
+    },
+    {
+     "letra": "f",
+     "texto": "Contratación de docentes universitarios en plaza presupuestada"
+    },
+    {
+     "letra": "g",
+     "texto": "Nombramiento de vocales del Tribunal Fiscal"
+    },
+    {
+     "letra": "h",
+     "texto": "Contratación temporal de profesores de educación básica y CETPRO"
+    },
+    {
+     "letra": "i",
+     "texto": "Contratación temporal de auxiliares de educación"
+    },
+    {
+     "letra": "j",
+     "texto": "Contratación temporal de docentes de institutos y escuelas superiores"
+    },
+    {
+     "letra": "k",
+     "texto": "Incorporación por sentencia judicial firme"
+    },
+    {
+     "letra": "l",
+     "texto": "Jueces supernumerarios y fiscales provisionales"
+    },
+    {
+     "letra": "m",
+     "texto": "Contratación temporal del art. 84 de la Ley del Servicio Civil (entidades con CPE)"
+    },
+    {
+     "letra": "n",
+     "texto": "Obreros municipales de limpieza pública (régimen privado)"
+    },
+    {
+     "letra": "ñ",
+     "texto": "Nombramiento desde octubre de hasta el 100 % del personal administrativo CAS de salud (Ley 32059)"
+    },
+    {
+     "letra": "o",
+     "texto": "Nombramiento de administrativos contratados del D. Leg. 276 con 3 años seguidos o 4 alternos"
+    },
+    {
+     "letra": "p",
+     "texto": "Nombramiento de médicos legistas del Ministerio Público"
+    }
+   ],
+   "horas_extras": "Ninguna entidad puede pagar horas extras (art. 8.3, p. 10)."
+  },
+  "negociacion_colectiva": {
+   "nota": "Los arts. 22 a 31 autorizan al MEF a aprobar por decreto supremo los aumentos del Convenio Colectivo Centralizado 2026-2027 (Ley 31188). La ley NO fija los montos: los fija el MEF por DS. Rigen desde el 1 de enero de 2027 y los artículos entran en vigor al día siguiente de publicada la ley.",
+   "regimenes": [
+    {
+     "articulo": 22,
+     "regimen": "D. Leg. 276 (Gobierno nacional y regiones)",
+     "que": "Nuevo Monto Único Consolidado (MUC)",
+     "pagina": 32
+    },
+    {
+     "articulo": 23,
+     "regimen": "D. Leg. 276 (municipios)",
+     "que": "Incremento 'Negociación colectiva centralizada 2026-2027'",
+     "pagina": 33
+    },
+    {
+     "articulo": 24,
+     "regimen": "D. Leg. 276",
+     "que": "Nueva Escala Base del Incentivo Único - CAFAE",
+     "pagina": 34
+    },
+    {
+     "articulo": 25,
+     "regimen": "D. Leg. 728 (Gobierno nacional y regiones)",
+     "que": "Incremento mensual de la remuneración",
+     "pagina": 35
+    },
+    {
+     "articulo": 26,
+     "regimen": "D. Leg. 728 (municipios)",
+     "que": "Incremento mensual de la remuneración",
+     "pagina": 36
+    },
+    {
+     "articulo": 27,
+     "regimen": "CAS, D. Leg. 1057 (Gobierno nacional y regiones)",
+     "que": "Incremento mensual de la remuneración",
+     "pagina": 37
+    },
+    {
+     "articulo": 28,
+     "regimen": "CAS, D. Leg. 1057 (municipios)",
+     "que": "Incremento mensual de la remuneración",
+     "pagina": 38
+    },
+    {
+     "articulo": 29,
+     "regimen": "Servicio Civil, Ley 30057",
+     "que": "Incremento mensual de la compensación económica",
+     "pagina": 39
+    },
+    {
+     "articulo": 30,
+     "regimen": "Guardaparques, Ley 31991",
+     "que": "Nueva escala remunerativa",
+     "pagina": 40
+    },
+    {
+     "articulo": 31,
+     "regimen": "Penitenciarios (INPE), Ley 29709",
+     "que": "Nueva Remuneración Íntegra Mensual (RIM)",
+     "pagina": 40
+    }
+   ]
+  }
+ },
+ "topdown": {
+  "resumen": "Nuevo enfoque 'de arriba hacia abajo' (top-down), en el marco de la adhesión a la OCDE: primero se fija cuánto se puede gastar en total y en qué prioridades, y luego se reparte. Se aplica a la programación del presupuesto 2028, primero en el Gobierno nacional y de forma progresiva en regiones y municipios.",
+  "base": "Arts. 46 a 50",
+  "paginas": [
+   51,
+   52,
+   53
+  ],
+  "pasos": [
+   {
+    "orden": 1,
+    "sigla": "LGAM",
+    "nombre": "Límite de Gasto Agregado Multianual",
+    "texto": "El MEF (política macroeconómica) fija un techo total de gasto para varios años, consistente con las reglas fiscales.",
+    "base": "Art. 48",
+    "pagina": 52
+   },
+   {
+    "orden": 2,
+    "sigla": "Prioridades",
+    "nombre": "Prioridades de alcance nacional",
+    "texto": "El Consejo de Ministros, a propuesta del MEF, aprueba las prioridades a más tardar el 31 de marzo de 2027.",
+    "base": "Art. 47.2",
+    "pagina": 52,
+    "fecha": "2027-03-31"
+   },
+   {
+    "orden": 3,
+    "sigla": "LBAP",
+    "nombre": "Línea de Base de Asignación Presupuestaria",
+    "texto": "Se estima, para 3 años, cuánto cuesta seguir dando los servicios y políticas vigentes. La calcula la DGPP con los pliegos.",
+    "base": "Art. 49",
+    "pagina": 53
+   },
+   {
+    "orden": 4,
+    "sigla": "Espacio fiscal",
+    "nombre": "Espacio para nuevas decisiones",
+    "texto": "Lo que queda entre el techo (LGAM) y la línea de base (LBAP) es el espacio disponible, de haberlo, para gasto nuevo.",
+    "base": "Art. 47.1",
+    "pagina": 52
+   },
+   {
+    "orden": 5,
+    "sigla": "Revisiones de gasto",
+    "nombre": "Revisiones de gasto",
+    "texto": "La DGPP analiza el gasto para encontrar ahorros o reasignaciones; sus resultados ajustan la LBAP, la asignación multianual y la ejecución.",
+    "base": "Art. 50",
+    "pagina": 53
+   },
+   {
+    "orden": 6,
+    "sigla": "APM",
+    "nombre": "Asignación Presupuestaria Multianual",
+    "texto": "Con todo lo anterior se define la asignación multianual para la programación y formulación del presupuesto.",
+    "base": "Art. 47.1",
+    "pagina": 52
+   }
+  ]
+ },
+ "camisea": {
+  "universidades_art82": {
+   "base": "Art. 82",
+   "paginas": [
+    82,
+    83
+   ],
+   "texto": "Excepcionalmente en 2027, las universidades públicas pueden usar canon, sobrecanon, regalías mineras, FOCAM (Fondo de Desarrollo Socioeconómico de Camisea) y renta de aduanas, y sus saldos, así:",
+   "reparto": [
+    {
+     "literal": "a",
+     "pct": 50,
+     "uso": "Proyectos de inversión e IOARR (con expediente técnico)"
+    },
+    {
+     "literal": "b",
+     "pct": 5,
+     "uso": "Estudios de preinversión y expedientes técnicos"
+    },
+    {
+     "literal": "c",
+     "pct": 20,
+     "uso": "Gasto corriente de proyectos de investigación y mantenimiento (infraestructura, equipos, movilidad estudiantil)"
+    },
+    {
+     "literal": "d",
+     "pct": 10,
+     "uso": "Software, licencias, patentes y condiciones básicas de calidad"
+    }
+   ],
+   "resto": "El saldo restante (hasta 15 %) se rige por las leyes de canon, regalía minera, FOCAM y renta de aduanas.",
+   "prohibicion": "Nunca para pagar remuneraciones o retribuciones.",
+   "nota": "Los porcentajes son topes ('hasta'). El 82.2 repite el mismo reparto para saldos de canon que los gobiernos regionales transfirieron a las universidades."
+  },
+  "gobiernos_regionales_locales_dcf21": {
+   "base": "21.ª DCF",
+   "pagina": 98,
+   "texto": "Regiones y municipios pueden usar canon, sobrecanon, regalía minera y FOCAM, después de pagar las deudas ya comprometidas con esos fondos, para financiar o cofinanciar IOARR (optimización, ampliación marginal, reposición y rehabilitación)."
+  },
+  "otros_usos_canon": [
+   {
+    "base": "12.ª DCF",
+    "pagina": 93,
+    "texto": "Hasta 20 % del canon, sobrecanon y regalía minera de regiones y municipios para mantenimiento de infraestructura y equipos."
+   },
+   {
+    "base": "13.ª DCF",
+    "pagina": 93,
+    "texto": "Hasta 20 % del canon de regiones para atender la salud de personas afectadas por metales pesados (Ley 31189)."
+   },
+   {
+    "base": "79.ª DCF",
+    "pagina": 128,
+    "texto": "Canon y regalías para repagar Certificados de Inversión (obras por impuestos ante El Niño, DU 010-2026)."
+   }
+  ],
+  "petroperu_gas_art13": {
+   "base": "Art. 13, lit. k.iii",
+   "pagina": 20,
+   "monto": 21653000,
+   "texto": "El Ministerio de Energía y Minas puede transferir hasta S/ 21 653 000 a Petroperú para la administración provisional de la concesión de distribución de gas natural por red de ductos de la Concesión Sur Oeste (operación y mantenimiento). Lo no usado al 31-12-2027 revierte al Tesoro.",
+   "tipo": "autorizacion"
+  }
+ },
+ "universidades": {
+  "nuevas_art87": {
+   "base": "Art. 87",
+   "pagina": 87,
+   "texto": "El MEF puede transferir recursos (de la Reserva de Contingencia, fuente Recursos Ordinarios) para la implementación inicial de las universidades públicas creadas por estas 26 leyes. La ley no fija monto.",
+   "leyes": [
+    "32458",
+    "32461",
+    "32471",
+    "32072",
+    "32473",
+    "32474",
+    "32485",
+    "32553",
+    "32483",
+    "32578",
+    "32074",
+    "32580",
+    "32583",
+    "32596",
+    "32603",
+    "32612",
+    "32626",
+    "32638",
+    "32639",
+    "32695",
+    "32709",
+    "32710",
+    "32698",
+    "32259",
+    "32674",
+    "32546"
+   ],
+   "nota_leyes": "Números tal como figuran en el dictamen (OCR). La ley no da los nombres de las universidades.",
+   "cas": "Las que empiezan a funcionar desde el segundo semestre de 2026 registran sus puestos CAS sin el tope del anexo I (87.3).",
+   "moratoria": "Moratoria en 2027 para crear y autorizar nuevas universidades públicas, salvo las de licencia denegada y las de la Ley 30597 (música y bellas artes), solo con sus carreras actuales (87.4)."
+  },
+  "canon_art82": "Ver camisea.universidades_art82 (reparto 50/5/20/10 %).",
+  "otros": [
+   {
+    "base": "Art. 79",
+    "pagina": 80,
+    "monto": 26521910,
+    "texto": "Bonificación especial a docentes investigadores (art. 86 de la Ley Universitaria), con cargo al presupuesto del Minedu."
+   },
+   {
+    "base": "65.ª DCF",
+    "pagina": 121,
+    "monto": 322025238,
+    "texto": "Sostener mejoras remunerativas de docentes de institutos y universidades públicas (Reserva de Contingencia)."
+   },
+   {
+    "base": "Art. 8.1.d y f",
+    "pagina": 7,
+    "texto": "Se puede nombrar y contratar docentes universitarios en plaza presupuestada pese a la prohibición general."
+   }
+  ]
+ },
+ "fechas": {
+  "nota": "Selección de plazos con fecha explícita en el texto. Para los pagos de aguinaldo y escolaridad la ley solo indica el mes; se usa el último día del mes como referencia.",
+  "hitos": [
+   {
+    "fecha": "2026-11-20",
+    "texto": "La Comisión Bicameral aprueba el dictamen (texto sustitutorio)",
+    "base": "Firma del dictamen",
+    "pagina": 141,
+    "tipo": "hito"
+   },
+   {
+    "fecha": "2026-12-15",
+    "texto": "Mindef y Mininter presentan al MEF propuestas para pagar pensiones de la Caja Militar-Policial",
+    "base": "Art. 70",
+    "pagina": 73,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2026-12-21",
+    "texto": "Las entidades marcan en el AIRHSP qué puestos CAS son sostenibles",
+    "base": "Art. 19.6",
+    "pagina": 31,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2026-12-31",
+    "texto": "BCRP, SBS, Petroperú, EsSalud, reguladores y empresas regionales y municipales deben publicar sus propias normas de austeridad (si no, se les aplica esta ley)",
+    "base": "1.ª DCT",
+    "pagina": 137,
+    "tipo": "hito"
+   },
+   {
+    "fecha": "2026-12-31",
+    "texto": "El MEF elimina del AIRHSP los puestos CAS no identificados como sostenibles",
+    "base": "Art. 19.6",
+    "pagina": 31,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-01-01",
+    "texto": "Empieza a regir la ley (vigencia: 1 de enero a 31 de diciembre de 2027)",
+    "base": "90.ª DCF",
+    "pagina": 135,
+    "tipo": "hito"
+   },
+   {
+    "fecha": "2027-01-01",
+    "texto": "Rigen los aumentos de la negociación colectiva 2026-2027 (montos por DS del MEF)",
+    "base": "Arts. 22-31",
+    "pagina": 32,
+    "tipo": "hito"
+   },
+   {
+    "fecha": "2027-01-15",
+    "texto": "Minsa aprueba la lista de sistemas de agua a vigilar",
+    "base": "Art. 42",
+    "pagina": 49,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-01-15",
+    "texto": "ANA aprueba su plan de maquinaria y equipos",
+    "base": "Art. 62",
+    "pagina": 65,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-01-15",
+    "texto": "Minedu emite la resolución de subvenciones para educación rural",
+    "base": "Art. 77",
+    "pagina": 79,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-01-29",
+    "texto": "Minedu aprueba la norma de compromisos de desempeño en educación",
+    "base": "Art. 86",
+    "pagina": 86,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-01-31",
+    "texto": "IGN publica procedimientos técnicos de su Geoportal",
+    "base": "Art. 61",
+    "pagina": 64,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-01-31",
+    "texto": "Enero: se paga la bonificación por escolaridad (S/ 400)",
+    "base": "Art. 7.1.b",
+    "pagina": 5,
+    "tipo": "pago"
+   },
+   {
+    "fecha": "2027-02-01",
+    "texto": "Minedu aprueba disposiciones para el mantenimiento de colegios",
+    "base": "Art. 76",
+    "pagina": 78,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-02-01",
+    "texto": "Minsa presenta propuestas de DS para sostener nombramientos y ascensos",
+    "base": "Art. 54",
+    "pagina": 56,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-02-26",
+    "texto": "Último día para modificaciones de municipios en planillas y CAS (partidas 2.1.1)",
+    "base": "Art. 9.1.i y 9.3",
+    "pagina": 11,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-02-26",
+    "texto": "Plazo para pedir modificaciones por negociación colectiva descentralizada",
+    "base": "Arts. 33, 57 y 83",
+    "pagina": 42,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-03-12",
+    "texto": "Se publican los DS de negociación colectiva descentralizada (salud y educación)",
+    "base": "Arts. 57 y 83",
+    "pagina": 59,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-03-31",
+    "texto": "El Consejo de Ministros aprueba las prioridades nacionales del enfoque top-down",
+    "base": "Art. 47.2",
+    "pagina": 52,
+    "tipo": "hito"
+   },
+   {
+    "fecha": "2027-04-23",
+    "texto": "INDECI presenta sus propuestas de financiamiento FONDES",
+    "base": "Art. 63",
+    "pagina": 66,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-04-30",
+    "texto": "Se publican los DS que transfieren el Programa de Incentivos municipales y el incentivo a la inversión",
+    "base": "Arts. 38 y 39",
+    "pagina": 47,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-05-31",
+    "texto": "Se presentan los DS del Fondo de Estímulo al Desempeño (FED)",
+    "base": "Art. 41",
+    "pagina": 48,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-06-30",
+    "texto": "Último día para transferencias de infraestructura de saneamiento entre niveles de gobierno",
+    "base": "Art. 13",
+    "pagina": 18,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-06-30",
+    "texto": "Junio: escolaridad para profesores y auxiliares contratados",
+    "base": "Art. 7.1.b",
+    "pagina": 5,
+    "tipo": "pago"
+   },
+   {
+    "fecha": "2027-07-01",
+    "texto": "Se prohíbe contratar por locación a personal de salud para labores permanentes",
+    "base": "48.ª DCF",
+    "pagina": 111,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-07-31",
+    "texto": "Julio: aguinaldo por Fiestas Patrias (S/ 300)",
+    "base": "Art. 7.1.a",
+    "pagina": 5,
+    "tipo": "pago"
+   },
+   {
+    "fecha": "2027-10-01",
+    "texto": "Desde octubre: nombramiento de hasta el 100 % de administrativos CAS de salud (Ley 32059)",
+    "base": "Art. 8.1.ñ",
+    "pagina": 8,
+    "tipo": "hito"
+   },
+   {
+    "fecha": "2027-11-12",
+    "texto": "Último día para publicar los DS de metas de salud y de pagos del Minedu",
+    "base": "Arts. 51 y 84",
+    "pagina": 54,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-11-15",
+    "texto": "Último día para pedir al MEF opinión para mover la partida de planillas",
+    "base": "Art. 9.1",
+    "pagina": 11,
+    "tipo": "plazo"
+   },
+   {
+    "fecha": "2027-12-31",
+    "texto": "Diciembre: aguinaldo por Navidad (S/ 300)",
+    "base": "Art. 7.1.a",
+    "pagina": 5,
+    "tipo": "pago"
+   },
+   {
+    "fecha": "2027-12-31",
+    "texto": "Termina la vigencia de la ley; saldos no usados de varias transferencias revierten al Tesoro",
+    "base": "90.ª DCF",
+    "pagina": 135,
+    "tipo": "hito"
+   },
+   {
+    "fecha": "2028-02-21",
+    "texto": "Regiones publican el avance de nuevos establecimientos de salud",
+    "base": "Art. 52",
+    "pagina": 55,
+    "tipo": "plazo"
+   }
+  ]
+ },
+ "capitulos": [
+  {
+   "numero": "I",
+   "nombre": "Aprobación del presupuesto del sector público",
+   "articulos": "1-2",
+   "desde": 1,
+   "hasta": 2,
+   "n_articulos": 2,
+   "pagina": 1
+  },
+  {
+   "numero": "II",
+   "nombre": "Normas para la gestión presupuestaria",
+   "articulos": "3-11",
+   "desde": 3,
+   "hasta": 11,
+   "n_articulos": 9,
+   "pagina": 3,
+   "subcapitulos": [
+    {
+     "numero": "I",
+     "nombre": "Disposiciones generales",
+     "articulos": "3-5"
+    },
+    {
+     "numero": "II",
+     "nombre": "Gasto en ingresos del personal",
+     "articulos": "6-7"
+    },
+    {
+     "numero": "III",
+     "nombre": "Medidas de austeridad, disciplina y calidad en el gasto público",
+     "articulos": "8-11"
+    }
+   ]
+  },
+  {
+   "numero": "III",
+   "nombre": "Otras disposiciones para ejecución del gasto público",
+   "articulos": "12-16",
+   "desde": 12,
+   "hasta": 16,
+   "n_articulos": 5,
+   "pagina": 16
+  },
+  {
+   "numero": "IV",
+   "nombre": "Gasto en personal, servicio civil y negociación colectiva",
+   "articulos": "17-34",
+   "desde": 17,
+   "hasta": 34,
+   "n_articulos": 18,
+   "pagina": 29
+  },
+  {
+   "numero": "V",
+   "nombre": "Nuevo enfoque del gasto público y presupuesto por resultados",
+   "articulos": "35-50",
+   "desde": 35,
+   "hasta": 50,
+   "n_articulos": 16,
+   "pagina": 43
+  },
+  {
+   "numero": "VI",
+   "nombre": "Salud",
+   "articulos": "51-57",
+   "desde": 51,
+   "hasta": 57,
+   "n_articulos": 7,
+   "pagina": 53
+  },
+  {
+   "numero": "VII",
+   "nombre": "Gestión del riesgo de desastres",
+   "articulos": "58-63",
+   "desde": 58,
+   "hasta": 63,
+   "n_articulos": 6,
+   "pagina": 59
+  },
+  {
+   "numero": "VIII",
+   "nombre": "Ciencia, tecnología e innovación",
+   "articulos": "64-66",
+   "desde": 64,
+   "hasta": 66,
+   "n_articulos": 3,
+   "pagina": 66
+  },
+  {
+   "numero": "IX",
+   "nombre": "Desarrollo e inclusión social",
+   "articulos": "67-69",
+   "desde": 67,
+   "hasta": 69,
+   "n_articulos": 3,
+   "pagina": 69
+  },
+  {
+   "numero": "X",
+   "nombre": "Seguridad, orden interno y defensa",
+   "articulos": "70-75",
+   "desde": 70,
+   "hasta": 75,
+   "n_articulos": 6,
+   "pagina": 73
+  },
+  {
+   "numero": "XI",
+   "nombre": "Educación",
+   "articulos": "76-88",
+   "desde": 76,
+   "hasta": 88,
+   "n_articulos": 13,
+   "pagina": 77
+  },
+  {
+   "numero": "DCF",
+   "nombre": "Disposiciones complementarias finales",
+   "articulos": "1.ª-91.ª",
+   "desde": 1,
+   "hasta": 91,
+   "n_articulos": 91,
+   "pagina": 88
+  },
+  {
+   "numero": "DCT",
+   "nombre": "Disposiciones complementarias transitorias",
+   "articulos": "1.ª-3.ª",
+   "desde": 1,
+   "hasta": 3,
+   "n_articulos": 3,
+   "pagina": 136
+  }
+ ],
+ "alertas": [
+  {
+   "id": "dcf82_anio_2026",
+   "base": "82.ª DCF",
+   "pagina": 129,
+   "gravedad": "media",
+   "texto": "Autoriza 'durante el año fiscal 2026' al MEF a pasar S/ 270 000 000 al Mininter para el Fondo Especial de Seguridad Ciudadana, y dice que entra en vigor al día siguiente de publicada la ley.",
+   "lectura": "Puede ser un error de redacción o una operación deliberada de cierre de 2026: otras DCF (47.ª, 62.ª, 76.ª, 78.ª y 87.ª) también autorizan gastos 'durante el año fiscal 2026' con vigencia inmediata. En cualquier caso, esos S/ 270 millones no forman parte del gasto de 2027."
+  },
+  {
+   "id": "vigencia_90_incompleta",
+   "base": "90.ª DCF",
+   "pagina": 135,
+   "gravedad": "media",
+   "texto": "La 90.ª DCF lista lo que rige desde el día siguiente de la publicación (arts. 19, 22-31, 53, 51.6, 70.1; DCF 47.ª, 48.ª y 54.ª; DCT 1.ª y 3.ª), pero varias disposiciones dicen en su propio texto que entran en vigor al día siguiente y no están en esa lista: 27.ª (2.º párrafo, SUNAT), 62.ª, 76.ª, 78.ª, 82.ª, 87.ª y 88.ª DCF.",
+   "lectura": "Contradicción interna sobre desde cuándo rigen; relevante sobre todo para las que autorizan gasto en 2026."
+  },
+  {
+   "id": "dcf85_cifra_vs_letras",
+   "base": "85.ª DCF",
+   "pagina": 131,
+   "gravedad": "alta",
+   "texto": "El monto en cifras es S/ 444 655 642,00, pero en letras dice 'CUATROCIENTOS CINCUENTA MILLONES' (S/ 450 000 000).",
+   "lectura": "El desglose a) S/ 220 000 000 + b) S/ 224 655 642 suma exactamente S/ 444 655 642, así que la cifra parece la correcta y las letras un arrastre de una versión anterior. Diferencia: S/ 5 344 358."
+  },
+  {
+   "id": "dcf85_penales_mindef",
+   "base": "85.ª DCF, lit. b",
+   "pagina": 131,
+   "gravedad": "baja",
+   "texto": "Los recursos se transfieren al Ministerio del Interior, pero el literal b) dice que las inversiones en establecimientos penitenciarios están 'a cargo del Ministerio de Defensa'.",
+   "lectura": "A verificar: los penales dependen del INPE (sector Justicia); puede ser un error o una ejecución encargada a Defensa."
+  },
+  {
+   "id": "anexos_ausentes",
+   "base": "Art. 1.2",
+   "pagina": 2,
+   "gravedad": "info",
+   "texto": "El dictamen remite a 10 anexos (gasto por función, pliego, programa, límite de plazas CAS, inversiones territoriales) y a los anexos A y B de subvenciones y cuotas, que no vienen en el PDF.",
+   "lectura": "Por eso no se puede reconstruir el gasto por sector ni por función con este documento."
+  }
+ ]
+}

@@ -1,0 +1,1393 @@
+{
+ "meta": {
+  "generado": "2026-11-27T19:00:32",
+  "fecha_consulta": {
+   "consulta_amigable_baseline": "2026-11-24",
+   "consulta_amigable_fuente_generica": "2026-11-27",
+   "ipc_bcrp": "2026-11 (ene-oct 2026)"
+  },
+  "unidades": "Soles corrientes (nominales) salvo campos *_real_*; porcentajes como fracción (0,035 = 3,5 %).",
+  "fuentes": [
+   {
+    "nombre": "MEF — Consulta Amigable (gasto): PIA, PIM y devengado 2012-2026 por nivel de gobierno, fuente de financiamiento y genérica",
+    "url": "https://apps5.mineco.gob.pe/transparencia/Navegador/"
+   },
+   {
+    "nombre": "BCRPData — PBI nominal (serie PM04946AA, millones S/)",
+    "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/PM04946AA/html"
+   },
+   {
+    "nombre": "BCRPData — IPC Lima (serie PN01271PM), promedio anual, base 2025 = 100",
+    "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01271PM/html"
+   },
+   {
+    "nombre": "Dictamen de la Comisión Bicameral de Presupuesto, PL 00002-2026-2031-CR (Ley de Presupuesto 2027)",
+    "url": "https://img.lpderecho.pe/wp-content/uploads/2026/11/PL-00002-2026-2031-CR-LP-Derecho.pdf"
+   },
+   {
+    "nombre": "Congreso — Pleno aprueba la Ley de Presupuesto 2027 (20-nov-2026)",
+    "url": "https://comunicaciones.congreso.gob.pe/noticias/pleno-del-congreso-aprueba-la-ley-de-presupuesto-del-sector-publico-para-el-ano-fiscal-2027/"
+   },
+   {
+    "nombre": "BCRP — Meta de inflación (2 % ± 1 punto), usada como supuesto para 2027",
+    "url": "https://www.bcrp.gob.pe/politica-monetaria/meta-de-inflacion.html"
+   }
+  ],
+  "notas": [
+   "2027 = cifras aprobadas por el Pleno el 20-nov-2026 (dictamen/autógrafa); la ley aún no está publicada en El Peruano.",
+   "2027 solo tiene PIA: PIM y devengado no existen todavía.",
+   "2026 es parcial: PIM y devengado a 22-nov-2026; no se calcula su ejecución anual.",
+   "PIA por nivel suma exactamente el total en todos los años; el PIM por nivel incluye transferencias entre niveles.",
+   "Real: deflactado con IPC Lima promedio anual (base 2025=100). 2026 = promedio ene-oct; 2027 = supuesto de 2 % (meta BCRP), por eso las cifras reales que tocan 2027 son estimaciones.",
+   "PBI nominal disponible solo hasta 2025; PIA como % del PBI queda null en 2026 y 2027 (no se usa proyección).",
+   "Corriente = genéricas 5-xx, capital = 6-xx, deuda = 7-28 (la reserva de contingencia va en corriente 5-20 o capital 6-20 según la Consulta Amigable).",
+   "Fuentes de financiamiento: códigos de fuente agregada de la Consulta Amigable (1 RO, 2 RDR, 3 ROOC, 4 DyT, 5 RD). Ojo: los RDR 2027 (S/ 17 208 M) casi duplican los de 2024-2026 (≈ S/ 8-9 mil M) y los ROOC bajan; puede deberse a reclasificaciones del proyecto; conviene verificarlo en el artículo 1 de la ley publicada."
+  ]
+ },
+ "serie": [
+  {
+   "anio": 2012,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 95534635146,
+    "pim": 122380231023,
+    "dev": 102996289707,
+    "ejecucion": 0.8416,
+    "brecha_pia_pim": 0.281
+   },
+   "gob_nacional": {
+    "pia": 64972875130,
+    "pim": 67259197842,
+    "dev": 60080627699,
+    "ejecucion": 0.8933,
+    "brecha_pia_pim": 0.0352
+   },
+   "gob_regionales": {
+    "pia": 14789300997,
+    "pim": 23614005482,
+    "dev": 20711625820,
+    "ejecucion": 0.8771,
+    "brecha_pia_pim": 0.5967
+   },
+   "gob_locales": {
+    "pia": 15772459019,
+    "pim": 31507027699,
+    "dev": 22204036188,
+    "ejecucion": 0.7047,
+    "brecha_pia_pim": 0.9976
+   },
+   "pbi_nominal": 509102569277,
+   "pia_pct_pbi": 0.1877,
+   "ipc": 65.476,
+   "pia_total_real_soles_2025": 145907867228
+  },
+  {
+   "anio": 2013,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 108418909559,
+    "pim": 133676693187,
+    "dev": 115635066086,
+    "ejecucion": 0.865,
+    "brecha_pia_pim": 0.233
+   },
+   "gob_nacional": {
+    "pia": 72635027279,
+    "pim": 74257270286,
+    "dev": 68164061900,
+    "ejecucion": 0.9179,
+    "brecha_pia_pim": 0.0223
+   },
+   "gob_regionales": {
+    "pia": 17633667360,
+    "pim": 25330980156,
+    "dev": 22825295493,
+    "ejecucion": 0.9011,
+    "brecha_pia_pim": 0.4365
+   },
+   "gob_locales": {
+    "pia": 18150214920,
+    "pim": 34088442745,
+    "dev": 24645708693,
+    "ejecucion": 0.723,
+    "brecha_pia_pim": 0.8781
+   },
+   "pbi_nominal": 548754180776,
+   "pia_pct_pbi": 0.1976,
+   "ipc": 67.313,
+   "pia_total_real_soles_2025": 161066821504
+  },
+  {
+   "anio": 2014,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 118934253913,
+    "pim": 144805725965,
+    "dev": 128666821601,
+    "ejecucion": 0.8885,
+    "brecha_pia_pim": 0.2175
+   },
+   "gob_nacional": {
+    "pia": 83195553964,
+    "pim": 85912470550,
+    "dev": 79782837980,
+    "ejecucion": 0.9287,
+    "brecha_pia_pim": 0.0327
+   },
+   "gob_regionales": {
+    "pia": 18795075027,
+    "pim": 26745650448,
+    "dev": 24172402521,
+    "ejecucion": 0.9038,
+    "brecha_pia_pim": 0.423
+   },
+   "gob_locales": {
+    "pia": 16943624922,
+    "pim": 32147604967,
+    "dev": 24711581099,
+    "ejecucion": 0.7687,
+    "brecha_pia_pim": 0.8973
+   },
+   "pbi_nominal": 579695624788,
+   "pia_pct_pbi": 0.2052,
+   "ipc": 69.498,
+   "pia_total_real_soles_2025": 171133347597
+  },
+  {
+   "anio": 2015,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 130621290973,
+    "pim": 152888949577,
+    "dev": 135153774951,
+    "ejecucion": 0.884,
+    "brecha_pia_pim": 0.1705
+   },
+   "gob_nacional": {
+    "pia": 95372737023,
+    "pim": 96739034132,
+    "dev": 89321750537,
+    "ejecucion": 0.9233,
+    "brecha_pia_pim": 0.0143
+   },
+   "gob_regionales": {
+    "pia": 19437560867,
+    "pim": 27224769831,
+    "dev": 24719519028,
+    "ejecucion": 0.908,
+    "brecha_pia_pim": 0.4006
+   },
+   "gob_locales": {
+    "pia": 15810993083,
+    "pim": 28925145614,
+    "dev": 21112505387,
+    "ejecucion": 0.7299,
+    "brecha_pia_pim": 0.8294
+   },
+   "pbi_nominal": 619289114152,
+   "pia_pct_pbi": 0.2109,
+   "ipc": 71.963,
+   "pia_total_real_soles_2025": 181511736549
+  },
+  {
+   "anio": 2016,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 138490511244,
+    "pim": 158282217927,
+    "dev": 136631542526,
+    "ejecucion": 0.8632,
+    "brecha_pia_pim": 0.1429
+   },
+   "gob_nacional": {
+    "pia": 104303961188,
+    "pim": 97567912387,
+    "dev": 87403455186,
+    "ejecucion": 0.8958,
+    "brecha_pia_pim": -0.0646
+   },
+   "gob_regionales": {
+    "pia": 19327967950,
+    "pim": 29317069251,
+    "dev": 26234596042,
+    "ejecucion": 0.8949,
+    "brecha_pia_pim": 0.5168
+   },
+   "gob_locales": {
+    "pia": 14858582106,
+    "pim": 31397236289,
+    "dev": 22993491297,
+    "ejecucion": 0.7323,
+    "brecha_pia_pim": 1.1131
+   },
+   "pbi_nominal": 671563786340,
+   "pia_pct_pbi": 0.2062,
+   "ipc": 74.549,
+   "pia_total_real_soles_2025": 185771118652
+  },
+  {
+   "anio": 2017,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 142471518545,
+    "pim": 176300549759,
+    "dev": 149978079027,
+    "ejecucion": 0.8507,
+    "brecha_pia_pim": 0.2374
+   },
+   "gob_nacional": {
+    "pia": 105113439451,
+    "pim": 107508500596,
+    "dev": 96643988680,
+    "ejecucion": 0.8989,
+    "brecha_pia_pim": 0.0228
+   },
+   "gob_regionales": {
+    "pia": 22218924639,
+    "pim": 33816697466,
+    "dev": 29169303529,
+    "ejecucion": 0.8626,
+    "brecha_pia_pim": 0.522
+   },
+   "gob_locales": {
+    "pia": 15139154455,
+    "pim": 34975351697,
+    "dev": 24164786819,
+    "ejecucion": 0.6909,
+    "brecha_pia_pim": 1.3103
+   },
+   "pbi_nominal": 715869267014,
+   "pia_pct_pbi": 0.199,
+   "ipc": 76.639,
+   "pia_total_real_soles_2025": 185899500966
+  },
+  {
+   "anio": 2018,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 157158747651,
+    "pim": 187500601626,
+    "dev": 159414727025,
+    "ejecucion": 0.8502,
+    "brecha_pia_pim": 0.1931
+   },
+   "gob_nacional": {
+    "pia": 115381884467,
+    "pim": 111754644286,
+    "dev": 100612975000,
+    "ejecucion": 0.9003,
+    "brecha_pia_pim": -0.0314
+   },
+   "gob_regionales": {
+    "pia": 25751070978,
+    "pim": 37853465663,
+    "dev": 31683087496,
+    "ejecucion": 0.837,
+    "brecha_pia_pim": 0.47
+   },
+   "gob_locales": {
+    "pia": 16025792206,
+    "pim": 37892491677,
+    "dev": 27118664529,
+    "ejecucion": 0.7157,
+    "brecha_pia_pim": 1.3645
+   },
+   "pbi_nominal": 755468770842,
+   "pia_pct_pbi": 0.208,
+   "ipc": 77.648,
+   "pia_total_real_soles_2025": 202398964109
+  },
+  {
+   "anio": 2019,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 168074407244,
+    "pim": 188571789836,
+    "dev": 161079112329,
+    "ejecucion": 0.8542,
+    "brecha_pia_pim": 0.122
+   },
+   "gob_nacional": {
+    "pia": 118227641778,
+    "pim": 113392115825,
+    "dev": 102711231407,
+    "ejecucion": 0.9058,
+    "brecha_pia_pim": -0.0409
+   },
+   "gob_regionales": {
+    "pia": 29915914285,
+    "pim": 39537943420,
+    "dev": 33697467365,
+    "ejecucion": 0.8523,
+    "brecha_pia_pim": 0.3216
+   },
+   "gob_locales": {
+    "pia": 19930851181,
+    "pim": 35641730591,
+    "dev": 24670413558,
+    "ejecucion": 0.6922,
+    "brecha_pia_pim": 0.7883
+   },
+   "pbi_nominal": 788909683572,
+   "pia_pct_pbi": 0.213,
+   "ipc": 79.307,
+   "pia_total_real_soles_2025": 211928842654
+  },
+  {
+   "anio": 2020,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 177367859707,
+    "pim": 217254208912,
+    "dev": 182460517166,
+    "ejecucion": 0.8398,
+    "brecha_pia_pim": 0.2249
+   },
+   "gob_nacional": {
+    "pia": 124582104147,
+    "pim": 133020679221,
+    "dev": 118447537943,
+    "ejecucion": 0.8904,
+    "brecha_pia_pim": 0.0677
+   },
+   "gob_regionales": {
+    "pia": 31906686108,
+    "pim": 41497953382,
+    "dev": 36953841286,
+    "ejecucion": 0.8905,
+    "brecha_pia_pim": 0.3006
+   },
+   "gob_locales": {
+    "pia": 20879069452,
+    "pim": 42735576309,
+    "dev": 27059137937,
+    "ejecucion": 0.6332,
+    "brecha_pia_pim": 1.0468
+   },
+   "pbi_nominal": 733982417943,
+   "pia_pct_pbi": 0.2417,
+   "ipc": 80.756,
+   "pia_total_real_soles_2025": 219634280681
+  },
+  {
+   "anio": 2021,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 183029770158,
+    "pim": 227932217391,
+    "dev": 198820867117,
+    "ejecucion": 0.8723,
+    "brecha_pia_pim": 0.2453
+   },
+   "gob_nacional": {
+    "pia": 127420957133,
+    "pim": 137635723934,
+    "dev": 125743205992,
+    "ejecucion": 0.9136,
+    "brecha_pia_pim": 0.0802
+   },
+   "gob_regionales": {
+    "pia": 33960119207,
+    "pim": 45287165338,
+    "dev": 40840297730,
+    "ejecucion": 0.9018,
+    "brecha_pia_pim": 0.3335
+   },
+   "gob_locales": {
+    "pia": 21648693818,
+    "pim": 45009328119,
+    "dev": 32237363394,
+    "ejecucion": 0.7162,
+    "brecha_pia_pim": 1.0791
+   },
+   "pbi_nominal": 892246582934,
+   "pia_pct_pbi": 0.2051,
+   "ipc": 83.969,
+   "pia_total_real_soles_2025": 217973025948
+  },
+  {
+   "anio": 2022,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 197002269014,
+    "pim": 238070181438,
+    "dev": 209327333528,
+    "ejecucion": 0.8793,
+    "brecha_pia_pim": 0.2085
+   },
+   "gob_nacional": {
+    "pia": 139099209295,
+    "pim": 134800977215,
+    "dev": 127456639703,
+    "ejecucion": 0.9455,
+    "brecha_pia_pim": -0.0309
+   },
+   "gob_regionales": {
+    "pia": 36330465112,
+    "pim": 50382364455,
+    "dev": 44130486113,
+    "ejecucion": 0.8759,
+    "brecha_pia_pim": 0.3868
+   },
+   "gob_locales": {
+    "pia": 21572594607,
+    "pim": 52886839768,
+    "dev": 37740207712,
+    "ejecucion": 0.7136,
+    "brecha_pia_pim": 1.4516
+   },
+   "pbi_nominal": 952397815839,
+   "pia_pct_pbi": 0.2068,
+   "ipc": 90.584,
+   "pia_total_real_soles_2025": 217480205129
+  },
+  {
+   "anio": 2023,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 214790274052,
+    "pim": 249947413952,
+    "dev": 222941331760,
+    "ejecucion": 0.892,
+    "brecha_pia_pim": 0.1637
+   },
+   "gob_nacional": {
+    "pia": 141122476787,
+    "pim": 144961062397,
+    "dev": 135947998542,
+    "ejecucion": 0.9378,
+    "brecha_pia_pim": 0.0272
+   },
+   "gob_regionales": {
+    "pia": 43870800509,
+    "pim": 55247500047,
+    "dev": 50890877277,
+    "ejecucion": 0.9211,
+    "brecha_pia_pim": 0.2593
+   },
+   "gob_locales": {
+    "pia": 29796996756,
+    "pim": 49738851508,
+    "dev": 36102455941,
+    "ejecucion": 0.7258,
+    "brecha_pia_pim": 0.6693
+   },
+   "pbi_nominal": 1018134389958,
+   "pia_pct_pbi": 0.211,
+   "ipc": 96.258,
+   "pia_total_real_soles_2025": 223140179572
+  },
+  {
+   "anio": 2024,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 240806216645,
+    "pim": 262058019205,
+    "dev": 238893055447,
+    "ejecucion": 0.9116,
+    "brecha_pia_pim": 0.0883
+   },
+   "gob_nacional": {
+    "pia": 153317942760,
+    "pim": 150664972454,
+    "dev": 143041779283,
+    "ejecucion": 0.9494,
+    "brecha_pia_pim": -0.0173
+   },
+   "gob_regionales": {
+    "pia": 52746239240,
+    "pim": 59589228467,
+    "dev": 56575478530,
+    "ejecucion": 0.9494,
+    "brecha_pia_pim": 0.1297
+   },
+   "gob_locales": {
+    "pia": 34742034645,
+    "pim": 51803818284,
+    "dev": 39275797634,
+    "ejecucion": 0.7582,
+    "brecha_pia_pim": 0.4911
+   },
+   "pbi_nominal": 1109216297411,
+   "pia_pct_pbi": 0.2171,
+   "ipc": 98.521,
+   "pia_total_real_soles_2025": 244421206286
+  },
+  {
+   "anio": 2025,
+   "estado": "cerrado",
+   "parcial": false,
+   "total": {
+    "pia": 251801045185,
+    "pim": 272450859407,
+    "dev": 253673375766,
+    "ejecucion": 0.9311,
+    "brecha_pia_pim": 0.082
+   },
+   "gob_nacional": {
+    "pia": 162019333580,
+    "pim": 157330847264,
+    "dev": 150915057178,
+    "ejecucion": 0.9592,
+    "brecha_pia_pim": -0.0289
+   },
+   "gob_regionales": {
+    "pia": 54458481248,
+    "pim": 61506664023,
+    "dev": 59524956195,
+    "ejecucion": 0.9678,
+    "brecha_pia_pim": 0.1294
+   },
+   "gob_locales": {
+    "pia": 35323230357,
+    "pim": 53613348120,
+    "dev": 43233362393,
+    "ejecucion": 0.8064,
+    "brecha_pia_pim": 0.5178
+   },
+   "pbi_nominal": 1213904898684,
+   "pia_pct_pbi": 0.2074,
+   "ipc": 100.0,
+   "pia_total_real_soles_2025": 251801045185
+  },
+  {
+   "anio": 2026,
+   "estado": "en_curso",
+   "parcial": true,
+   "total": {
+    "pia": 257561619143,
+    "pim": 301110122796,
+    "dev": 235047267013,
+    "ejecucion": null,
+    "brecha_pia_pim": 0.1691
+   },
+   "gob_nacional": {
+    "pia": 162305205072,
+    "pim": 172822218031,
+    "dev": 139324602173,
+    "ejecucion": null,
+    "brecha_pia_pim": 0.0648
+   },
+   "gob_regionales": {
+    "pia": 59460754465,
+    "pim": 67878484006,
+    "dev": 56444773609,
+    "ejecucion": null,
+    "brecha_pia_pim": 0.1416
+   },
+   "gob_locales": {
+    "pia": 35795659606,
+    "pim": 60409420759,
+    "dev": 39277891231,
+    "ejecucion": null,
+    "brecha_pia_pim": 0.6876
+   },
+   "pbi_nominal": null,
+   "pia_pct_pbi": null,
+   "ipc": 103.73,
+   "pia_total_real_soles_2025": 248300028095
+  },
+  {
+   "anio": 2027,
+   "estado": "dictamen",
+   "parcial": false,
+   "total": {
+    "pia": 266506316735,
+    "pim": null,
+    "dev": null,
+    "ejecucion": null,
+    "brecha_pia_pim": null
+   },
+   "gob_nacional": {
+    "pia": 165604542258,
+    "pim": null,
+    "dev": null,
+    "ejecucion": null,
+    "brecha_pia_pim": null
+   },
+   "gob_regionales": {
+    "pia": 58832594934,
+    "pim": null,
+    "dev": null,
+    "ejecucion": null,
+    "brecha_pia_pim": null
+   },
+   "gob_locales": {
+    "pia": 42069179543,
+    "pim": null,
+    "dev": null,
+    "ejecucion": null,
+    "brecha_pia_pim": null
+   },
+   "pbi_nominal": null,
+   "pia_pct_pbi": null,
+   "ipc": 105.805,
+   "pia_total_real_soles_2025": 251884425816
+  }
+ ],
+ "variacion_2027_vs_2026": {
+  "total": {
+   "pia_2026": 257561619143,
+   "pia_2027": 266506316735,
+   "delta": 8944697592,
+   "pct": 0.0347
+  },
+  "gob_nacional": {
+   "pia_2026": 162305205072,
+   "pia_2027": 165604542258,
+   "delta": 3299337186,
+   "pct": 0.0203
+  },
+  "gob_regionales": {
+   "pia_2026": 59460754465,
+   "pia_2027": 58832594934,
+   "delta": -628159531,
+   "pct": -0.0106
+  },
+  "gob_locales": {
+   "pia_2026": 35795659606,
+   "pia_2027": 42069179543,
+   "delta": 6273519937,
+   "pct": 0.1753
+  },
+  "real_pct_total": 0.0144,
+  "nota_real": "Variación real con inflación 2027 supuesta de 2 % (meta del BCRP); es referencial, no un dato observado.",
+  "vs_pim_2026": {
+   "pim_2026": 301110122796,
+   "pct": -0.1149,
+   "nota": "PIM 2026 a 22-nov-2026; el PIA 2027 arranca por debajo de lo que 2026 terminó autorizando."
+  }
+ },
+ "crecimiento": {
+  "total_2012_2027": {
+   "desde": 2012,
+   "hasta": 2027,
+   "nominal_pct": 1.7896,
+   "real_pct": 0.7263,
+   "nominal_anual_pct": 0.0708,
+   "real_anual_pct": 0.0371,
+   "inflacion_acumulada_pct": 0.6159
+  },
+  "total_2012_2026": {
+   "desde": 2012,
+   "hasta": 2026,
+   "nominal_pct": 1.696,
+   "real_pct": 0.7018,
+   "nominal_anual_pct": 0.0734,
+   "real_anual_pct": 0.0387,
+   "inflacion_acumulada_pct": 0.5842
+  },
+  "por_nivel_2012_2027": {
+   "gob_nacional": {
+    "desde": 2012,
+    "hasta": 2027,
+    "nominal_pct": 1.5488,
+    "real_pct": 0.5773,
+    "nominal_anual_pct": 0.0644,
+    "real_anual_pct": 0.0308,
+    "inflacion_acumulada_pct": 0.6159
+   },
+   "gob_regionales": {
+    "desde": 2012,
+    "hasta": 2027,
+    "nominal_pct": 2.9781,
+    "real_pct": 1.4618,
+    "nominal_anual_pct": 0.0964,
+    "real_anual_pct": 0.0619,
+    "inflacion_acumulada_pct": 0.6159
+   },
+   "gob_locales": {
+    "desde": 2012,
+    "hasta": 2027,
+    "nominal_pct": 1.6673,
+    "real_pct": 0.6506,
+    "nominal_anual_pct": 0.0676,
+    "real_anual_pct": 0.034,
+    "inflacion_acumulada_pct": 0.6159
+   }
+  },
+  "metodo": "Real = PIA deflactado con el IPC de Lima promedio anual (BCRP PN01271PM, base 2025 = 100). 2026 usa el promedio ene-oct 2026. 2027 no tiene IPC: se supone 2 % de inflación (meta del BCRP) sobre 2026, por lo que el crecimiento real hasta 2027 es una estimación. El tramo 2012-2026 sí usa solo datos observados."
+ },
+ "ejecucion": {
+  "anios": "2012-2025 (cerrados)",
+  "ejecucion_promedio": {
+   "total": 0.8731,
+   "gob_nacional": 0.9186,
+   "gob_regionales": 0.896,
+   "gob_locales": 0.7222
+  },
+  "brecha_pia_pim_promedio": {
+   "total": 0.1864,
+   "gob_nacional": 0.0063,
+   "gob_regionales": 0.3733,
+   "gob_locales": 0.9596
+  },
+  "ejecucion_min": {
+   "anio": 2020,
+   "valor": 0.8398
+  },
+  "ejecucion_max": {
+   "anio": 2025,
+   "valor": 0.9311
+  },
+  "brecha_min": {
+   "anio": 2025,
+   "valor": 0.082
+  },
+  "brecha_max": {
+   "anio": 2012,
+   "valor": 0.281
+  },
+  "ejecucion_2026_parcial": {
+   "dev": 235047267013,
+   "pim": 301110122796,
+   "avance": 0.7806,
+   "corte": "22-nov-2026"
+  },
+  "nota": "Ejecución = devengado / PIM. Brecha = PIM / PIA − 1. El PIM de cada nivel incluye transferencias entre niveles: el Gobierno Nacional suele cerrar con PIM menor a su PIA porque transfiere a regiones y municipios."
+ },
+ "por_fuente": {
+  "anios": [
+   2024,
+   2025,
+   2026,
+   2027
+  ],
+  "nivel": "total",
+  "filas": [
+   {
+    "anio": 2024,
+    "codigo": "1",
+    "clave": "ro",
+    "nombre": "Recursos ordinarios",
+    "pia": 156895367281
+   },
+   {
+    "anio": 2024,
+    "codigo": "2",
+    "clave": "rdr",
+    "nombre": "Recursos directamente recaudados",
+    "pia": 8057612839
+   },
+   {
+    "anio": 2024,
+    "codigo": "3",
+    "clave": "rooc",
+    "nombre": "Recursos por operaciones oficiales de crédito",
+    "pia": 29384083810
+   },
+   {
+    "anio": 2024,
+    "codigo": "4",
+    "clave": "dyt",
+    "nombre": "Donaciones y transferencias",
+    "pia": 1292166852
+   },
+   {
+    "anio": 2024,
+    "codigo": "5",
+    "clave": "rd",
+    "nombre": "Recursos determinados",
+    "pia": 45176985863
+   },
+   {
+    "anio": 2025,
+    "codigo": "1",
+    "clave": "ro",
+    "nombre": "Recursos ordinarios",
+    "pia": 166874905062
+   },
+   {
+    "anio": 2025,
+    "codigo": "2",
+    "clave": "rdr",
+    "nombre": "Recursos directamente recaudados",
+    "pia": 7991228073
+   },
+   {
+    "anio": 2025,
+    "codigo": "3",
+    "clave": "rooc",
+    "nombre": "Recursos por operaciones oficiales de crédito",
+    "pia": 31391114247
+   },
+   {
+    "anio": 2025,
+    "codigo": "4",
+    "clave": "dyt",
+    "nombre": "Donaciones y transferencias",
+    "pia": 495192093
+   },
+   {
+    "anio": 2025,
+    "codigo": "5",
+    "clave": "rd",
+    "nombre": "Recursos determinados",
+    "pia": 45048605710
+   },
+   {
+    "anio": 2026,
+    "codigo": "1",
+    "clave": "ro",
+    "nombre": "Recursos ordinarios",
+    "pia": 171239540211
+   },
+   {
+    "anio": 2026,
+    "codigo": "2",
+    "clave": "rdr",
+    "nombre": "Recursos directamente recaudados",
+    "pia": 9042023112
+   },
+   {
+    "anio": 2026,
+    "codigo": "3",
+    "clave": "rooc",
+    "nombre": "Recursos por operaciones oficiales de crédito",
+    "pia": 31902777237
+   },
+   {
+    "anio": 2026,
+    "codigo": "4",
+    "clave": "dyt",
+    "nombre": "Donaciones y transferencias",
+    "pia": 521392059
+   },
+   {
+    "anio": 2026,
+    "codigo": "5",
+    "clave": "rd",
+    "nombre": "Recursos determinados",
+    "pia": 44855886524
+   },
+   {
+    "anio": 2027,
+    "codigo": "1",
+    "clave": "ro",
+    "nombre": "Recursos ordinarios",
+    "pia": 167836767242
+   },
+   {
+    "anio": 2027,
+    "codigo": "2",
+    "clave": "rdr",
+    "nombre": "Recursos directamente recaudados",
+    "pia": 17207987484
+   },
+   {
+    "anio": 2027,
+    "codigo": "3",
+    "clave": "rooc",
+    "nombre": "Recursos por operaciones oficiales de crédito",
+    "pia": 24435877342
+   },
+   {
+    "anio": 2027,
+    "codigo": "4",
+    "clave": "dyt",
+    "nombre": "Donaciones y transferencias",
+    "pia": 678117850
+   },
+   {
+    "anio": 2027,
+    "codigo": "5",
+    "clave": "rd",
+    "nombre": "Recursos determinados",
+    "pia": 56347566817
+   }
+  ],
+  "variacion_2027_vs_2026": {
+   "ro": {
+    "pia_2026": 171239540211,
+    "pia_2027": 167836767242,
+    "delta": -3402772969,
+    "pct": -0.0199
+   },
+   "rdr": {
+    "pia_2026": 9042023112,
+    "pia_2027": 17207987484,
+    "delta": 8165964372,
+    "pct": 0.9031
+   },
+   "rooc": {
+    "pia_2026": 31902777237,
+    "pia_2027": 24435877342,
+    "delta": -7466899895,
+    "pct": -0.2341
+   },
+   "dyt": {
+    "pia_2026": 521392059,
+    "pia_2027": 678117850,
+    "delta": 156725791,
+    "pct": 0.3006
+   },
+   "rd": {
+    "pia_2026": 44855886524,
+    "pia_2027": 56347566817,
+    "delta": 11491680293,
+    "pct": 0.2562
+   }
+  }
+ },
+ "por_grupo_gasto": {
+  "anios": [
+   2024,
+   2025,
+   2026,
+   2027
+  ],
+  "filas": [
+   {
+    "anio": 2024,
+    "nivel": "total",
+    "corriente": 148223908018,
+    "capital": 64217857436,
+    "deuda": 28364451191
+   },
+   {
+    "anio": 2024,
+    "nivel": "gob_nacional",
+    "corriente": 90653667176,
+    "capital": 35091448148,
+    "deuda": 27572827436
+   },
+   {
+    "anio": 2024,
+    "nivel": "gob_regionales",
+    "corriente": 38221735266,
+    "capital": 14231426492,
+    "deuda": 293077482
+   },
+   {
+    "anio": 2024,
+    "nivel": "gob_locales",
+    "corriente": 19348505576,
+    "capital": 14894982796,
+    "deuda": 498546273
+   },
+   {
+    "anio": 2025,
+    "nivel": "total",
+    "corriente": 159177936188,
+    "capital": 65060336837,
+    "deuda": 27562772160
+   },
+   {
+    "anio": 2025,
+    "nivel": "gob_nacional",
+    "corriente": 101975021764,
+    "capital": 33267292199,
+    "deuda": 26777019617
+   },
+   {
+    "anio": 2025,
+    "nivel": "gob_regionales",
+    "corriente": 38621209886,
+    "capital": 15480927352,
+    "deuda": 356344010
+   },
+   {
+    "anio": 2025,
+    "nivel": "gob_locales",
+    "corriente": 18581704538,
+    "capital": 16312117286,
+    "deuda": 429408533
+   },
+   {
+    "anio": 2026,
+    "nivel": "total",
+    "corriente": 167054939680,
+    "capital": 57778573442,
+    "deuda": 32728106021
+   },
+   {
+    "anio": 2026,
+    "nivel": "gob_nacional",
+    "corriente": 103004886688,
+    "capital": 27817177563,
+    "deuda": 31483140821
+   },
+   {
+    "anio": 2026,
+    "nivel": "gob_regionales",
+    "corriente": 44113830526,
+    "capital": 15080130603,
+    "deuda": 266793336
+   },
+   {
+    "anio": 2026,
+    "nivel": "gob_locales",
+    "corriente": 19936222466,
+    "capital": 14881265276,
+    "deuda": 978171864
+   },
+   {
+    "anio": 2027,
+    "nivel": "total",
+    "corriente": 178222910301,
+    "capital": 57061931096,
+    "deuda": 31221475338
+   },
+   {
+    "anio": 2027,
+    "nivel": "gob_nacional",
+    "corriente": 110995034367,
+    "capital": 25229150887,
+    "deuda": 29380357004
+   },
+   {
+    "anio": 2027,
+    "nivel": "gob_regionales",
+    "corriente": 45937203718,
+    "capital": 12561140111,
+    "deuda": 334251105
+   },
+   {
+    "anio": 2027,
+    "nivel": "gob_locales",
+    "corriente": 21290672216,
+    "capital": 19271640098,
+    "deuda": 1506867229
+   }
+  ],
+  "variacion_2027_vs_2026": {
+   "total": {
+    "corriente": {
+     "pia_2026": 167054939680,
+     "pia_2027": 178222910301,
+     "delta": 11167970621,
+     "pct": 0.0669
+    },
+    "capital": {
+     "pia_2026": 57778573442,
+     "pia_2027": 57061931096,
+     "delta": -716642346,
+     "pct": -0.0124
+    },
+    "deuda": {
+     "pia_2026": 32728106021,
+     "pia_2027": 31221475338,
+     "delta": -1506630683,
+     "pct": -0.046
+    }
+   },
+   "gob_nacional": {
+    "corriente": {
+     "pia_2026": 103004886688,
+     "pia_2027": 110995034367,
+     "delta": 7990147679,
+     "pct": 0.0776
+    },
+    "capital": {
+     "pia_2026": 27817177563,
+     "pia_2027": 25229150887,
+     "delta": -2588026676,
+     "pct": -0.093
+    },
+    "deuda": {
+     "pia_2026": 31483140821,
+     "pia_2027": 29380357004,
+     "delta": -2102783817,
+     "pct": -0.0668
+    }
+   },
+   "gob_regionales": {
+    "corriente": {
+     "pia_2026": 44113830526,
+     "pia_2027": 45937203718,
+     "delta": 1823373192,
+     "pct": 0.0413
+    },
+    "capital": {
+     "pia_2026": 15080130603,
+     "pia_2027": 12561140111,
+     "delta": -2518990492,
+     "pct": -0.167
+    },
+    "deuda": {
+     "pia_2026": 266793336,
+     "pia_2027": 334251105,
+     "delta": 67457769,
+     "pct": 0.2528
+    }
+   },
+   "gob_locales": {
+    "corriente": {
+     "pia_2026": 19936222466,
+     "pia_2027": 21290672216,
+     "delta": 1354449750,
+     "pct": 0.0679
+    },
+    "capital": {
+     "pia_2026": 14881265276,
+     "pia_2027": 19271640098,
+     "delta": 4390374822,
+     "pct": 0.295
+    },
+    "deuda": {
+     "pia_2026": 978171864,
+     "pia_2027": 1506867229,
+     "delta": 528695365,
+     "pct": 0.5405
+    }
+   }
+  }
+ },
+ "genericas_detalle_total": {
+  "2024": {
+   "5-20": {
+    "nombre": "RESERVA DE CONTINGENCIA",
+    "pia": 1185615262
+   },
+   "5-21": {
+    "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+    "pia": 79923491228
+   },
+   "5-22": {
+    "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+    "pia": 14896366767
+   },
+   "5-23": {
+    "nombre": "BIENES Y SERVICIOS",
+    "pia": 37320695980
+   },
+   "5-24": {
+    "nombre": "DONACIONES Y TRANSFERENCIAS",
+    "pia": 6417485791
+   },
+   "5-25": {
+    "nombre": "OTROS GASTOS",
+    "pia": 8480252990
+   },
+   "6-20": {
+    "nombre": "RESERVA DE CONTINGENCIA",
+    "pia": 1016346948
+   },
+   "6-24": {
+    "nombre": "DONACIONES Y TRANSFERENCIAS",
+    "pia": 7405887802
+   },
+   "6-25": {
+    "nombre": "OTROS GASTOS",
+    "pia": 89537935
+   },
+   "6-26": {
+    "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+    "pia": 55351465296
+   },
+   "6-27": {
+    "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+    "pia": 354619455
+   },
+   "7-28": {
+    "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+    "pia": 28364451191
+   }
+  },
+  "2025": {
+   "5-20": {
+    "nombre": "RESERVA DE CONTINGENCIA",
+    "pia": 4148409709
+   },
+   "5-21": {
+    "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+    "pia": 83655277143
+   },
+   "5-22": {
+    "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+    "pia": 15544576011
+   },
+   "5-23": {
+    "nombre": "BIENES Y SERVICIOS",
+    "pia": 38785509480
+   },
+   "5-24": {
+    "nombre": "DONACIONES Y TRANSFERENCIAS",
+    "pia": 6822618699
+   },
+   "5-25": {
+    "nombre": "OTROS GASTOS",
+    "pia": 10221545146
+   },
+   "6-20": {
+    "nombre": "RESERVA DE CONTINGENCIA",
+    "pia": 2727639218
+   },
+   "6-24": {
+    "nombre": "DONACIONES Y TRANSFERENCIAS",
+    "pia": 4026935021
+   },
+   "6-25": {
+    "nombre": "OTROS GASTOS",
+    "pia": 135872940
+   },
+   "6-26": {
+    "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+    "pia": 57708614343
+   },
+   "6-27": {
+    "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+    "pia": 461275315
+   },
+   "7-28": {
+    "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+    "pia": 27562772160
+   }
+  },
+  "2026": {
+   "5-20": {
+    "nombre": "RESERVA DE CONTINGENCIA",
+    "pia": 2473435862
+   },
+   "5-21": {
+    "nombre": "PERSONAL Y OBLIGACIONES SOCIALES",
+    "pia": 93956938130
+   },
+   "5-22": {
+    "nombre": "PENSIONES Y OTRAS PRESTACIONES SOCIALES",
+    "pia": 16471150275
+   },
+   "5-23": {
+    "nombre": "BIENES Y SERVICIOS",
+    "pia": 38688038216
+   },
+   "5-24": {
+    "nombre": "DONACIONES Y TRANSFERENCIAS",
+    "pia": 5137909899
+   },
+   "5-25": {
+    "nombre": "OTROS GASTOS",
+    "pia": 10327467298
+   },
+   "6-20": {
+    "nombre": "RESERVA DE CONTINGENCIA",
+    "pia": 1587161691
+   },
+   "6-24": {
+    "nombre": "DONACIONES Y TRANSFERENCIAS",
+    "pia": 5475320421
+   },
+   "6-25": {
+    "nombre": "OTROS GASTOS",
+    "pia": 151845990
+   },
+   "6-26": {
+    "nombre": "ADQUISICION DE ACTIVOS NO FINANCIEROS",
+    "pia": 50084197912
+   },
+   "6-27": {
+    "nombre": "ADQUISICION DE ACTIVOS FINANCIEROS",
+    "pia": 480047428
+   },
+   "7-28": {
+    "nombre": "SERVICIO DE LA DEUDA PUBLICA",
+    "pia": 32728106021
+   }
+  }
+ },
+ "hallazgos": [
+  {
+   "texto": "El PIA 2027 (S/ 266,5 mil millones) sube 3,5 % frente al PIA 2026 (S/ 257,6 mil millones). Por nivel: municipios +17,5 %, Gobierno Nacional +2,0 % y regiones -1,1 %.",
+   "datos": {
+    "total": {
+     "pia_2026": 257561619143,
+     "pia_2027": 266506316735,
+     "delta": 8944697592,
+     "pct": 0.0347
+    },
+    "gob_nacional": {
+     "pia_2026": 162305205072,
+     "pia_2027": 165604542258,
+     "delta": 3299337186,
+     "pct": 0.0203
+    },
+    "gob_regionales": {
+     "pia_2026": 59460754465,
+     "pia_2027": 58832594934,
+     "delta": -628159531,
+     "pct": -0.0106
+    },
+    "gob_locales": {
+     "pia_2026": 35795659606,
+     "pia_2027": 42069179543,
+     "delta": 6273519937,
+     "pct": 0.1753
+    }
+   }
+  },
+  {
+   "texto": "Pero el PIA 2027 es 11,5 % menor que el PIM con el que va 2026 (S/ 301,1 mil millones a 22-nov): durante el año el presupuesto suele crecer.",
+   "datos": {
+    "pim_2026": 301110122796,
+    "pct": -0.1149,
+    "nota": "PIM 2026 a 22-nov-2026; el PIA 2027 arranca por debajo de lo que 2026 terminó autorizando."
+   }
+  },
+  {
+   "texto": "Desde 2012 el PIA casi se triplicó en soles corrientes (+179,0 %). Descontando la inflación, el aumento 2012-2026 es de 70,2 % (≈3,9 % por año).",
+   "datos": {
+    "nominal_2012_2027": 1.7896,
+    "real_2012_2026": 0.7018,
+    "real_2012_2027_estimado": 0.7263
+   }
+  },
+  {
+   "texto": "Entre 2012 y 2025, el PIM terminó en promedio 18,6 % por encima del PIA; en gobiernos locales, 96,0 %.",
+   "datos": {
+    "brecha_promedio": {
+     "total": 0.1864,
+     "gob_nacional": 0.0063,
+     "gob_regionales": 0.3733,
+     "gob_locales": 0.9596
+    }
+   }
+  },
+  {
+   "texto": "En esos años se ejecutó (devengó) en promedio el 87,3 % del PIM; los gobiernos locales, solo el 72,2 %.",
+   "datos": {
+    "ejecucion_promedio": {
+     "total": 0.8731,
+     "gob_nacional": 0.9186,
+     "gob_regionales": 0.896,
+     "gob_locales": 0.7222
+    }
+   }
+  },
+  {
+   "texto": "Frente al PIA 2026, el gasto corriente sube 6,7 %, mientras el gasto de capital (inversión) baja 1,2 % y el servicio de la deuda baja 4,6 %.",
+   "datos": {
+    "corriente": {
+     "pia_2026": 167054939680,
+     "pia_2027": 178222910301,
+     "delta": 11167970621,
+     "pct": 0.0669
+    },
+    "capital": {
+     "pia_2026": 57778573442,
+     "pia_2027": 57061931096,
+     "delta": -716642346,
+     "pct": -0.0124
+    },
+    "deuda": {
+     "pia_2026": 32728106021,
+     "pia_2027": 31221475338,
+     "delta": -1506630683,
+     "pct": -0.046
+    }
+   }
+  }
+ ]
+}
